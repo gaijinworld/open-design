@@ -845,18 +845,18 @@
   <div class="stage">
 
     <!-- 1. COVER ─────────────────────────────────────────────── -->
-    <section class="slide s-cover active">
+    <section class="slide s-cover active" data-layout-id="s-cover" data-screen-label="01 Unit Economics">
       <div class="grid">
         <div class="left">
           <div class="ed-row">
             <div class="ed-badge caption">OD</div>
             <div class="ed-label caption">data, kpi &amp; finance</div>
           </div>
-          <h1 class="title">Unit Economics</h1>
+          <h1 class="title" data-od-field="headline">Unit Economics</h1>
           <div class="actions">
-            <span class="pill caption">BYOK Model</span>
+            <span class="pill caption" data-od-field="detail.1">BYOK Model</span>
             <span class="pill-divider caption">|</span>
-            <span class="pill caption">FP&amp;A Pre-Read</span>
+            <span class="pill caption" data-od-field="detail.2">FP&amp;A Pre-Read</span>
           </div>
           <div class="stats body-it">
             <span class="num">97.8% gross margin</span><br/>
@@ -864,7 +864,7 @@
           </div>
           <div class="bottom-block">
             <span class="rect-tag caption">Q1 FY26 · prepared for the board</span>
-            <p class="tagline">Present a unit-economics model like an FP&amp;A partner: the assumptions, the sensitivity, and why it scales.</p>
+            <p class="tagline" data-od-field="kicker">Present a unit-economics model like an FP&amp;A partner: the assumptions, the sensitivity, and why it scales.</p>
           </div>
         </div>
 
@@ -879,19 +879,19 @@
     </section>
 
     <!-- 2. MANIFESTO ─────────────────────────────────────────── -->
-    <section class="slide s-manifesto">
+    <section class="slide s-manifesto" data-layout-id="s-manifesto" data-screen-label="02 The answer,beforethe model.">
       <div class="frame">
         <div class="left">
           <div class="ed-row">
             <div class="ed-badge caption">·</div>
             <div class="ed-label caption">the headline answer</div>
           </div>
-          <h2 class="h">The answer,<br/>before<br/>the model.</h2>
+          <h2 class="h" data-od-field="headline">The answer,<br/>before<br/>the model.</h2>
         </div>
         <div class="right">
-          <p>Every AI design tool carries the same tension: usage grows, and the AI inference bill grows with it. OpenDesign breaks that link with <span class="empha">BYOK — bring your own key</span>.</p>
-          <p>Under BYOK, model inference is billed straight from the user's own provider account, never resold through our infrastructure. Our own cost per seat is <span class="empha">$0.42 a month</span> — storage, sync, relay, nothing more.</p>
-          <p>The result: gross margin holds at 97.8% whether a seat runs ten generations a month or ten thousand. This deck walks the assumptions, the sensitivity, and the forecast.</p>
+          <p data-od-field="body">Every AI design tool carries the same tension: usage grows, and the AI inference bill grows with it. OpenDesign breaks that link with <span class="empha">BYOK — bring your own key</span>.</p>
+          <p data-od-field="detail.2">Under BYOK, model inference is billed straight from the user's own provider account, never resold through our infrastructure. Our own cost per seat is <span class="empha">$0.42 a month</span> — storage, sync, relay, nothing more.</p>
+          <p data-od-field="detail.3">The result: gross margin holds at 97.8% whether a seat runs ten generations a month or ten thousand. This deck walks the assumptions, the sensitivity, and the forecast.</p>
           <div class="sig">
             <div class="who-tag">Prepared for the board</div>
             <div>FP&amp;A · Q1 FY26 · confidential draft</div>
@@ -902,44 +902,44 @@
     </section>
 
     <!-- 3. INDEX OF EDITIONS ────────────────────────────────── -->
-    <section class="slide s-index">
+    <section class="slide s-index" data-layout-id="s-index" data-screen-label="03 Slide 3">
       <div class="frame">
         <div class="topbar">
           <div class="h">The three cost drivers</div>
           <div class="lab-tag caption">unit-economics · driver tree</div>
         </div>
         <div class="grid">
-          <div class="card">
+          <div class="card" data-od-item="cards.0">
             <div class="card-top">
-              <div class="num-tag caption">No. 01</div>
+              <div class="num-tag caption" data-od-field="kicker">No. 01</div>
               <div class="city-tag caption">Compute</div>
             </div>
             <div class="nm">Zero-Cost<br/>Compute</div>
-            <div class="desc body-it">Model inference runs against the user's own API key. Every token and every generation is billed to their provider account, not ours.</div>
+            <div class="desc body-it" data-od-field="cards.0.desc">Model inference runs against the user's own API key. Every token and every generation is billed to their provider account, not ours.</div>
             <div class="meta-row">
               <div class="seats-tag caption">BYOK</div>
               <div class="date-tag caption">$0 AI COGS</div>
             </div>
           </div>
-          <div class="card">
+          <div class="card" data-od-item="cards.1">
             <div class="card-top">
               <div class="num-tag caption">No. 02</div>
               <div class="city-tag caption">Infra</div>
             </div>
             <div class="nm">Thin-Cloud<br/>Infra</div>
-            <div class="desc body-it">Our infra bill is sync, relay, and storage only — the daemon and agent runtime execute locally on the user's own machine.</div>
+            <div class="desc body-it" data-od-field="cards.1.desc">Our infra bill is sync, relay, and storage only — the daemon and agent runtime execute locally on the user's own machine.</div>
             <div class="meta-row">
               <div class="seats-tag caption">Local-first</div>
               <div class="date-tag caption">$0.42 / seat / mo</div>
             </div>
           </div>
-          <div class="card">
+          <div class="card" data-od-item="cards.2">
             <div class="card-top">
               <div class="num-tag caption">No. 03</div>
               <div class="city-tag caption">Retention</div>
             </div>
             <div class="nm">Compounding<br/>Retention</div>
-            <div class="desc body-it">Design systems and memory accumulate per account, raising switching cost and expansion revenue without raising our marginal cost.</div>
+            <div class="desc body-it" data-od-field="cards.2.desc">Design systems and memory accumulate per account, raising switching cost and expansion revenue without raising our marginal cost.</div>
             <div class="meta-row">
               <div class="seats-tag caption">129 design systems</div>
               <div class="date-tag caption">NDR trending up</div>
@@ -951,18 +951,18 @@
     </section>
 
     <!-- 4. FEATURED EDITION ────────────────────────────────── -->
-    <section class="slide s-featured">
+    <section class="slide s-featured" data-layout-id="s-featured" data-screen-label="04 The metricbehind the claim.">
       <div class="frame">
         <div class="left">
           <div class="ed-row">
             <div class="ed-badge caption">№</div>
             <div class="ed-label caption">the model · every assumption stated</div>
           </div>
-          <h2 class="ttl">The metric<br/>behind the claim.</h2>
-          <p class="lede">The chart only matters if the assumptions hold. Here is every input to the model, published in full — nothing modeled here that we would not show a CFO directly.</p>
+          <h2 class="ttl" data-od-field="headline">The metric<br/>behind the claim.</h2>
+          <p class="lede" data-od-field="body">The chart only matters if the assumptions hold. Here is every input to the model, published in full — nothing modeled here that we would not show a CFO directly.</p>
           <div class="stats-line">
-            <span class="pill caption">$19 / seat / month</span>
-            <span class="pill caption">97.8% gross margin</span>
+            <span class="pill caption" data-od-field="detail.2">$19 / seat / month</span>
+            <span class="pill caption" data-od-field="detail.3">97.8% gross margin</span>
           </div>
         </div>
         <div class="right">
@@ -992,11 +992,11 @@
     </section>
 
     <!-- 5. MENU ─────────────────────────────────────────────── -->
-    <section class="slide s-menu">
+    <section class="slide s-menu" data-layout-id="s-menu" data-screen-label="05 How We Get to 98%">
       <div class="frame">
         <div class="top-row">
-          <div class="kicker caption">The Model, Built in Five Lines</div>
-          <h2 class="h">How We Get to 98%</h2>
+          <div class="kicker caption" data-od-field="kicker">The Model, Built in Five Lines</div>
+          <h2 class="h" data-od-field="headline">How We Get to 98%</h2>
         </div>
         <div class="courses">
           <div class="course">
@@ -1045,11 +1045,11 @@
     </section>
 
     <!-- 6. QUOTE ──────────────────────────────────────────── -->
-    <section class="slide s-quote">
+    <section class="slide s-quote" data-layout-id="s-quote" data-screen-label="06 Slide 6">
       <div class="frame">
         <div class="right">
-          <div class="kicker caption">The sensitivity, in one line</div>
-          <p class="qbody">Usage can grow tenfold and margin does not move — because <span class="it-emph">the AI bill isn't ours.</span></p>
+          <div class="kicker caption" data-od-field="kicker">The sensitivity, in one line</div>
+          <p class="qbody" data-od-field="body">Usage can grow tenfold and margin does not move — because <span class="it-emph">the AI bill isn't ours.</span></p>
           <div class="who-row">
             <div class="who-tag">FP&amp;A</div>
             <div class="meta-tag caption">sensitivity analysis · BYOK cost model</div>
@@ -1060,7 +1060,7 @@
     </section>
 
     <!-- 7. UPCOMING SCHEDULE ───────────────────────────────── -->
-    <section class="slide s-cal">
+    <section class="slide s-cal" data-layout-id="s-cal" data-screen-label="07 Slide 7">
       <div class="frame">
         <div class="topbar">
           <div class="h">The four-quarter forecast</div>
@@ -1075,7 +1075,7 @@
             <div class="caption">Status</div>
           </div>
           <div class="row">
-            <div class="num-tag caption">01</div>
+            <div class="num-tag caption" data-od-field="kicker">01</div>
             <div class="city-tag">Q1 FY26</div>
             <div class="theme">3,200 seats · $60.8K MRR</div>
             <div class="date-tag caption">97.8%</div>
@@ -1122,18 +1122,18 @@
     </section>
 
     <!-- 8. CLOSING / RSVP ─────────────────────────────────── -->
-    <section class="slide s-closing">
+    <section class="slide s-closing" data-layout-id="s-closing" data-screen-label="08 The movewe recommend.">
       <div class="frame">
         <div class="left">
           <div class="ed-row">
             <div class="ed-badge caption">·</div>
             <div class="ed-label caption">the recommended move</div>
           </div>
-          <h2 class="h">The move<br/>we recommend.</h2>
-          <p class="desc-it">Hold pricing flat at $19 per seat, lean on BYOK as the retention lever, and let team expansion — not AI resale — drive revenue. The model holds at 97.8% margin through 15,000 seats.</p>
+          <h2 class="h" data-od-field="headline">The move<br/>we recommend.</h2>
+          <p class="desc-it" data-od-field="body">Hold pricing flat at $19 per seat, lean on BYOK as the retention lever, and let team expansion — not AI resale — drive revenue. The model holds at 97.8% margin through 15,000 seats.</p>
           <div class="actions">
-            <span class="pill caption">Full model: unit-economics.xlsx</span>
-            <span class="pill caption">Review with finance</span>
+            <span class="pill caption" data-od-field="detail.2">Full model: unit-economics.xlsx</span>
+            <span class="pill caption" data-od-field="detail.3">Review with finance</span>
           </div>
         </div>
       </div>

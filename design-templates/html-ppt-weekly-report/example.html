@@ -374,53 +374,53 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
 <div class="deck">
 
   <!-- 1. Cover -->
-  <section class="slide" data-title="Cover">
+  <section class="slide" data-title="Cover" data-layout-id="cover" data-screen-label="01 Cover">
     <div class="cover-head">
       <div class="logo">OpenDesign</div>
       <div class="week-chip">W24 · 2026-06-08 → 2026-06-14</div>
     </div>
-    <p class="kicker">增长周报 · DATA, KPI &amp; FINANCE</p>
-    <h1 class="h1 mt-s">Star 涨了 18%，<br>安装量却<span style="color:var(--accent)">持平</span>。</h1>
-    <p class="lede mt-m">获客在起作用，激活在漏水：新装用户 24 小时内创建首个文件的比例降到 31%（-4pt WoW）。建议：先补激活漏斗，再加投获客预算。</p>
+    <p class="kicker" data-od-field="kicker">增长周报 · DATA, KPI &amp; FINANCE</p>
+    <h1 class="h1 mt-s" data-od-field="headline">Star 涨了 18%，<br>安装量却<span style="color:var(--accent)">持平</span>。</h1>
+    <p class="lede mt-m" data-od-field="body">获客在起作用，激活在漏水：新装用户 24 小时内创建首个文件的比例降到 31%（-4pt WoW）。建议：先补激活漏斗，再加投获客预算。</p>
     <div class="deck-footer"><span>Prepared by @growth · reviewed by @maya</span><span class="slide-number" data-current="1" data-total="7"></span></div>
   </section>
 
   <!-- 2. KPI -->
-  <section class="slide" data-title="KPIs">
-    <p class="kicker">结论已验证 · KPIs</p>
-    <h2 class="h2">Star 上涨、安装持平、激活下滑</h2>
+  <section class="slide" data-title="KPIs" data-layout-id="kpis" data-screen-label="02 KPIs">
+    <p class="kicker" data-od-field="kicker">结论已验证 · KPIs</p>
+    <h2 class="h2" data-od-field="headline">Star 上涨、安装持平、激活下滑</h2>
     <div class="grid g4 mt-l">
-      <div class="kpi good"><div class="label">GitHub Star</div><div class="value">68.4K</div><div class="delta up">▲ +18% WoW</div></div>
-      <div class="kpi"><div class="label">新增安装 (Mac+Win)</div><div class="value">4,120</div><div class="delta flat">— +2% WoW</div></div>
-      <div class="kpi bad"><div class="label">D1 激活率（24h 建首文件）</div><div class="value">31%</div><div class="delta down">▼ -4pt WoW</div></div>
-      <div class="kpi"><div class="label">BYOK 配置完成率</div><div class="value">58%</div><div class="delta flat">— 持平</div></div>
-      <div class="kpi good"><div class="label">插件安装量</div><div class="value">9,800</div><div class="delta up">▲ +11% WoW</div></div>
-      <div class="kpi good"><div class="label">Discord 新增</div><div class="value">640</div><div class="delta up">▲ +9% WoW</div></div>
-      <div class="kpi good"><div class="label">Agent Store 上架</div><div class="value">214</div><div class="delta up">▲ +3 WoW</div></div>
-      <div class="kpi good"><div class="label">周活跃项目数</div><div class="value">22,300</div><div class="delta up">▲ +5% WoW</div></div>
+      <div class="kpi good"><div class="label">GitHub Star</div><div class="value" data-od-field="detail.2">68.4K</div><div class="delta up">▲ +18% WoW</div></div>
+      <div class="kpi"><div class="label">新增安装 (Mac+Win)</div><div class="value" data-od-field="detail.3">4,120</div><div class="delta flat">— +2% WoW</div></div>
+      <div class="kpi bad"><div class="label">D1 激活率（24h 建首文件）</div><div class="value" data-od-field="detail.4">31%</div><div class="delta down">▼ -4pt WoW</div></div>
+      <div class="kpi"><div class="label">BYOK 配置完成率</div><div class="value" data-od-field="detail.5">58%</div><div class="delta flat">— 持平</div></div>
+      <div class="kpi good"><div class="label">插件安装量</div><div class="value" data-od-field="detail.6">9,800</div><div class="delta up">▲ +11% WoW</div></div>
+      <div class="kpi good"><div class="label">Discord 新增</div><div class="value" data-od-field="detail.7">640</div><div class="delta up">▲ +9% WoW</div></div>
+      <div class="kpi good"><div class="label">Agent Store 上架</div><div class="value" data-od-field="detail.8">214</div><div class="delta up">▲ +3 WoW</div></div>
+      <div class="kpi good"><div class="label">周活跃项目数</div><div class="value" data-od-field="detail.9">22,300</div><div class="delta up">▲ +5% WoW</div></div>
     </div>
   </section>
 
   <!-- 3. Shipped -->
-  <section class="slide" data-title="Shipped">
-    <p class="kicker">归因拆解 · STAR 增长来源</p>
-    <h2 class="h2">18% 的增长从哪来</h2>
+  <section class="slide" data-title="Shipped" data-layout-id="shipped" data-screen-label="03 Shipped">
+    <p class="kicker" data-od-field="kicker">归因拆解 · STAR 增长来源</p>
+    <h2 class="h2" data-od-field="headline">18% 的增长从哪来</h2>
     <div class="mt-l" style="max-width:980px">
-      <div class="ship-item"><span class="tag feat">LAUNCH</span><div><b>Show HN: OpenDesign v2</b><p class="dim" style="font-size:13px;margin:2px 0 0">登上 Hacker News 首页 14 小时，本季度单次最大引流峰值。</p></div><span class="owner">41% 贡献</span></div>
-      <div class="ship-item"><span class="tag feat">PRESS</span><div><b>3 位 YouTube 创作者测评</b><p class="dim" style="font-size:13px;margin:2px 0 0">本地优先 + BYOK 的角度引发共鸣，合计本周播放 21 万次。</p></div><span class="owner">22% 贡献</span></div>
-      <div class="ship-item"><span class="tag exp">SOCIAL</span><div><b>r/programming 长贴发酵</b><p class="dim" style="font-size:13px;margin:2px 0 0">"Apache-2.0 版 Figma 替代品"话题突破 1200 个赞。</p></div><span class="owner">14% 贡献</span></div>
-      <div class="ship-item"><span class="tag infra">ORGANIC</span><div><b>GitHub Trending（TypeScript 榜）</b><p class="dim" style="font-size:13px;margin:2px 0 0">7 天里有 4 天保持 Top 5，没有任何付费或媒体触发。</p></div><span class="owner">12% 贡献</span></div>
-      <div class="ship-item"><span class="tag exp">SOCIAL</span><div><b>X/Twitter 关于 agent-native 设计的长线程</b><p class="dim" style="font-size:13px;margin:2px 0 0">来自一位中等体量开发者账号，未做任何投放。</p></div><span class="owner">7% 贡献</span></div>
-      <div class="ship-item"><span class="tag fix">REFERRAL</span><div><b>老用户推荐 / 其他长尾</b><p class="dim" style="font-size:13px;margin:2px 0 0">Fork、博客提及、内部团队分享等零散来源汇总。</p></div><span class="owner">4% 贡献</span></div>
+      <div class="ship-item"><span class="tag feat">LAUNCH</span><div><b>Show HN: OpenDesign v2</b><p class="dim" style="font-size:13px;margin:2px 0 0" data-od-field="body">登上 Hacker News 首页 14 小时，本季度单次最大引流峰值。</p></div><span class="owner">41% 贡献</span></div>
+      <div class="ship-item"><span class="tag feat">PRESS</span><div><b>3 位 YouTube 创作者测评</b><p class="dim" style="font-size:13px;margin:2px 0 0" data-od-field="detail.3">本地优先 + BYOK 的角度引发共鸣，合计本周播放 21 万次。</p></div><span class="owner">22% 贡献</span></div>
+      <div class="ship-item"><span class="tag exp">SOCIAL</span><div><b>r/programming 长贴发酵</b><p class="dim" style="font-size:13px;margin:2px 0 0" data-od-field="detail.4">"Apache-2.0 版 Figma 替代品"话题突破 1200 个赞。</p></div><span class="owner">14% 贡献</span></div>
+      <div class="ship-item"><span class="tag infra">ORGANIC</span><div><b>GitHub Trending（TypeScript 榜）</b><p class="dim" style="font-size:13px;margin:2px 0 0" data-od-field="detail.5">7 天里有 4 天保持 Top 5，没有任何付费或媒体触发。</p></div><span class="owner">12% 贡献</span></div>
+      <div class="ship-item"><span class="tag exp">SOCIAL</span><div><b>X/Twitter 关于 agent-native 设计的长线程</b><p class="dim" style="font-size:13px;margin:2px 0 0" data-od-field="detail.6">来自一位中等体量开发者账号，未做任何投放。</p></div><span class="owner">7% 贡献</span></div>
+      <div class="ship-item"><span class="tag fix">REFERRAL</span><div><b>老用户推荐 / 其他长尾</b><p class="dim" style="font-size:13px;margin:2px 0 0" data-od-field="detail.7">Fork、博客提及、内部团队分享等零散来源汇总。</p></div><span class="owner">4% 贡献</span></div>
     </div>
   </section>
 
   <!-- 4. Metrics chart -->
-  <section class="slide" data-title="Metrics">
-    <p class="kicker">预测 · 未来 4 周</p>
-    <h2 class="h2">不修激活，安装量将停在 ~4.15K/周</h2>
+  <section class="slide" data-title="Metrics" data-layout-id="metrics" data-screen-label="04 Metrics">
+    <p class="kicker" data-od-field="kicker">预测 · 未来 4 周</p>
+    <h2 class="h2" data-od-field="headline">不修激活，安装量将停在 ~4.15K/周</h2>
     <div class="chart mt-l">
-      <div class="row" style="justify-content:space-between"><h4>决策：把第 4 个付费渠道测试的预算，改投到激活漏斗重建。</h4><span class="pill" style="background:var(--surface-2);color:var(--text-2)">目标：5.0K/周</span></div>
+      <div class="row" style="justify-content:space-between"><h4 data-od-field="detail.2">决策：把第 4 个付费渠道测试的预算，改投到激活漏斗重建。</h4><span class="pill" style="background:var(--surface-2);color:var(--text-2)" data-od-field="detail.3">目标：5.0K/周</span></div>
       <div class="chart-bars">
         <div class="col"><div class="b" data-v="3.6K" style="height:56%"></div><div class="lbl">W18</div></div>
         <div class="col"><div class="b" data-v="3.7K" style="height:60%"></div><div class="lbl">W19</div></div>
@@ -431,37 +431,37 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
         <div class="col"><div class="b" data-v="4.12K" style="height:80%"></div><div class="lbl">W24</div></div>
         <div class="col"><div class="b" data-v="4.15K*" style="height:82%"></div><div class="lbl">W25e</div></div>
       </div>
-      <p class="dim mt-m" style="font-size:13px;margin-top:36px">*W25 为预测值，非实际数据。按当前激活率推算，无论新访问量多大，安装量都会在 ~4.15K/周见顶——瓶颈是激活漏斗，不是曝光。</p>
+      <p class="dim mt-m" style="font-size:13px;margin-top:36px" data-od-field="body">*W25 为预测值，非实际数据。按当前激活率推算，无论新访问量多大，安装量都会在 ~4.15K/周见顶——瓶颈是激活漏斗，不是曝光。</p>
     </div>
   </section>
 
   <!-- 5. Blockers -->
-  <section class="slide" data-title="Blockers">
-    <p class="kicker">预测风险 · 3 项</p>
-    <h2 class="h2">什么会打破 4.15K 这个预测</h2>
+  <section class="slide" data-title="Blockers" data-layout-id="blockers" data-screen-label="05 Blockers">
+    <p class="kicker" data-od-field="kicker">预测风险 · 3 项</p>
+    <h2 class="h2" data-od-field="headline">什么会打破 4.15K 这个预测</h2>
     <div class="mt-l" style="max-width:900px">
       <div class="blocker">
-        <h4>第二步（BYOK 填 Key）流失 42% 新装用户</h4>
-        <p>漏斗回放显示最大的激活断点在 API Key 填写页——多数用户在填 Key 之前就已跳出。</p>
+        <h4 data-od-field="detail.2">第二步（BYOK 填 Key）流失 42% 新装用户</h4>
+        <p data-od-field="body">漏斗回放显示最大的激活断点在 API Key 填写页——多数用户在填 Key 之前就已跳出。</p>
         <div class="meta">owner: @onboarding · 最大杠杆 · help wanted</div>
       </div>
       <div class="blocker">
-        <h4>Windows 安装摩擦推高工单量</h4>
-        <p>Windows 原生支持仍是尽力而为（macOS/Linux/WSL2 才是主路径），Windows 安装相关工单本周 +22% WoW。</p>
+        <h4 data-od-field="detail.4">Windows 安装摩擦推高工单量</h4>
+        <p data-od-field="detail.5">Windows 原生支持仍是尽力而为（macOS/Linux/WSL2 才是主路径），Windows 安装相关工单本周 +22% WoW。</p>
         <div class="meta">owner: @desktop · target: 下周</div>
       </div>
       <div class="blocker">
-        <h4>未激活用户没有 D2 唤醒机制</h4>
-        <p>第一天没有创建文件的用户目前完全没有后续触达——我们无法区分是流失还是延迟激活。</p>
+        <h4 data-od-field="detail.6">未激活用户没有 D2 唤醒机制</h4>
+        <p data-od-field="detail.7">第一天没有创建文件的用户目前完全没有后续触达——我们无法区分是流失还是延迟激活。</p>
         <div class="meta">owner: @data · 需要 @maya 拍板</div>
       </div>
     </div>
   </section>
 
   <!-- 6. Next week -->
-  <section class="slide" data-title="Next Week">
-    <p class="kicker">建议行动 · W25 计划</p>
-    <h2 class="h2">先修激活，再测付费</h2>
+  <section class="slide" data-title="Next Week" data-layout-id="next-week" data-screen-label="06 Next Week">
+    <p class="kicker" data-od-field="kicker">建议行动 · W25 计划</p>
+    <h2 class="h2" data-od-field="headline">先修激活，再测付费</h2>
     <div class="mt-l" style="max-width:960px">
       <div class="next-row"><div class="owner">@onboarding</div><div class="task"><b>上线引导式首文件向导，替换空白画布</b><span>目标：D1 激活率 31% → 40%</span></div></div>
       <div class="next-row"><div class="owner">@docs</div><div class="task"><b>在第二步内嵌 60 秒 BYOK 配置视频</b><span>直接对准 42% 流失点</span></div></div>
@@ -472,11 +472,11 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
   </section>
 
   <!-- 7. Thanks -->
-  <section class="slide center tc" data-title="Thanks">
+  <section class="slide center tc" data-title="Thanks" data-layout-id="thanks" data-screen-label="07 Thanks">
     <div>
-      <p class="kicker">决策复盘</p>
-      <h1 class="h1" style="font-size:88px">先堵漏，<br>再放水。</h1>
-      <p class="lede" style="margin:16px auto">Star：+18%。安装：持平。激活：下周唯一能同时撬动这两个数字的变量。</p>
+      <p class="kicker" data-od-field="kicker">决策复盘</p>
+      <h1 class="h1" style="font-size:88px" data-od-field="headline">先堵漏，<br>再放水。</h1>
+      <p class="lede" style="margin:16px auto" data-od-field="body">Star：+18%。安装：持平。激活：下周唯一能同时撬动这两个数字的变量。</p>
       <div class="row mt-l" style="justify-content:center;gap:16px">
         <span class="week-chip">github.com/nexu-io/open-design</span>
         <span class="week-chip">questions → #growth-review</span>

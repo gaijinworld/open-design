@@ -1407,7 +1407,7 @@
          ═══════════════════════════════════════════════════════════════════════ -->
     <div id="deck">
       <!-- ═══════ SLIDE 1 · COVER dark ══════════════════════════════════════ -->
-      <section class="slide dark slide--cover">
+      <section class="slide dark slide--cover" data-layout-id="dark" data-screen-label="01 MonetizeNow?">
         <div class="cover-body">
           <!-- Session stamp: condensed mono label top-left -->
           <div class="label muted" data-anim="fade-in" data-delay="0">
@@ -1418,7 +1418,7 @@
           <div class="rule" data-anim="reveal-right" data-delay="1"></div>
 
           <!-- Display title: roman + italic accent -->
-          <h1 class="display" data-anim="fade-up" data-delay="2">
+          <h1 class="display" data-anim="fade-up" data-delay="2" data-od-field="headline">
             Monetize<br /><em>Now?</em>
           </h1>
 
@@ -1432,7 +1432,7 @@
               color: var(--c-fg-2);
             "
             data-anim="fade-up"
-            data-delay="3"
+            data-delay="3" data-od-field="body"
           >
             A strategy decision memo on whether OpenDesign monetizes the
             plugin registry now, or holds — options, risks, and the
@@ -1448,7 +1448,7 @@
       </section>
 
       <!-- ═══════ SLIDE 2 · CHAPTER dark ════════════════════════════════════ -->
-      <section class="slide dark slide--chapter">
+      <section class="slide dark slide--chapter" data-layout-id="dark-2" data-screen-label="02 Why this decision can't wait another quarter">
         <!-- Chapter number: mono label -->
         <div class="chapter-num" data-anim="fade-in" data-delay="0">
           01 · Why
@@ -1460,7 +1460,7 @@
           class="h1"
           style="max-width: 62%; margin-bottom: var(--gap-md)"
           data-anim="fade-up"
-          data-delay="2"
+          data-delay="2" data-od-field="headline"
         >
           Why this decision can't wait another <em>quarter</em>
         </h1>
@@ -1469,7 +1469,7 @@
           class="lead muted"
           style="max-width: 50%"
           data-anim="fade-up"
-          data-delay="3"
+          data-delay="3" data-od-field="body"
         >
           The plugin registry passed 217 plugins and 300 contributors this
           year. Two publishers have already asked, in writing, to charge for
@@ -1479,7 +1479,7 @@
       </section>
 
       <!-- ═══════ SLIDE 3 · STATEMENT dark ══════════════════════════════════ -->
-      <section class="slide dark slide--statement">
+      <section class="slide dark slide--statement" data-layout-id="dark-3" data-screen-label="03 Hold full monetization. Launch a 20-publisher paid-tier pilot in Q4, a">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1491,7 +1491,7 @@
         <div class="slide-body">
           <div class="statement-body">
             <!-- Kicker -->
-            <div class="kicker" data-anim="fade-in" data-delay="1">
+            <div class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
               The Answer
             </div>
             <!-- Gold rule -->
@@ -1501,7 +1501,7 @@
               class="h1"
               style="max-width: 68%"
               data-anim="fade-up"
-              data-delay="3"
+              data-delay="3" data-od-field="headline"
             >
               Hold full monetization. Launch a 20-publisher paid-tier pilot in
               Q4, and <em>revisit</em> at 50K paying seats.
@@ -1516,7 +1516,7 @@
       </section>
 
       <!-- ═══════ SLIDE 4 · SPLIT light ═════════════════════════════════════ -->
-      <section class="slide light slide--split">
+      <section class="slide light slide--split" data-layout-id="light" data-screen-label="04 Sales fields this question every quarter we don't answer">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span
@@ -1538,20 +1538,20 @@
         <div class="slide-body">
           <!-- Left: text content -->
           <div class="split-text" data-anim="fade-up" data-delay="1">
-            <div class="kicker">Two Publishers Already Asked</div>
-            <h2 class="h2">
+            <div class="kicker" data-od-field="kicker">Two Publishers Already Asked</div>
+            <h2 class="h2" data-od-field="headline">
               Sales fields this question every quarter we don't answer
             </h2>
-            <p class="lead" style="color: var(--c-fg-light-2)">
+            <p class="lead" style="color: var(--c-fg-light-2)" data-od-field="body">
               The moment we build a payments rail, we've decided registry
               economics for every future contributor — not just the two who
               asked.
             </p>
             <!-- Bullet list -->
             <ul class="bullet-list" style="font-size: var(--sz-body)">
-              <li>No revenue model has been tested against real registry usage</li>
-              <li>A free registry is the top reason authors cite for contributing</li>
-              <li>Every competitor with a paid marketplace still fights take-rate backlash</li>
+              <li data-od-field="detail.2">No revenue model has been tested against real registry usage</li>
+              <li data-od-field="detail.3">A free registry is the top reason authors cite for contributing</li>
+              <li data-od-field="detail.4">Every competitor with a paid marketplace still fights take-rate backlash</li>
             </ul>
           </div>
 
@@ -1584,7 +1584,7 @@
                 >Image Placeholder</span
               >
             </div>
-            <p class="img-caption" style="color: var(--c-fg-light-3)">
+            <p class="img-caption" style="color: var(--c-fg-light-3)" data-od-field="detail.5">
               OpenDesign · plugin registry submission funnel
             </p>
           </div>
@@ -1597,7 +1597,7 @@
       </section>
 
       <!-- ═══════ SLIDE 5 · STATS dark ═══════════════════════════════════════ -->
-      <section class="slide dark slide--stats">
+      <section class="slide dark slide--stats" data-layout-id="dark-4" data-screen-label="05 Three numbers that framed this memo">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1608,7 +1608,7 @@
 
         <div class="slide-body">
           <!-- Headline above stats -->
-          <h2 class="h2" data-anim="fade-up" data-delay="1">
+          <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
             Three numbers that framed this memo
           </h2>
 
@@ -1645,12 +1645,12 @@
       </section>
 
       <!-- ═══════ SLIDE 6 · QUOTE dark ═══════════════════════════════════════ -->
-      <section class="slide dark slide--quote">
+      <section class="slide dark slide--quote" data-layout-id="dark-5" data-screen-label="06 Slide 6">
         <!-- Opening quote mark in accent gold -->
         <div class="quote-mark" data-anim="fade-in" data-delay="0">"</div>
 
         <!-- Quote body: large italic serif -->
-        <p class="quote-text" data-anim="fade-up" data-delay="1">
+        <p class="quote-text" data-anim="fade-up" data-delay="1" data-od-field="body">
           I built this plugin for the credit, not the money. Charge me a
           listing fee and I'll fork it somewhere free.
         </p>
@@ -1663,7 +1663,7 @@
       </section>
 
       <!-- ═══════ SLIDE 7 · LIST light ═══════════════════════════════════════ -->
-      <section class="slide light slide--list">
+      <section class="slide light slide--list" data-layout-id="light-2" data-screen-label="07 Three options the strategy team modeled">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span
@@ -1685,11 +1685,11 @@
         <div class="slide-body">
           <!-- Left column: intro -->
           <div class="list-head" data-anim="fade-up" data-delay="1">
-            <div class="kicker">Options</div>
-            <h2 class="h2">
+            <div class="kicker" data-od-field="kicker">Options</div>
+            <h2 class="h2" data-od-field="headline">
               Three options the strategy team <em>modeled</em>
             </h2>
-            <p class="body" style="color: var(--c-fg-light-2)">
+            <p class="body" style="color: var(--c-fg-light-2)" data-od-field="body">
               Each path trades near-term revenue against registry growth.
               None of them is free.
             </p>
@@ -1697,17 +1697,17 @@
 
           <!-- Right column: bullets -->
           <ul class="bullet-list" data-anim="fade-up" data-delay="2">
-            <li>
+            <li data-od-field="detail.2">
               Monetize now: 20% platform fee across every paid plugin, launched broadly
             </li>
-            <li>
+            <li data-od-field="detail.3">
               Hold: keep the registry fully free, revisit the question in 2027
             </li>
-            <li>
+            <li data-od-field="detail.4">
               Pilot: 20 hand-picked publishers, capped opt-in fee, Q4 2026 launch
             </li>
-            <li>Recommended path: the pilot, gated by a 50K-seat revisit clause</li>
-            <li>Every path is reviewed monthly by Finance regardless of choice</li>
+            <li data-od-field="detail.5">Recommended path: the pilot, gated by a 50K-seat revisit clause</li>
+            <li data-od-field="detail.6">Every path is reviewed monthly by Finance regardless of choice</li>
           </ul>
         </div>
 
@@ -1718,7 +1718,7 @@
       </section>
 
       <!-- ═══════ SLIDE 8 · COMPARE dark ════════════════════════════════════ -->
-      <section class="slide dark slide--compare">
+      <section class="slide dark slide--compare" data-layout-id="dark-6" data-screen-label="08 Turn on a 20% fee across the whole registry">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1731,34 +1731,34 @@
           <!-- Left panel: Before -->
           <div class="compare-panel left" data-anim="fade-up" data-delay="1">
             <div class="compare-label">Option A · Monetize Now</div>
-            <h3 class="h3">
+            <h3 class="h3" data-od-field="headline">
               Turn on a 20% fee across the whole registry
             </h3>
-            <p class="lead" style="color: var(--c-fg-2)">
+            <p class="lead" style="color: var(--c-fg-2)" data-od-field="body">
               Fastest path to revenue, but the contributor survey says 12% of
               authors would stop publishing the week it ships.
             </p>
             <ul class="bullet-list" style="font-size: var(--sz-body)">
-              <li>Projected $2.1M ARR in year one</li>
-              <li>No control group to test pricing tolerance first</li>
-              <li>Directly contradicts the "free and open" pitch to new authors</li>
+              <li data-od-field="detail.2">Projected $2.1M ARR in year one</li>
+              <li data-od-field="detail.3">No control group to test pricing tolerance first</li>
+              <li data-od-field="detail.4">Directly contradicts the "free and open" pitch to new authors</li>
             </ul>
           </div>
 
           <!-- Right panel: After -->
           <div class="compare-panel right" data-anim="fade-up" data-delay="2">
             <div class="compare-label after">Option C · Pilot (Recommended)</div>
-            <h3 class="h3">
+            <h3 class="h3" data-od-field="detail.5">
               20 publishers, capped fee, opt-in, <em>Q4 2026</em>
             </h3>
-            <p class="lead" style="color: var(--c-fg-2)">
+            <p class="lead" style="color: var(--c-fg-2)" data-od-field="detail.6">
               Tests real willingness-to-pay without touching the free tier
               the other 197+ plugins rely on.
             </p>
             <ul class="bullet-list" style="font-size: var(--sz-body)">
-              <li>Projected $180K ARR in the pilot, fully reversible</li>
-              <li>Publishers self-select, no forced migration</li>
-              <li>Data gate at 50K paying seats before any wider rollout</li>
+              <li data-od-field="detail.7">Projected $180K ARR in the pilot, fully reversible</li>
+              <li data-od-field="detail.8">Publishers self-select, no forced migration</li>
+              <li data-od-field="detail.9">Data gate at 50K paying seats before any wider rollout</li>
             </ul>
           </div>
         </div>
@@ -1777,7 +1777,7 @@
            Right col: 2x2 mixed-font stat grid (DM Sans number + Source Serif italic suffix)
            Bottom: analysis line + sources footer
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--editorial">
+      <section class="slide dark slide--editorial" data-layout-id="dark-7" data-screen-label="09 Editorial headline with one accented word for emphasis.">
         <!-- Chrome: section marker left, issue ID right -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1794,7 +1794,7 @@
         </div>
 
         <!-- Headline: roman serif + single italic gold word -->
-        <h2 class="editorial-hl" data-anim="fade-up" data-delay="2">
+        <h2 class="editorial-hl" data-anim="fade-up" data-delay="2" data-od-field="headline">
           Editorial headline with one <em>accented</em> word for emphasis.
         </h2>
 
@@ -1896,7 +1896,7 @@
       </section>
 
       <!-- ═══════ SLIDE 10 · DENSE dark ══════════════════════════════════════ -->
-      <section class="slide dark slide--dense">
+      <section class="slide dark slide--dense" data-layout-id="dark-8" data-screen-label="10 Long-form headline that frames the central tradeoff">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1906,7 +1906,7 @@
         </div>
 
         <!-- Headline with italic gold emphasis -->
-        <h2 class="dense-hl" data-anim="fade-up" data-delay="1">
+        <h2 class="dense-hl" data-anim="fade-up" data-delay="1" data-od-field="headline">
           Long-form headline that frames the <em>central</em> tradeoff
         </h2>
 
@@ -1914,17 +1914,17 @@
         <div class="dense-cols slide-body" data-anim="fade-up" data-delay="2">
           <!-- Left column -->
           <div class="dense-col">
-            <h4>[Argument A]</h4>
-            <p>
+            <h4 data-od-field="detail.1">[Argument A]</h4>
+            <p data-od-field="body">
               Use this paragraph to explain the first side of the argument.
               Include one <em>emphasized phrase</em> when a key idea needs
               extra weight.
             </p>
-            <p>
+            <p data-od-field="detail.3">
               Add a second paragraph with supporting evidence, operational
               detail, or a short example that strengthens the case.
             </p>
-            <p>
+            <p data-od-field="detail.4">
               Close the column with the implication. Make the logic clear
               enough that the reader understands the recommended action.
             </p>
@@ -1932,17 +1932,17 @@
 
           <!-- Right column -->
           <div class="dense-col">
-            <h4>[Argument B]</h4>
-            <p>
+            <h4 data-od-field="detail.5">[Argument B]</h4>
+            <p data-od-field="detail.6">
               Use this paragraph to explain the second side of the argument.
               Highlight the contrasting principle with an
               <em>emphasized phrase.</em>
             </p>
-            <p>
+            <p data-od-field="detail.7">
               Add a second paragraph with supporting detail. This column should
               feel like a deliberate counterweight to the first column.
             </p>
-            <p>
+            <p data-od-field="detail.8">
               Close with the practical takeaway, linking the argument back to
               the decision the deck is meant to support.
             </p>
@@ -1956,7 +1956,7 @@
       </section>
 
       <!-- ═══════ SLIDE 11 · STATEMENT dark (replaces broken fullbleed) ════════════════ -->
-      <section class="slide dark slide--statement">
+      <section class="slide dark slide--statement" data-layout-id="dark-9" data-screen-label="11 A second statement slide can reinforce the argument with a sharper clo">
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
             >[Perspective]</span
@@ -1965,7 +1965,7 @@
         </div>
         <div class="slide-body">
           <div class="statement-body">
-            <div class="kicker" data-anim="fade-in" data-delay="1">
+            <div class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
               [Kicker Label]
             </div>
             <div class="rule" data-anim="reveal-right" data-delay="2"></div>
@@ -1973,7 +1973,7 @@
               class="h1"
               style="max-width: 68%"
               data-anim="fade-up"
-              data-delay="3"
+              data-delay="3" data-od-field="headline"
             >
               A second statement slide can reinforce the argument with a
               sharper <em>closing</em> line.
@@ -1987,9 +1987,9 @@
       </section>
 
       <!-- ═══════ SLIDE 12 · END dark ════════════════════════════════════════ -->
-      <section class="slide dark slide--end">
+      <section class="slide dark slide--end" data-layout-id="dark-10" data-screen-label="12 Closing headline with one emphasized phrase.">
         <!-- Kicker: organization placeholder -->
-        <div class="kicker" data-anim="fade-in" data-delay="0">
+        <div class="kicker" data-anim="fade-in" data-delay="0" data-od-field="kicker">
           [Organization]
         </div>
 
@@ -2001,7 +2001,7 @@
           class="h1"
           style="max-width: 55%"
           data-anim="fade-up"
-          data-delay="2"
+          data-delay="2" data-od-field="headline"
         >
           Closing headline with one <em>emphasized</em> phrase.
         </h1>
@@ -2011,21 +2011,21 @@
           class="lead muted"
           style="max-width: 42%"
           data-anim="fade-up"
-          data-delay="3"
+          data-delay="3" data-od-field="body"
         >
           [Author Name] · [email@example.com] · [website.example]
         </p>
       </section>
 
       <!-- SLIDE 11 · CHART  (dark — bar chart with gold accent bar) -->
-      <section class="slide slide--chart dark">
+      <section class="slide slide--chart dark" data-layout-id="slide-chart" data-screen-label="13 Chart headline with emphasis">
         <header class="slide-chrome">
           <span class="label muted">§ [Metrics]</span>
           <span class="label muted">13</span>
         </header>
         <div class="slide-body">
           <div class="chart-header">
-            <h2 class="h2" data-anim="fade-up" data-delay="0">
+            <h2 class="h2" data-anim="fade-up" data-delay="0" data-od-field="headline">
               Chart headline with <em>emphasis</em>
             </h2>
             <span class="caption muted" data-anim="fade-in" data-delay="1"
@@ -2062,7 +2062,7 @@
             </div>
             <div class="chart-baseline"></div>
           </div>
-          <p class="chart-source" data-anim="fade-in" data-delay="3">
+          <p class="chart-source" data-anim="fade-in" data-delay="3" data-od-field="body">
             Source: [Source] · [Period]
           </p>
         </div>
@@ -2073,13 +2073,13 @@
       </section>
 
       <!-- SLIDE 12 · DIAGRAM  (light cream — 4-step investment process) -->
-      <section class="slide slide--diagram light">
+      <section class="slide slide--diagram light" data-layout-id="slide-diagram" data-screen-label="14 Four-step process with emphasis">
         <header class="slide-chrome">
           <span class="label muted">Process</span>
           <span class="label muted">14</span>
         </header>
         <div class="slide-body">
-          <h2 class="h2" data-anim="fade-up" data-delay="0">
+          <h2 class="h2" data-anim="fade-up" data-delay="0" data-od-field="headline">
             Four-step process with <em>emphasis</em>
           </h2>
           <div class="flow" data-anim="fade-up" data-delay="1">
@@ -2123,7 +2123,7 @@
       </section>
 
       <!-- ═══════ SLIDE 13 · PIE CHART dark ════════════════════════════════ -->
-      <section class="slide dark slide--pie">
+      <section class="slide dark slide--pie" data-layout-id="dark-11" data-screen-label="15 Breakdown by category">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -2134,7 +2134,7 @@
 
         <div class="slide-body">
           <!-- Headline -->
-          <h2 class="h2" data-anim="fade-up" data-delay="1">
+          <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
             Breakdown by <em>category</em>
           </h2>
 
@@ -2182,7 +2182,7 @@
             </div>
           </div>
 
-          <p class="chart-source" data-anim="fade-in" data-delay="3">
+          <p class="chart-source" data-anim="fade-in" data-delay="3" data-od-field="body">
             Source: [Source] · [Period]
           </p>
         </div>
@@ -2194,7 +2194,7 @@
       </section>
 
       <!-- ═══════ SLIDE 14 · PYRAMID dark ══════════════════════════════════ -->
-      <section class="slide dark slide--pyramid">
+      <section class="slide dark slide--pyramid" data-layout-id="dark-12" data-screen-label="16 The priority hierarchy">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -2205,7 +2205,7 @@
 
         <div class="slide-body">
           <!-- Headline -->
-          <h2 class="h2" data-anim="fade-up" data-delay="1">
+          <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
             The priority <em>hierarchy</em>
           </h2>
 
@@ -2247,7 +2247,7 @@
       </section>
 
       <!-- ═══════ SLIDE 15 · VERTICAL TIMELINE dark ═════════════════════════ -->
-      <section class="slide dark slide--vtimeline">
+      <section class="slide dark slide--vtimeline" data-layout-id="dark-13" data-screen-label="17 From starting point to current state">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -2257,7 +2257,7 @@
         </div>
 
         <!-- Section headline with italic em -->
-        <h2 class="vt-hl" data-anim="fade-up" data-delay="1">
+        <h2 class="vt-hl" data-anim="fade-up" data-delay="1" data-od-field="headline">
           From starting point to <em>current state</em>
         </h2>
 
@@ -2268,7 +2268,7 @@
           <div class="vt-spine"></div>
           <div class="vt-content">
             <div class="vt-title">Milestone One</div>
-            <p class="vt-body">
+            <p class="vt-body" data-od-field="body">
               Describe the first milestone and the outcome it produced.
             </p>
           </div>
@@ -2278,7 +2278,7 @@
           <div class="vt-spine"></div>
           <div class="vt-content">
             <div class="vt-title">Milestone Two</div>
-            <p class="vt-body">
+            <p class="vt-body" data-od-field="detail.2">
               Describe the second milestone. Use <em>emphasis</em> for the key
               implication.
             </p>
@@ -2289,7 +2289,7 @@
           <div class="vt-spine"></div>
           <div class="vt-content">
             <div class="vt-title">Milestone Three</div>
-            <p class="vt-body">
+            <p class="vt-body" data-od-field="detail.3">
               Describe the third milestone and how the scope changed.
             </p>
           </div>
@@ -2299,7 +2299,7 @@
           <div class="vt-spine"></div>
           <div class="vt-content">
             <div class="vt-title">Milestone Four</div>
-            <p class="vt-body">
+            <p class="vt-body" data-od-field="detail.4">
               Describe the current milestone and the <em>focus area</em> it
               represents.
             </p>
@@ -2313,7 +2313,7 @@
       </section>
 
       <!-- ═══════ SLIDE 16 · CYCLE PROCESS dark ════════════════════════════ -->
-      <section class="slide dark slide--cycle">
+      <section class="slide dark slide--cycle" data-layout-id="dark-14" data-screen-label="18 The operating cycle">
         <!-- Chrome bar -->
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -2324,7 +2324,7 @@
 
         <div class="slide-body">
           <!-- Headline -->
-          <h2 class="h2" data-anim="fade-up" data-delay="1">
+          <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
             The <em>operating</em> cycle
           </h2>
 

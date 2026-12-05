@@ -798,8 +798,8 @@
 <deck-stage width="1920" height="1080">
 
   <!-- 1. COVER -->
-  <section class="slide s-cover" data-label="01 Cover">
-    <div class="eyebrow">Consulting</div>
+  <section class="slide s-cover" data-label="01 Cover" data-layout-id="s-cover" data-screen-label="01 Modernize Now.">
+    <div class="eyebrow" data-od-field="kicker">Consulting</div>
     <div class="swatches" aria-hidden="true">
       <i style="background:var(--pink)"></i>
       <i style="background:var(--lemon)"></i>
@@ -807,8 +807,8 @@
     </div>
     <div class="stack">
       <div class="kicker">Meridian Mutual Insurance · Digital-Transformation Roadmap</div>
-      <h1>Modernize <em>Now.</em></h1>
-      <div class="lede">A 90-day diagnosis, three sequenced bets, and the operating rhythm to land them — built for Meridian's executive committee and board risk committee.</div>
+      <h1 data-od-field="headline">Modernize <em>Now.</em></h1>
+      <div class="lede" data-od-field="body">A 90-day diagnosis, three sequenced bets, and the operating rhythm to land them — built for Meridian's executive committee and board risk committee.</div>
     </div>
     <div class="footer">
       <span>Meridian Mutual Insurance</span>
@@ -817,16 +817,16 @@
   </section>
 
   <!-- 2. FOREWORD -->
-  <section class="slide s-foreword" data-label="02 Foreword">
-    <div class="eyebrow">Governing Thought</div>
+  <section class="slide s-foreword" data-label="02 Foreword" data-layout-id="s-foreword" data-screen-label="02 Slide 2">
+    <div class="eyebrow" data-od-field="kicker">Governing Thought</div>
     <div class="pagedot">ii</div>
     <div class="col-l">
-      <p class="opener">Meridian's core systems are now the constraint on growth, not the balance sheet.</p>
+      <p class="opener" data-od-field="body">Meridian's core systems are now the constraint on growth, not the balance sheet.</p>
     </div>
     <div class="col-r">
-      <p>Underwriting talent is strong. Capital is strong. But a 34-year-old policy administration system caps how fast Meridian can price, bind, and pay — and every competitor built after 2015 already prices in seconds.</p>
-      <p>This is not a technology refresh. It is a three-year capital allocation decision: where to modernize, where to partner, and where to retire complexity outright.</p>
-      <p>What follows is the diagnosis, the three paths we evaluated, the recommended sequence, and the specific decisions we need from this steering committee before quarter-end.</p>
+      <p data-od-field="detail.1">Underwriting talent is strong. Capital is strong. But a 34-year-old policy administration system caps how fast Meridian can price, bind, and pay — and every competitor built after 2015 already prices in seconds.</p>
+      <p data-od-field="detail.2">This is not a technology refresh. It is a three-year capital allocation decision: where to modernize, where to partner, and where to retire complexity outright.</p>
+      <p data-od-field="detail.3">What follows is the diagnosis, the three paths we evaluated, the recommended sequence, and the specific decisions we need from this steering committee before quarter-end.</p>
       <div class="signoff">— Engagement team, Digital Transformation Practice</div>
     </div>
     <div class="footer">
@@ -836,36 +836,36 @@
   </section>
 
   <!-- 3. THE METHOD -->
-  <section class="slide s-method" data-label="03 Diagnosis">
-    <div class="eyebrow">Diagnosis</div>
+  <section class="slide s-method" data-label="03 Diagnosis" data-layout-id="s-method" data-screen-label="03 A 34-year-old core">
+    <div class="eyebrow" data-od-field="kicker">Diagnosis</div>
     <div class="pagedot">iii</div>
     <div class="grid">
       <div class="step pink">
         <div class="n">i.</div>
         <div>
-          <h3>A 34-year-old core</h3>
-          <p>The policy administration system was built for paper renewals; every digital feature since has been bolted on, not designed in.</p>
+          <h3 data-od-field="headline">A 34-year-old core</h3>
+          <p data-od-field="body">The policy administration system was built for paper renewals; every digital feature since has been bolted on, not designed in.</p>
         </div>
       </div>
       <div class="step lemon">
         <div class="n">ii.</div>
         <div>
-          <h3>Pricing takes 11 days</h3>
-          <p>Actuarial changes queue behind a single mainframe release train shared with claims and billing.</p>
+          <h3 data-od-field="detail.2">Pricing takes 11 days</h3>
+          <p data-od-field="detail.3">Actuarial changes queue behind a single mainframe release train shared with claims and billing.</p>
         </div>
       </div>
       <div class="step blush">
         <div class="n">iii.</div>
         <div>
-          <h3>Claims leak $40M a year</h3>
-          <p>Manual triage and rekeyed data drive an 18% error rate on first-notice-of-loss, feeding loss-ratio drift.</p>
+          <h3 data-od-field="detail.4">Claims leak $40M a year</h3>
+          <p data-od-field="detail.5">Manual triage and rekeyed data drive an 18% error rate on first-notice-of-loss, feeding loss-ratio drift.</p>
         </div>
       </div>
       <div class="step sage">
         <div class="n">iv.</div>
         <div>
-          <h3>Talent is voting with its feet</h3>
-          <p>Two senior underwriting leads left this year citing tooling, not comp — the system is now a retention risk.</p>
+          <h3 data-od-field="detail.6">Talent is voting with its feet</h3>
+          <p data-od-field="detail.7">Two senior underwriting leads left this year citing tooling, not comp — the system is now a retention risk.</p>
         </div>
       </div>
     </div>
@@ -876,30 +876,30 @@
   </section>
 
   <!-- 4. INSIGHTS (reference) -->
-  <section class="slide s-insights" data-label="04 Options">
-    <div class="eyebrow">Three paths considered</div>
+  <section class="slide s-insights" data-label="04 Options" data-layout-id="s-insights" data-screen-label="04 Modernize">
+    <div class="eyebrow" data-od-field="kicker">Three paths considered</div>
     <div class="pagedot">iv</div>
     <div class="row">
-      <div class="card pink">
+      <div class="card pink" data-od-item="cards.0">
         <div class="head">
-          <h3 class="serif">Modernize</h3>
+          <h3 class="serif" data-od-field="headline">Modernize</h3>
           <div class="sub">the core</div>
         </div>
-        <p>Replatform policy administration onto a modern core over 30 months. Highest capability upside, highest execution risk.</p>
+        <p data-od-field="cards.0.desc">Replatform policy administration onto a modern core over 30 months. Highest capability upside, highest execution risk.</p>
       </div>
-      <div class="card lemon">
+      <div class="card lemon" data-od-item="cards.1">
         <div class="head">
-          <h3 class="serif">Partner</h3>
+          <h3 class="serif" data-od-field="cards.1.title">Partner</h3>
           <div class="sub">& embed</div>
         </div>
-        <p>License a modern core-as-a-service and integrate via API, preserving underwriting IP while renting the plumbing.</p>
+        <p data-od-field="cards.1.desc">License a modern core-as-a-service and integrate via API, preserving underwriting IP while renting the plumbing.</p>
       </div>
-      <div class="card blush">
+      <div class="card blush" data-od-item="cards.2">
         <div class="head">
-          <h3 class="serif">Sunset</h3>
+          <h3 class="serif" data-od-field="cards.2.title">Sunset</h3>
           <div class="sub">& migrate</div>
         </div>
-        <p>Retire the legacy core into a managed run-off and migrate only active books, freeing budget for growth lines.</p>
+        <p data-od-field="cards.2.desc">Retire the legacy core into a managed run-off and migrate only active books, freeing budget for growth lines.</p>
       </div>
     </div>
     <div class="footer">
@@ -909,13 +909,13 @@
   </section>
 
   <!-- 5. A CLOSER LOOK (full bleed) -->
-  <section class="slide s-closer" data-label="05 The Recommendation">
-    <div class="eyebrow">The recommendation</div>
+  <section class="slide s-closer" data-label="05 The Recommendation" data-layout-id="s-closer" data-screen-label="05 Rent the core.">
+    <div class="eyebrow" data-od-field="kicker">The recommendation</div>
     <div class="pagedot">v</div>
     <div class="center">
       <div class="marker">the governing thought</div>
-      <h2>Rent the <em>core.</em></h2>
-      <p>Meridian doesn't need to build a policy admin system from scratch to compete on speed. License a proven core-as-a-service for the two growth lines now, and reserve a full core replatform for year three, once the operating model has proven it can absorb change.</p>
+      <h2 data-od-field="headline">Rent the <em>core.</em></h2>
+      <p data-od-field="body">Meridian doesn't need to build a policy admin system from scratch to compete on speed. License a proven core-as-a-service for the two growth lines now, and reserve a full core replatform for year three, once the operating model has proven it can absorb change.</p>
     </div>
     <div class="footer">
       <span>Meridian Mutual Insurance</span>
@@ -924,19 +924,19 @@
   </section>
 
   <!-- 6. BY THE NUMBERS -->
-  <section class="slide s-numbers" data-label="06 By the Numbers">
-    <div class="eyebrow">By the numbers</div>
+  <section class="slide s-numbers" data-label="06 By the Numbers" data-layout-id="s-numbers" data-screen-label="06 Slide 6">
+    <div class="eyebrow" data-od-field="kicker">By the numbers</div>
     <div class="pagedot">vi</div>
     <div class="grid">
-      <div class="stat a">
+      <div class="stat a" data-od-field="detail.0">
         <div class="lab serif-it" style="font-size:30px">combined ratio,<br/>three points above the peer median.</div>
         <div class="v">106<em>%</em></div>
       </div>
-      <div class="stat b">
+      <div class="stat b" data-od-field="detail.1">
         <div class="v">11<em>d</em></div>
         <div class="lab">average days to push a rate change through the shared release train.</div>
       </div>
-      <div class="stat c">
+      <div class="stat c" data-od-field="detail.2">
         <div class="v">$40<em>M</em></div>
         <div class="lab">in annual claims leakage traced to manual FNOL rekeying.</div>
       </div>
@@ -948,12 +948,12 @@
   </section>
 
   <!-- 7. IN THEIR WORDS -->
-  <section class="slide s-quote" data-label="07 In Their Words">
-    <div class="eyebrow">In their words</div>
+  <section class="slide s-quote" data-label="07 In Their Words" data-layout-id="s-quote" data-screen-label="07 Slide 7">
+    <div class="eyebrow" data-od-field="kicker">In their words</div>
     <div class="pagedot">vii</div>
     <div class="center">
       <div class="qmark">"</div>
-      <blockquote>We've debated a core replacement for <em>six</em> years. This is the first plan where I can tell the board exactly what changes in year one.</blockquote>
+      <blockquote data-od-field="headline">We've debated a core replacement for <em>six</em> years. This is the first plan where I can tell the board exactly what changes in year one.</blockquote>
       <div class="attr">
         Chief Operating Officer
         <span class="role">Meridian Mutual Insurance</span>
@@ -966,34 +966,34 @@
   </section>
 
   <!-- 8. WHAT WE'LL DO NEXT -->
-  <section class="slide s-next" data-label="08 Priorities">
-    <div class="eyebrow">Priorities for the next 90 days</div>
+  <section class="slide s-next" data-label="08 Priorities" data-layout-id="s-next" data-screen-label="08 Three moves,then we scale.">
+    <div class="eyebrow" data-od-field="kicker">Priorities for the next 90 days</div>
     <div class="pagedot">viii</div>
     <div class="grid">
       <div class="panel l">
-        <h2>Three moves,<br/><em>then</em> we scale.</h2>
-        <p>Each priority ships a working capability before the next one starts — no big-bang cutover, no 18-month blackout.</p>
+        <h2 data-od-field="headline">Three moves,<br/><em>then</em> we scale.</h2>
+        <p data-od-field="body">Each priority ships a working capability before the next one starts — no big-bang cutover, no 18-month blackout.</p>
       </div>
       <div class="panel r">
         <div class="item pink">
           <div class="n">i.</div>
           <div>
-            <h3>Stand up the integration layer</h3>
-            <p>API gateway between the legacy core and the new partner platform. Owner: architecture. By: week 6.</p>
+            <h3 data-od-field="detail.2">Stand up the integration layer</h3>
+            <p data-od-field="detail.3">API gateway between the legacy core and the new partner platform. Owner: architecture. By: week 6.</p>
           </div>
         </div>
         <div class="item lemon">
           <div class="n">ii.</div>
           <div>
-            <h3>Pilot on one growth line</h3>
-            <p>Route small-commercial quoting through the new core; legacy stays system of record. Owner: product. By: week 12.</p>
+            <h3 data-od-field="detail.4">Pilot on one growth line</h3>
+            <p data-od-field="detail.5">Route small-commercial quoting through the new core; legacy stays system of record. Owner: product. By: week 12.</p>
           </div>
         </div>
         <div class="item blush">
           <div class="n">iii.</div>
           <div>
-            <h3>Instrument the leakage</h3>
-            <p>Deploy FNOL triage automation in claims. Owner: claims ops. By: end of quarter.</p>
+            <h3 data-od-field="detail.6">Instrument the leakage</h3>
+            <p data-od-field="detail.7">Deploy FNOL triage automation in claims. Owner: claims ops. By: end of quarter.</p>
           </div>
         </div>
       </div>
@@ -1005,14 +1005,14 @@
   </section>
 
   <!-- 9. CONSULT -->
-  <section class="slide s-consult" data-label="09 Workstream Detail">
-    <div class="eyebrow">Workstream Detail</div>
+  <section class="slide s-consult" data-label="09 Workstream Detail" data-layout-id="s-consult" data-screen-label="09 Three workstreams carry the roadmap — governance, the investment case,">
+    <div class="eyebrow" data-od-field="kicker">Workstream Detail</div>
     <div class="pagedot">ix</div>
     <div class="action">
       <div class="tag">Steering brief</div>
-      <h2>Three workstreams carry the roadmap — governance, the investment case, and the guardrails that keep the board comfortable.</h2>
+      <h2 data-od-field="headline">Three workstreams carry the roadmap — governance, the investment case, and the guardrails that keep the board comfortable.</h2>
     </div>
-    <div class="body">
+    <div class="body" data-od-field="body">
       <div class="col">
         <h3>Governance</h3>
         <p><strong style="color:var(--ink); font-weight:500">Weekly steering, monthly board flash.</strong> A joint Meridian–vendor steering committee owns scope; the CIO chairs, and the transformation office runs the cadence.</p>
@@ -1047,12 +1047,12 @@
   </section>
 
   <!-- 10. CHART -->
-  <section class="slide s-chart" data-label="10 Value Capture">
-    <div class="eyebrow">Value capture, by horizon</div>
+  <section class="slide s-chart" data-label="10 Value Capture" data-layout-id="s-chart" data-screen-label="10 Savings outpacespend by month 14.">
+    <div class="eyebrow" data-od-field="kicker">Value capture, by horizon</div>
     <div class="pagedot">x</div>
     <div class="left">
-      <h2>Savings <em>outpace</em><br/>spend by month 14.</h2>
-      <p>Claims-leakage recovery and faster quote-to-bind start paying back before the core-replatform decision gate, de-risking the year-three commitment. Curve shapes are illustrative.</p>
+      <h2 data-od-field="headline">Savings <em>outpace</em><br/>spend by month 14.</h2>
+      <p data-od-field="body">Claims-leakage recovery and faster quote-to-bind start paying back before the core-replatform decision gate, de-risking the year-three commitment. Curve shapes are illustrative.</p>
       <div class="legend">
         <div class="li"><i style="background:var(--pink)"></i> Cumulative savings</div>
         <div class="li"><i style="background:var(--lemon)"></i> Cumulative spend</div>
@@ -1089,42 +1089,42 @@
   </section>
 
   <!-- 11. PROCESS -->
-  <section class="slide s-process" data-label="11 The Roadmap">
-    <div class="eyebrow">The roadmap</div>
+  <section class="slide s-process" data-label="11 The Roadmap" data-layout-id="s-process" data-screen-label="11 Five phases,36 months.">
+    <div class="eyebrow" data-od-field="kicker">The roadmap</div>
     <div class="pagedot">xi</div>
     <div class="head">
-      <h2>Five phases,<br/><em>36</em> months.</h2>
-      <div class="sub">The same operating rhythm each phase follows, from diagnosis to institutionalized change.</div>
+      <h2 data-od-field="headline">Five phases,<br/><em>36</em> months.</h2>
+      <div class="sub" data-od-field="body">The same operating rhythm each phase follows, from diagnosis to institutionalized change.</div>
     </div>
     <div class="flow">
       <div class="node n1">
         <div class="n">i.</div>
-        <h3>Diagnose</h3>
-        <p>Root-cause the core constraint and quantify leakage. Complete — this deck.</p>
+        <h3 data-od-field="detail.1">Diagnose</h3>
+        <p data-od-field="detail.2">Root-cause the core constraint and quantify leakage. Complete — this deck.</p>
         <svg class="arrow" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16 H26 M20 9 L26 16 L20 23"/></svg>
       </div>
       <div class="node n2">
         <div class="n">ii.</div>
-        <h3>Design the target state</h3>
-        <p>Target operating model, API contracts, and the investment case, board-approved.</p>
+        <h3 data-od-field="detail.3">Design the target state</h3>
+        <p data-od-field="detail.4">Target operating model, API contracts, and the investment case, board-approved.</p>
         <svg class="arrow" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16 H26 M20 9 L26 16 L20 23"/></svg>
       </div>
       <div class="node n3">
         <div class="n">iii.</div>
-        <h3>Pilot</h3>
-        <p>One growth line live on the partner core; legacy stays system of record.</p>
+        <h3 data-od-field="detail.5">Pilot</h3>
+        <p data-od-field="detail.6">One growth line live on the partner core; legacy stays system of record.</p>
         <svg class="arrow" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16 H26 M20 9 L26 16 L20 23"/></svg>
       </div>
       <div class="node n4">
         <div class="n">iv.</div>
-        <h3>Scale</h3>
-        <p>Expand to remaining commercial lines; begin core-replatform discovery.</p>
+        <h3 data-od-field="detail.7">Scale</h3>
+        <p data-od-field="detail.8">Expand to remaining commercial lines; begin core-replatform discovery.</p>
         <svg class="arrow" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 16 H26 M20 9 L26 16 L20 23"/></svg>
       </div>
       <div class="node n5">
         <div class="n">v.</div>
-        <h3>Institutionalize</h3>
-        <p>The new core is system of record; the change cadence becomes business as usual.</p>
+        <h3 data-od-field="detail.9">Institutionalize</h3>
+        <p data-od-field="detail.10">The new core is system of record; the change cadence becomes business as usual.</p>
       </div>
     </div>
     <div class="timeline">
@@ -1137,12 +1137,12 @@
   </section>
 
   <!-- 12. COMPARISON MATRIX -->
-  <section class="slide s-matrix" data-label="12 The Ask">
-    <div class="eyebrow">Options, scored — and the ask</div>
+  <section class="slide s-matrix" data-label="12 The Ask" data-layout-id="s-matrix" data-screen-label="12 Approve the pilotby Friday.">
+    <div class="eyebrow" data-od-field="kicker">Options, scored — and the ask</div>
     <div class="pagedot">xii</div>
     <div class="head">
-      <h2>Approve the <em>pilot</em><br/>by Friday.</h2>
-      <div class="sub">The three paths, scored against the levers the board cares about. We're asking for the $6M year-one partner integration, a named pilot owner, and the month-22 breakeven review as a standing board item.</div>
+      <h2 data-od-field="headline">Approve the <em>pilot</em><br/>by Friday.</h2>
+      <div class="sub" data-od-field="body">The three paths, scored against the levers the board cares about. We're asking for the $6M year-one partner integration, a named pilot owner, and the month-22 breakeven review as a standing board item.</div>
     </div>
     <div class="table">
       <div class="cell head-row">Lever</div>
@@ -1151,24 +1151,24 @@
       <div class="cell head-row">Sunset & Migrate</div>
 
       <div class="cell row-label">Time to first value</div>
-      <div class="cell"><span class="pill yes">6 months</span></div>
-      <div class="cell"><span class="pill no">22 months</span></div>
-      <div class="cell"><span class="pill part">9 months</span></div>
+      <div class="cell"><span class="pill yes" data-od-field="detail.1">6 months</span></div>
+      <div class="cell"><span class="pill no" data-od-field="detail.2">22 months</span></div>
+      <div class="cell"><span class="pill part" data-od-field="detail.3">9 months</span></div>
 
       <div class="cell row-label">3-year cost</div>
-      <div class="cell"><span class="pill yes">$18M</span></div>
-      <div class="cell"><span class="pill no">$41M</span></div>
-      <div class="cell"><span class="pill note">$9M, capped upside</span></div>
+      <div class="cell"><span class="pill yes" data-od-field="detail.4">$18M</span></div>
+      <div class="cell"><span class="pill no" data-od-field="detail.5">$41M</span></div>
+      <div class="cell"><span class="pill note" data-od-field="detail.6">$9M, capped upside</span></div>
 
       <div class="cell row-label">Execution risk</div>
-      <div class="cell"><span class="pill yes">Moderate</span></div>
-      <div class="cell"><span class="pill no">High</span></div>
-      <div class="cell"><span class="pill part">Low</span></div>
+      <div class="cell"><span class="pill yes" data-od-field="detail.7">Moderate</span></div>
+      <div class="cell"><span class="pill no" data-od-field="detail.8">High</span></div>
+      <div class="cell"><span class="pill part" data-od-field="detail.9">Low</span></div>
 
       <div class="cell row-label last">Capability retained</div>
-      <div class="cell last"><span class="pill yes">Underwriting IP stays in-house</span></div>
-      <div class="cell last"><span class="pill no">Full control, slower</span></div>
-      <div class="cell last"><span class="pill note">Growth lines only</span></div>
+      <div class="cell last"><span class="pill yes" data-od-field="detail.10">Underwriting IP stays in-house</span></div>
+      <div class="cell last"><span class="pill no" data-od-field="detail.11">Full control, slower</span></div>
+      <div class="cell last"><span class="pill note" data-od-field="detail.12">Growth lines only</span></div>
     </div>
     <div class="footer">
       <span>Meridian Mutual Insurance</span>
