@@ -1574,7 +1574,7 @@
        Lead sentence in muted warm gray below the headline.
        Bottom meta bar: team and round/version info.
        ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide slide--cover light">
+      <section class="slide slide--cover light" data-layout-id="slide-cover" data-screen-label="01 Base-EditingSickle Cell">
         <!-- Sidebar: research context above, date below -->
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Academic Research</span>
@@ -1599,7 +1599,7 @@
 
         <div class="cover-body">
           <!-- Display headline: weight 200, two lines -->
-          <h1 class="display" data-anim="fade-up" data-delay="2">
+          <h1 class="display" data-anim="fade-up" data-delay="2" data-od-field="headline">
             Base-Editing<br />Sickle Cell
           </h1>
 
@@ -1616,7 +1616,7 @@
             class="lead muted"
             data-anim="fade-up"
             data-delay="4"
-            style="max-width: 55%"
+            style="max-width: 55%" data-od-field="body"
           >
             A grant committee brief: reactivating fetal hemoglobin with an
             adenine base editor to correct sickle-cell disease without a
@@ -1630,7 +1630,7 @@
           <span class="label muted">NIH NHLBI R01 · Renewal Year 1</span>
         </div>
       </section>
-      <section class="slide slide--chapter dark">
+      <section class="slide slide--chapter dark" data-layout-id="slide-chapter" data-screen-label="02 Two therapies now treatsickle-cell at the genome">
         <!-- Sidebar on dark: adapts automatically via .dark .sidebar-label -->
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Field Map</span>
@@ -1646,7 +1646,7 @@
         <div class="chapter-rule" data-anim="reveal-right" data-delay="2"></div>
 
         <!-- Chapter headline: weight 200, very large -->
-        <h2 class="h1" data-anim="fade-up" data-delay="3">
+        <h2 class="h1" data-anim="fade-up" data-delay="3" data-od-field="headline">
           Two therapies now treat<br />sickle-cell at the genome
         </h2>
 
@@ -1659,14 +1659,14 @@
             color: var(--c-fg-3);
           "
           data-anim="fade-up"
-          data-delay="4"
+          data-delay="4" data-od-field="body"
         >
           Since 2023, Casgevy and Lyfgenia have shown ex vivo genome editing
           can functionally cure sickle-cell disease — but both depend on a
           double-strand break and myeloablative conditioning.
         </p>
       </section>
-      <section class="slide slide--statement light">
+      <section class="slide slide--statement light" data-layout-id="slide-statement" data-screen-label="03 Nuclease editing cures patients, but the double-strand break itself is">
         <!-- Sidebar: three contextual labels -->
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">2026</span>
@@ -1683,7 +1683,7 @@
         <!-- Statement body: centered vertically -->
         <div class="statement-body">
           <!-- Objective label in mono muted at top of content area -->
-          <p class="kicker" data-anim="fade-in" data-delay="1">
+          <p class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
             The gap · HbF reactivation
           </p>
 
@@ -1692,7 +1692,7 @@
             class="h1"
             data-anim="fade-up"
             data-delay="2"
-            style="max-width: 65%"
+            style="max-width: 65%" data-od-field="headline"
           >
             Nuclease editing cures patients, but the double-strand break
             itself is now the safety question the field cannot ignore.
@@ -1713,7 +1713,7 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--split light">
+      <section class="slide slide--split light" data-layout-id="slide-split" data-screen-label="04 An adenine base editor, not a nuclease">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Approach</span>
           <span class="sidebar-label">2026</span>
@@ -1729,11 +1729,11 @@
         <div class="slide-body">
           <!-- Left: text content -->
           <div class="split-text">
-            <p class="kicker" data-anim="fade-in" data-delay="1">The Approach</p>
-            <h2 class="h2" data-anim="fade-up" data-delay="2">
+            <p class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">The Approach</p>
+            <h2 class="h2" data-anim="fade-up" data-delay="2" data-od-field="headline">
               An adenine base editor, not a nuclease
             </h2>
-            <p class="lead muted" data-anim="fade-up" data-delay="3">
+            <p class="lead muted" data-anim="fade-up" data-delay="3" data-od-field="body">
               ABE8e installs a single A&gt;G edit at the HBG1/HBG2 −113
               promoter site, recreating a naturally occurring hereditary
               persistence of fetal hemoglobin (HPFH) variant — no
@@ -1746,16 +1746,16 @@
               data-anim="fade-up"
               data-delay="4"
             >
-              <li>Delivered as mRNA + sgRNA ribonucleoprotein via electroporation into autologous CD34+ HSPCs</li>
-              <li>No viral vector integration — edited cells re-infused after non-genotoxic conditioning</li>
-              <li>Mimics a benign HPFH allele already documented in three unaffected carrier families</li>
+              <li data-od-field="detail.3">Delivered as mRNA + sgRNA ribonucleoprotein via electroporation into autologous CD34+ HSPCs</li>
+              <li data-od-field="detail.4">No viral vector integration — edited cells re-infused after non-genotoxic conditioning</li>
+              <li data-od-field="detail.5">Mimics a benign HPFH allele already documented in three unaffected carrier families</li>
             </ul>
           </div>
 
           <!-- Right: image with caption -->
           <div class="split-image" data-anim="fade-in" data-delay="3">
             <div class="img-placeholder">Image placeholder</div>
-            <p class="img-caption">
+            <p class="img-caption" data-od-field="detail.6">
               Base-editing schematic · HBG1/HBG2 promoter locus
             </p>
           </div>
@@ -1767,7 +1767,7 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--stats light">
+      <section class="slide slide--stats light" data-layout-id="slide-stats" data-screen-label="05 What the preclinical data shows">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">By the Numbers</span>
           <span class="sidebar-label">2026</span>
@@ -1781,7 +1781,7 @@
 
         <!-- Stats body: headline + three-col stat grid -->
         <div class="slide-body">
-          <h2 class="h2" data-anim="fade-up" data-delay="1">
+          <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
             What the preclinical data shows
           </h2>
 
@@ -1792,30 +1792,30 @@
             data-delay="2"
           >
             <!-- Stat 1: editing efficiency -->
-            <div class="stat-card">
+            <div class="stat-card" data-od-item="cards.0">
               <div class="stat-value">68%</div>
-              <p class="stat-label muted">
+              <p class="stat-label muted" data-od-field="cards.0.desc">
                 Editing efficiency achieved in CD34+ HSPCs across three independent donor lots
               </p>
-              <p class="stat-note">Sanger + deep sequencing · n=3 donors</p>
+              <p class="stat-note" data-od-field="detail.2">Sanger + deep sequencing · n=3 donors</p>
             </div>
 
             <!-- Stat 2: HbF induction -->
-            <div class="stat-card">
+            <div class="stat-card" data-od-item="cards.1">
               <div class="stat-value">41%</div>
-              <p class="stat-label muted">
+              <p class="stat-label muted" data-od-field="cards.1.desc">
                 Fetal hemoglobin induced per edited allele, above the 20% threshold linked to clinical benefit
               </p>
-              <p class="stat-note">HPLC hemoglobin quantification</p>
+              <p class="stat-note" data-od-field="detail.4">HPLC hemoglobin quantification</p>
             </div>
 
             <!-- Stat 3: off-target rate -->
-            <div class="stat-card">
+            <div class="stat-card" data-od-item="cards.2">
               <div class="stat-value">&lt;0.1%</div>
-              <p class="stat-label muted">
+              <p class="stat-label muted" data-od-field="cards.2.desc">
                 Off-target editing detected at the top 10 CIRCLE-seq nominated sites
               </p>
-              <p class="stat-note">Whole-genome + targeted amplicon sequencing</p>
+              <p class="stat-note" data-od-field="detail.6">Whole-genome + targeted amplicon sequencing</p>
             </div>
           </div>
         </div>
@@ -1826,7 +1826,7 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--list light">
+      <section class="slide slide--list light" data-layout-id="slide-list" data-screen-label="06 Four aims carry the proposal">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Study Design</span>
           <span class="sidebar-label">2026</span>
@@ -1841,11 +1841,11 @@
         <!-- List body: left head + right bullets -->
         <div class="slide-body">
           <div class="list-head">
-            <p class="kicker" data-anim="fade-in" data-delay="1">What's inside</p>
-            <h2 class="h2" data-anim="fade-up" data-delay="2">
+            <p class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">What's inside</p>
+            <h2 class="h2" data-anim="fade-up" data-delay="2" data-od-field="headline">
               Four aims carry the proposal
             </h2>
-            <p class="body muted" data-anim="fade-up" data-delay="3">
+            <p class="body muted" data-anim="fade-up" data-delay="3" data-od-field="body">
               Each aim retires a specific risk before the next begins — the
               design a study section expects to see.
             </p>
@@ -1853,13 +1853,13 @@
 
           <!-- Five bullets: weight-300 lead size, em dash markers -->
           <ul class="bullet-list" data-anim="fade-up" data-delay="3">
-            <li>Aim 1 — Optimize on-target editing and HbF induction across donor genotypes</li>
-            <li>Aim 2 — Xenograft safety: engraftment, off-target burden, clonal composition at 16 weeks</li>
-            <li>
+            <li data-od-field="detail.3">Aim 1 — Optimize on-target editing and HbF induction across donor genotypes</li>
+            <li data-od-field="detail.4">Aim 2 — Xenograft safety: engraftment, off-target burden, clonal composition at 16 weeks</li>
+            <li data-od-field="detail.5">
               Aim 3 — GMP-compatible manufacturing and potency assay lock for IND filing
             </li>
-            <li>Aim 4 — First-in-human Phase 1 dose-and-safety trial design</li>
-            <li>
+            <li data-od-field="detail.6">Aim 4 — First-in-human Phase 1 dose-and-safety trial design</li>
+            <li data-od-field="detail.7">
               Milestone-gated go/no-go criteria reviewed by an independent safety board at each transition
             </li>
           </ul>
@@ -1871,7 +1871,7 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--compare light">
+      <section class="slide slide--compare light" data-layout-id="slide-compare" data-screen-label="07 Allogeneic transplant or nuclease editing">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Standard vs Proposed</span>
           <span class="sidebar-label">2026</span>
@@ -1888,29 +1888,29 @@
           <!-- Left panel: current state -->
           <div class="compare-panel left" data-anim="fade-up" data-delay="1">
             <div class="compare-label">Current Standard Care</div>
-            <h3 class="h3">Allogeneic transplant or nuclease editing</h3>
-            <p class="lead muted">
+            <h3 class="h3" data-od-field="headline">Allogeneic transplant or nuclease editing</h3>
+            <p class="lead muted" data-od-field="body">
               Both cures that exist today carry real costs: a matched donor, or a permanent double-strand break.
             </p>
             <ul class="bullet-list" style="font-size: var(--sz-body)">
-              <li>Allo-HSCT requires a matched sibling donor — available to under 15% of patients</li>
-              <li>Casgevy/Lyfgenia use Cas9 nuclease cuts, with documented large-deletion and mosaic-loss events</li>
-              <li>Both require myeloablative busulfan conditioning</li>
+              <li data-od-field="detail.2">Allo-HSCT requires a matched sibling donor — available to under 15% of patients</li>
+              <li data-od-field="detail.3">Casgevy/Lyfgenia use Cas9 nuclease cuts, with documented large-deletion and mosaic-loss events</li>
+              <li data-od-field="detail.4">Both require myeloablative busulfan conditioning</li>
             </ul>
           </div>
 
           <!-- Right panel: proposed state -->
           <div class="compare-panel right" data-anim="fade-up" data-delay="2">
             <div class="compare-label after">Proposed Base-Editing Approach</div>
-            <h3 class="h3">Autologous, cut-free, non-genotoxic</h3>
-            <p class="lead muted">
+            <h3 class="h3" data-od-field="detail.5">Autologous, cut-free, non-genotoxic</h3>
+            <p class="lead muted" data-od-field="detail.6">
               No donor search, no double-strand break, and a conditioning
               regimen designed to spare marrow reserve.
             </p>
             <ul class="bullet-list" style="font-size: var(--sz-body)">
-              <li>Autologous cells — every patient is their own donor</li>
-              <li>Base editing installs the edit without cutting both DNA strands</li>
-              <li>Antibody-based conditioning under evaluation to avoid busulfan toxicity</li>
+              <li data-od-field="detail.7">Autologous cells — every patient is their own donor</li>
+              <li data-od-field="detail.8">Base editing installs the edit without cutting both DNA strands</li>
+              <li data-od-field="detail.9">Antibody-based conditioning under evaluation to avoid busulfan toxicity</li>
             </ul>
           </div>
         </div>
@@ -1921,14 +1921,14 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--quote dark">
+      <section class="slide slide--quote dark" data-layout-id="slide-quote" data-screen-label="08 Slide 8">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Investigator Voice</span>
           <span class="sidebar-label">2026</span>
         </div>
 
         <!-- Quote text: Lora italic, large, no decoration -->
-        <p class="quote-text" data-anim="fade-up" data-delay="1">
+        <p class="quote-text" data-anim="fade-up" data-delay="1" data-od-field="body">
           "The mutation we're installing already exists in nature, in people
           who never developed sickle-cell symptoms. We're not engineering
           something new — we're restoring a state biology already proved was
@@ -1951,7 +1951,7 @@
           </span>
         </div>
       </section>
-      <section class="slide slide--dense light">
+      <section class="slide slide--dense light" data-layout-id="slide-dense" data-screen-label="09 Why this proposal changes the risk calculus">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Analysis</span>
           <span class="sidebar-label">2026</span>
@@ -1964,7 +1964,7 @@
         </header>
 
         <!-- Dense headline -->
-        <h2 class="dense-hl" data-anim="fade-up" data-delay="1">
+        <h2 class="dense-hl" data-anim="fade-up" data-delay="1" data-od-field="headline">
           Why this proposal changes the risk calculus
         </h2>
 
@@ -1973,21 +1973,21 @@
           <div class="dense-cols" data-anim="fade-up" data-delay="2">
             <!-- Left column: Significance -->
             <div class="dense-col">
-              <h4>Significance</h4>
-              <p>
+              <h4 data-od-field="detail.1">Significance</h4>
+              <p data-od-field="body">
                 Sickle-cell disease affects roughly 100,000 Americans and an
                 estimated 20 million people worldwide, disproportionately
                 Black and of African, Middle Eastern, and South Asian
                 descent — a population underserved by rare-disease research
                 investment.
               </p>
-              <p>
+              <p data-od-field="detail.3">
                 The two approved genome-editing therapies proved the concept
                 but priced it near $2.2 million per patient and paired it
                 with a genotoxic conditioning regimen many eligible patients
                 are too sick to tolerate.
               </p>
-              <p>
+              <p data-od-field="detail.4">
                 A base-editing approach that avoids double-strand breaks
                 addresses the two objections raised most often in FDA and
                 NIH safety reviews of first-generation gene-editing
@@ -1998,18 +1998,18 @@
 
             <!-- Right column: Innovation -->
             <div class="dense-col">
-              <h4>Innovation</h4>
-              <p>
+              <h4 data-od-field="detail.5">Innovation</h4>
+              <p data-od-field="detail.6">
                 This is the first R01-supported program to target the
                 HBG1/HBG2 promoter directly with a base editor rather than
                 editing BCL11A, the erythroid enhancer targeted by Casgevy.
               </p>
-              <p>
+              <p data-od-field="detail.7">
                 Because the edit recreates a naturally occurring HPFH allele,
                 the safety argument rests on decades of clinical observation
                 of unaffected carriers, not solely on new animal data.
               </p>
-              <p>
+              <p data-od-field="detail.8">
                 The proposal is scoped narrowly: four aims, one edit, one
                 delivery method — built to answer a reviewer's first question
                 ("why will this work when others have tried") rather than to
@@ -2025,7 +2025,7 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--chart light">
+      <section class="slide slide--chart light" data-layout-id="slide-chart" data-screen-label="10 Editing efficiency across three donor lots">
         <header class="slide-chrome">
           <span class="label muted">Preclinical Evidence</span>
           <span class="label muted">11</span>
@@ -2036,7 +2036,7 @@
               class="h2"
               style="font-weight: 200"
               data-anim="fade-up"
-              data-delay="0"
+              data-delay="0" data-od-field="headline"
             >
               Editing efficiency across three donor lots
             </h2>
@@ -2069,7 +2069,7 @@
             </div>
             <div class="chart-baseline"></div>
           </div>
-          <p class="chart-source" data-anim="fade-in" data-delay="3">
+          <p class="chart-source" data-anim="fade-in" data-delay="3" data-od-field="body">
             Preclinical data · n=3 independent CD34+ HSPC donor lots · Aim 1
             target shown for reference
           </p>
@@ -2079,7 +2079,7 @@
           <span class="label muted">11 / 16</span>
         </footer>
       </section>
-      <section class="slide slide--diagram light">
+      <section class="slide slide--diagram light" data-layout-id="slide-diagram" data-screen-label="11 From bench to IND filing">
         <header class="slide-chrome">
           <span class="label muted">Project Timeline</span>
           <span class="label muted">12</span>
@@ -2089,7 +2089,7 @@
             class="h2"
             style="font-weight: 200"
             data-anim="fade-up"
-            data-delay="0"
+            data-delay="0" data-od-field="headline"
           >
             From bench to IND filing
           </h2>
@@ -2135,7 +2135,7 @@
           <span class="label muted">12 / 16</span>
         </footer>
       </section>
-      <section class="slide slide--pie light">
+      <section class="slide slide--pie light" data-layout-id="slide-pie" data-screen-label="12 How the $2.98M direct budget breaks down">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Budget</span>
           <span class="sidebar-label">2026</span>
@@ -2151,7 +2151,7 @@
             class="h2"
             style="font-weight: 200"
             data-anim="fade-up"
-            data-delay="1"
+            data-delay="1" data-od-field="headline"
           >
             How the $2.98M direct budget breaks down
           </h2>
@@ -2215,11 +2215,11 @@
                 <span class="pie-item-label">Sequencing &amp; Off-Target Assays</span>
                 <span class="pie-item-val">15%</span>
               </div>
-              <p class="pie-total">Total direct costs · 4-year R01 budget</p>
+              <p class="pie-total" data-od-field="body">Total direct costs · 4-year R01 budget</p>
             </div>
           </div>
 
-          <p class="chart-source" data-anim="fade-in" data-delay="3">
+          <p class="chart-source" data-anim="fade-in" data-delay="3" data-od-field="detail.2">
             Budget justification, Section 5.3 · figures rounded
           </p>
         </div>
@@ -2228,7 +2228,7 @@
           <span class="label muted">Okonkwo Lab · 2026</span>
         </footer>
       </section>
-      <section class="slide slide--vtimeline light">
+      <section class="slide slide--vtimeline light" data-layout-id="slide-vtimeline" data-screen-label="13 Four years, four go/no-go gates">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Milestones</span>
           <span class="sidebar-label">2026</span>
@@ -2239,7 +2239,7 @@
           <span class="label muted">14</span>
         </header>
 
-        <h2 class="vt-hl" data-anim="fade-up" data-delay="1">
+        <h2 class="vt-hl" data-anim="fade-up" data-delay="1" data-od-field="headline">
           Four years, four go/no-go gates
         </h2>
 
@@ -2250,7 +2250,7 @@
             <div class="vt-spine"></div>
             <div class="vt-content">
               <div class="vt-title">Construct lock</div>
-              <p class="vt-body">
+              <p class="vt-body" data-od-field="body">
                 Guide RNA and base-editor variant selected; ≥60% editing
                 efficiency confirmed across all three donor genotypes.
               </p>
@@ -2260,7 +2260,7 @@
             <div class="vt-spine"></div>
             <div class="vt-content">
               <div class="vt-title">Safety gate</div>
-              <p class="vt-body">
+              <p class="vt-body" data-od-field="detail.2">
                 16-week xenograft engraftment and off-target sequencing
                 complete; independent safety board reviews go/no-go.
               </p>
@@ -2270,7 +2270,7 @@
             <div class="vt-spine"></div>
             <div class="vt-content">
               <div class="vt-title">Manufacturing lock</div>
-              <p class="vt-body">
+              <p class="vt-body" data-od-field="detail.3">
                 GMP-compatible process transferred; potency assay validated
                 for IND-enabling studies.
               </p>
@@ -2280,7 +2280,7 @@
             <div class="vt-spine"></div>
             <div class="vt-content">
               <div class="vt-title">IND submission</div>
-              <p class="vt-body">
+              <p class="vt-body" data-od-field="detail.4">
                 Pre-IND meeting held with FDA; Phase 1 protocol and consent
                 documents finalized for submission.
               </p>
@@ -2293,7 +2293,7 @@
           <span class="label muted">14</span>
         </footer>
       </section>
-      <section class="slide slide--cycle light">
+      <section class="slide slide--cycle light" data-layout-id="slide-cycle" data-screen-label="14 How risk is reviewed, not just disclosed">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Risk Review</span>
           <span class="sidebar-label">2026</span>
@@ -2309,7 +2309,7 @@
             class="h2"
             style="font-weight: 200"
             data-anim="fade-up"
-            data-delay="1"
+            data-delay="1" data-od-field="headline"
           >
             How risk is reviewed, not just disclosed
           </h2>
@@ -2319,7 +2319,7 @@
             <div class="cycle-step">
               <div class="cycle-num">01</div>
               <div class="cycle-title">Identify</div>
-              <p class="cycle-desc">
+              <p class="cycle-desc" data-od-field="body">
                 Off-target sites nominated by CIRCLE-seq and computational
                 prediction before any editing begins.
               </p>
@@ -2330,7 +2330,7 @@
             <div class="cycle-step">
               <div class="cycle-num">02</div>
               <div class="cycle-title">Assess</div>
-              <p class="cycle-desc">
+              <p class="cycle-desc" data-od-field="detail.2">
                 Whole-genome and targeted amplicon sequencing quantify
                 editing at every nominated site per donor lot.
               </p>
@@ -2345,7 +2345,7 @@
             <div class="cycle-step">
               <div class="cycle-num">04</div>
               <div class="cycle-title">Monitor</div>
-              <p class="cycle-desc">
+              <p class="cycle-desc" data-od-field="detail.3">
                 An independent data and safety monitoring board reviews
                 cumulative findings at each aim's go/no-go gate.
               </p>
@@ -2356,7 +2356,7 @@
             <div class="cycle-step">
               <div class="cycle-num">03</div>
               <div class="cycle-title">Mitigate</div>
-              <p class="cycle-desc">
+              <p class="cycle-desc" data-od-field="detail.4">
                 High-fidelity editor variants and dose titration substituted
                 wherever off-target signal exceeds 0.1%.
               </p>
@@ -2369,7 +2369,7 @@
           <span class="label muted">15</span>
         </footer>
       </section>
-      <section class="slide slide--pyramid light" data-slide="17">
+      <section class="slide slide--pyramid light" data-slide="17" data-layout-id="slide-pyramid" data-screen-label="15 How this preliminary work adds up">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Contribution</span>
           <span class="sidebar-label">2026</span>
@@ -2381,15 +2381,15 @@
         </header>
 
         <div class="slide-body">
-          <p class="kicker" data-anim="fade-in" data-delay="1">
+          <p class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
             Contribution
           </p>
 
-          <h2 class="h2" data-anim="fade-up" data-delay="2">
+          <h2 class="h2" data-anim="fade-up" data-delay="2" data-od-field="headline">
             How this preliminary work adds up
           </h2>
 
-          <p class="lead muted" data-anim="fade-up" data-delay="3">
+          <p class="lead muted" data-anim="fade-up" data-delay="3" data-od-field="body">
             From bench validation to a therapy request the committee can fund
           </p>
 
@@ -2408,14 +2408,14 @@
           <span class="label muted">R01 HL178453</span>
         </footer>
       </section>
-      <section class="slide slide--end light">
+      <section class="slide slide--end light" data-layout-id="slide-end" data-screen-label="16 What dose, in which patients, should the Phase 1 trial test first?">
         <div class="slide-sidebar" data-anim="fade-in" data-delay="0">
           <span class="sidebar-label">Next Question</span>
           <span class="sidebar-label">2026</span>
         </div>
 
         <!-- Kicker: team attribution in muted mono -->
-        <p class="kicker" data-anim="fade-in" data-delay="1">Next Question</p>
+        <p class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">Next Question</p>
 
         <!-- Thin rule -->
         <div
@@ -2430,7 +2430,7 @@
           class="h1"
           data-anim="fade-up"
           data-delay="3"
-          style="max-width: 55%"
+          style="max-width: 55%" data-od-field="headline"
         >
           What dose, in which patients, should the Phase 1 trial test first?
         </h2>
@@ -2440,7 +2440,7 @@
           class="lead muted"
           data-anim="fade-up"
           data-delay="4"
-          style="max-width: 42%; margin-top: var(--gap-md)"
+          style="max-width: 42%; margin-top: var(--gap-md)" data-od-field="body"
         >
           We are requesting a one-year no-cost extension supplement to fund a
           natural-history cohort of 30 pediatric and adult sickle-cell

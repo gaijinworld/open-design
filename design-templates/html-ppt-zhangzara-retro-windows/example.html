@@ -532,7 +532,7 @@
 <div class="crt-overlay"></div>
 
 <!-- ======================== SLIDE 1: TITLE / SPLASH ======================== -->
-<div class="slide active" id="slide-0">
+<div class="slide active" id="slide-0" data-layout-id="slide-1" data-screen-label="01 SPOT THE PHISH">
   <div class="win-window" style="max-width: 720px;">
     <div class="win-titlebar">
       <div class="win-title-left">
@@ -547,7 +547,7 @@
     </div>
     <div class="win-body flex flex-col items-center justify-center" style="padding: 40px;">
       <div class="hourglass mb-3">&#x1F3A3;</div>
-      <h1 class="pixel-font text-blue text-center" style="font-size: 24px; line-height: 1.8; margin-bottom: 28px;">SPOT THE PHISH</h1>
+      <h1 class="pixel-font text-blue text-center" style="font-size: 24px; line-height: 1.8; margin-bottom: 28px;" data-od-field="headline">SPOT THE PHISH</h1>
 
       <div class="panel-sunken mb-3" style="width: 100%; max-width: 540px;">
         <div class="marquee-container">
@@ -555,7 +555,7 @@
         </div>
       </div>
 
-      <p class="text-sm text-gray text-center mb-3">The tells, the drill, and what to do in the first 60 seconds.</p>
+      <p class="text-sm text-gray text-center mb-3" data-od-field="body">The tells, the drill, and what to do in the first 60 seconds.</p>
 
       <div class="progress-bar mb-3" style="max-width: 480px;">
         <div class="progress-fill" style="width: 100%;"></div>
@@ -568,13 +568,13 @@
       </div>
 
       <hr class="retro" style="width: 100%; margin-top: 28px;">
-      <p class="text-xs text-gray">All Employees &bull; 20 Minutes &bull; Required Annually</p>
+      <p class="text-xs text-gray" data-od-field="detail.2">All Employees &bull; 20 Minutes &bull; Required Annually</p>
     </div>
   </div>
 </div>
 
 <!-- ======================== SLIDE 2: AGENDA ======================== -->
-<div class="slide" id="slide-1">
+<div class="slide" id="slide-1" data-layout-id="slide-2" data-screen-label="02 Slide 2">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">A</div><span>AGENDA.TXT</span></div>
@@ -582,21 +582,21 @@
     </div>
     <div class="win-body">
       <div class="shrink-0">
-        <p class="text-lg text-blue" style="font-weight: bold;">Today's Phishing Awareness Training</p>
-        <p class="text-sm text-gray mb-1">Select an item to navigate. Use keyboard shortcuts for faster access.</p>
+        <p class="text-lg text-blue" style="font-weight: bold;" data-od-field="body">Today's Phishing Awareness Training</p>
+        <p class="text-sm text-gray mb-1" data-od-field="detail.1">Select an item to navigate. Use keyboard shortcuts for faster access.</p>
         <hr class="retro">
       </div>
 
       <div class="grid-2 gap-4 flex-1" style="min-height: 0;">
         <div class="group-box flex flex-col">
-          <span class="group-box-title">Primary Items</span>
+          <span class="group-box-title" data-od-field="headline">Primary Items</span>
           <div class="flex-1 flex flex-col justify-center">
             <ul class="retro-list">
-              <li>Why Phishing Still Wins</li>
-              <li>Attempts Blocked by Quarter</li>
-              <li>The 5 Tells of a Fake Email</li>
-              <li>Attacks by Channel</li>
-              <li>Reporting Metrics Dashboard</li>
+              <li data-od-field="detail.2">Why Phishing Still Wins</li>
+              <li data-od-field="detail.3">Attempts Blocked by Quarter</li>
+              <li data-od-field="detail.4">The 5 Tells of a Fake Email</li>
+              <li data-od-field="detail.5">Attacks by Channel</li>
+              <li data-od-field="detail.6">Reporting Metrics Dashboard</li>
             </ul>
           </div>
         </div>
@@ -604,11 +604,11 @@
           <span class="group-box-title">Secondary Items</span>
           <div class="flex-1 flex flex-col justify-center">
             <ul class="retro-list">
-              <li>The First 60 Seconds Playbook</li>
-              <li>Live Drill, Step by Step</li>
-              <li>Report Phish &amp; What Happens Next</li>
-              <li>Practice: 3 Sample Emails</li>
-              <li>Open Discussion &amp; Q&amp;A Session</li>
+              <li data-od-field="detail.7">The First 60 Seconds Playbook</li>
+              <li data-od-field="detail.8">Live Drill, Step by Step</li>
+              <li data-od-field="detail.9">Report Phish &amp; What Happens Next</li>
+              <li data-od-field="detail.10">Practice: 3 Sample Emails</li>
+              <li data-od-field="detail.11">Open Discussion &amp; Q&amp;A Session</li>
             </ul>
           </div>
         </div>
@@ -637,7 +637,7 @@
 </div>
 
 <!-- ======================== SLIDE 3: EXECUTIVE SUMMARY ======================== -->
-<div class="slide" id="slide-2">
+<div class="slide" id="slide-2" data-layout-id="slide-3" data-screen-label="03 Slide 3">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">R</div><span>README.DOC</span></div>
@@ -645,19 +645,19 @@
     </div>
     <div class="win-body">
       <div class="panel-raised mb-3 shrink-0" style="background: var(--white); padding: 18px;">
-        <p class="text-xl text-blue" style="font-size: 24px;">Why Phishing Still Wins</p>
+        <p class="text-xl text-blue" style="font-size: 24px;" data-od-field="body">Why Phishing Still Wins</p>
       </div>
 
       <div class="flex-1 flex flex-col gap-4" style="min-height: 0;">
-        <p class="text-md" style="line-height: 1.7;">
+        <p class="text-md" style="line-height: 1.7;" data-od-field="detail.1">
           Last quarter, phishing was the initial entry point in the majority of the incidents our security team investigated. Attackers don't need to break in &mdash; they only need one employee to click one link, in the six seconds it takes to skim an inbox. This module builds the reflex that stops that click.
         </p>
 
         <div class="grid-2 gap-4 flex-1" style="min-height: 0;">
           <div class="group-box flex flex-col">
-            <span class="group-box-title">The Problem</span>
+            <span class="group-box-title" data-od-field="headline">The Problem</span>
             <div class="flex-1 flex flex-col justify-center">
-              <p class="text-md" style="line-height: 1.7;">
+              <p class="text-md" style="line-height: 1.7;" data-od-field="detail.2">
                 Modern phishing spoofs real coworkers, vendors, and even IT itself. Messages arrive at 8:58am with a fake calendar invite or invoice, timed for when you're moving fast. One click can hand over a password, an MFA code, or a live session token.
               </p>
             </div>
@@ -665,7 +665,7 @@
           <div class="group-box flex flex-col">
             <span class="group-box-title">The Defense</span>
             <div class="flex-1 flex flex-col justify-center">
-              <p class="text-md" style="line-height: 1.7;">
+              <p class="text-md" style="line-height: 1.7;" data-od-field="detail.3">
                 Pause before you click. Verify the sender's real domain. Hover every link before trusting it. Report suspicious mail with the Phish Alert button &mdash; Security triages every report, and reporting is never the wrong call.
               </p>
             </div>
@@ -674,17 +674,17 @@
       </div>
 
       <div class="flex gap-4 mt-4 shrink-0">
-        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Reports / Qtr</p><p class="text-md" style="font-weight: bold;">1,340</p></div>
-        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Median Report Time</p><p class="text-md" style="font-weight: bold;">4m 12s</p></div>
-        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Training Completion</p><p class="text-md" style="font-weight: bold;">96%</p></div>
-        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Attacks Blocked</p><p class="text-md text-green" style="font-weight: bold;">312 this qtr</p></div>
+        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.4">Reports / Qtr</p><p class="text-md" style="font-weight: bold;" data-od-field="detail.5">1,340</p></div>
+        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.6">Median Report Time</p><p class="text-md" style="font-weight: bold;" data-od-field="detail.7">4m 12s</p></div>
+        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.8">Training Completion</p><p class="text-md" style="font-weight: bold;" data-od-field="detail.9">96%</p></div>
+        <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.10">Attacks Blocked</p><p class="text-md text-green" style="font-weight: bold;" data-od-field="detail.11">312 this qtr</p></div>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ======================== SLIDE 4: BAR CHART ======================== -->
-<div class="slide" id="slide-3">
+<div class="slide" id="slide-3" data-layout-id="slide-4" data-screen-label="04 Slide 4">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">D</div><span>DATAVIEW.CSV</span></div>
@@ -692,7 +692,7 @@
     </div>
     <div class="win-body">
       <div class="shrink-0 flex justify-between items-center mb-1">
-        <p class="text-lg text-blue" style="font-weight: bold;">Attempts Blocked by Quarter</p>
+        <p class="text-lg text-blue" style="font-weight: bold;" data-od-field="body">Attempts Blocked by Quarter</p>
         <div class="flex gap-2"><button class="btn-retro text-sm">Export</button><button class="btn-retro text-sm">Print</button></div>
       </div>
       <hr class="retro">
@@ -703,20 +703,20 @@
         </div>
         <div class="flex flex-col gap-4" style="min-height: 0;">
           <div class="group-box">
-            <span class="group-box-title">Highlights</span>
+            <span class="group-box-title" data-od-field="headline">Highlights</span>
             <ul class="retro-list">
-              <li>1,340 phishing emails reported this quarter</li>
-              <li>Median report time down to 4m 12s</li>
-              <li>312 real attacks stopped before a click</li>
+              <li data-od-field="detail.1">1,340 phishing emails reported this quarter</li>
+              <li data-od-field="detail.2">Median report time down to 4m 12s</li>
+              <li data-od-field="detail.3">312 real attacks stopped before a click</li>
             </ul>
           </div>
           <div class="panel-sunken flex-1" style="overflow: auto;">
             <table class="retro-table">
-              <tr><th>Metric</th><th>Count</th><th>Note</th></tr>
-              <tr><td>Reported Emails</td><td>1,340</td><td class="text-green" style="font-weight: bold;">this qtr</td></tr>
-              <tr><td>Confirmed Phish</td><td>312</td><td class="text-green" style="font-weight: bold;">blocked</td></tr>
-              <tr><td>Credentials Reset</td><td>6</td><td class="text-green" style="font-weight: bold;">contained</td></tr>
-              <tr><td>Training Completion</td><td>96%</td><td class="text-green" style="font-weight: bold;">all employees</td></tr>
+              <tr><th data-od-field="detail.4">Metric</th><th data-od-field="detail.5">Count</th><th data-od-field="detail.6">Note</th></tr>
+              <tr><td data-od-field="detail.7">Reported Emails</td><td data-od-field="detail.8">1,340</td><td class="text-green" style="font-weight: bold;" data-od-field="detail.9">this qtr</td></tr>
+              <tr><td data-od-field="detail.10">Confirmed Phish</td><td data-od-field="detail.11">312</td><td class="text-green" style="font-weight: bold;" data-od-field="detail.12">blocked</td></tr>
+              <tr><td data-od-field="detail.13">Credentials Reset</td><td data-od-field="detail.14">6</td><td class="text-green" style="font-weight: bold;" data-od-field="detail.15">contained</td></tr>
+              <tr><td data-od-field="detail.16">Training Completion</td><td data-od-field="detail.17">96%</td><td class="text-green" style="font-weight: bold;" data-od-field="detail.18">all employees</td></tr>
             </table>
           </div>
         </div>
@@ -734,7 +734,7 @@
 </div>
 
 <!-- ======================== SLIDE 5: TWO COLUMN FEATURES ======================== -->
-<div class="slide" id="slide-4">
+<div class="slide" id="slide-4" data-layout-id="slide-5" data-screen-label="05 Slide 5">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">F</div><span>FEATURES.INI</span></div>
@@ -742,15 +742,15 @@
     </div>
     <div class="win-body">
       <div class="shrink-0">
-        <p class="text-lg text-blue" style="font-weight: bold;">The 5 Tells of a Fake Email</p>
-        <p class="text-sm text-gray mb-1">Every real phishing sample from last quarter had at least one of these five signals.</p>
+        <p class="text-lg text-blue" style="font-weight: bold;" data-od-field="body">The 5 Tells of a Fake Email</p>
+        <p class="text-sm text-gray mb-1" data-od-field="detail.1">Every real phishing sample from last quarter had at least one of these five signals.</p>
         <hr class="retro">
       </div>
 
       <div class="grid-2 gap-5 flex-1 mt-2" style="min-height: 0;">
         <div class="flex flex-col gap-4" style="min-height: 0;">
           <div class="group-box flex-1 flex flex-col">
-            <span class="group-box-title">Tell Frequency (last quarter)</span>
+            <span class="group-box-title" data-od-field="headline">Tell Frequency (last quarter)</span>
             <div class="flex-1 flex flex-col justify-around">
               <div>
                 <div class="retro-check mb-1"><div class="check-box">x</div><span class="text-sm">Sender domain mismatch</span></div>
@@ -771,9 +771,9 @@
             </div>
           </div>
           <div class="panel-raised shrink-0">
-            <p class="text-sm text-gray mb-1">Emails Caught by These 5 Tells</p>
+            <p class="text-sm text-gray mb-1" data-od-field="detail.2">Emails Caught by These 5 Tells</p>
             <div class="progress-bar"><div class="progress-fill" style="width: 86%;"></div></div>
-            <p class="text-lg text-right mt-1" style="font-size: 20px; font-weight: bold;">86%</p>
+            <p class="text-lg text-right mt-1" style="font-size: 20px; font-weight: bold;" data-od-field="detail.3">86%</p>
           </div>
         </div>
 
@@ -781,16 +781,16 @@
           <div class="group-box flex-1 flex flex-col">
             <span class="group-box-title">Tell Details</span>
             <div class="flex-1 flex flex-col justify-around">
-              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;"><strong>Sender mismatch:</strong> Display name says "IT Help Desk" but the address is it-support@secure-mail-verify.com, not @company.com.</p></div>
-              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;"><strong>Urgency:</strong> "Your account will be suspended in 2 hours" or "Action required immediately" pressures you to skip verification.</p></div>
-              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;"><strong>Hidden links:</strong> Button reads "Reset Password" but hovering shows a link to a lookalike domain, not company.com.</p></div>
-              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;"><strong>Generic greeting:</strong> "Dear Valued Employee" instead of your name is a strong signal of a mass phishing campaign.</p></div>
+              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;" data-od-field="detail.4"><strong>Sender mismatch:</strong> Display name says "IT Help Desk" but the address is it-support@secure-mail-verify.com, not @company.com.</p></div>
+              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;" data-od-field="detail.5"><strong>Urgency:</strong> "Your account will be suspended in 2 hours" or "Action required immediately" pressures you to skip verification.</p></div>
+              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;" data-od-field="detail.6"><strong>Hidden links:</strong> Button reads "Reset Password" but hovering shows a link to a lookalike domain, not company.com.</p></div>
+              <div class="panel-sunken"><p class="text-sm" style="line-height: 1.6;" data-od-field="detail.7"><strong>Generic greeting:</strong> "Dear Valued Employee" instead of your name is a strong signal of a mass phishing campaign.</p></div>
             </div>
           </div>
           <div class="flex gap-3 shrink-0">
-            <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Reported</p><p class="text-lg" style="font-size: 22px; font-weight: bold; color: var(--blue-navy);">1,340</p></div>
-            <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Confirmed</p><p class="text-lg" style="font-size: 22px; font-weight: bold; color: var(--blue-navy);">312</p></div>
-            <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1">Clicked Before Report</p><p class="text-lg" style="font-size: 22px; font-weight: bold; color: var(--blue-navy);">6</p></div>
+            <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.8">Reported</p><p class="text-lg" style="font-size: 22px; font-weight: bold; color: var(--blue-navy);" data-od-field="detail.9">1,340</p></div>
+            <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.10">Confirmed</p><p class="text-lg" style="font-size: 22px; font-weight: bold; color: var(--blue-navy);" data-od-field="detail.11">312</p></div>
+            <div class="panel-sunken flex-1 text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.12">Clicked Before Report</p><p class="text-lg" style="font-size: 22px; font-weight: bold; color: var(--blue-navy);" data-od-field="detail.13">6</p></div>
           </div>
         </div>
       </div>
@@ -799,7 +799,7 @@
 </div>
 
 <!-- ======================== SLIDE 6: PIE CHART ======================== -->
-<div class="slide" id="slide-5">
+<div class="slide" id="slide-5" data-layout-id="slide-6" data-screen-label="06 Slide 6">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">G</div><span>GRAPHS.BMP</span></div>
@@ -807,7 +807,7 @@
     </div>
     <div class="win-body">
       <div class="shrink-0">
-        <p class="text-lg text-blue mb-1" style="font-weight: bold;">Attacks by Channel</p>
+        <p class="text-lg text-blue mb-1" style="font-weight: bold;" data-od-field="body">Attacks by Channel</p>
         <hr class="retro">
       </div>
 
@@ -817,7 +817,7 @@
         </div>
         <div class="flex flex-col gap-4" style="min-height: 0;">
           <div class="group-box">
-            <span class="group-box-title">Channel Breakdown (last quarter)</span>
+            <span class="group-box-title" data-od-field="headline">Channel Breakdown (last quarter)</span>
             <div class="flex justify-between items-center p-2 mb-1" style="background: rgba(0,0,128,0.06);">
               <span class="text-md"><span style="color: var(--blue-navy);">&#9632;</span> Email</span>
               <span class="text-md" style="font-weight: bold;">61%</span>
@@ -836,11 +836,11 @@
             </div>
           </div>
           <div class="panel-raised flex-1 flex flex-col justify-center">
-            <p class="text-md" style="font-weight: bold; margin-bottom: 8px;">Key Insight</p>
-            <p class="text-sm" style="line-height: 1.6;">Email is still the top vector, but smishing and vishing are the fastest-growing this year &mdash; the same 5 tells and the same first-60-seconds drill apply to every channel.</p>
+            <p class="text-md" style="font-weight: bold; margin-bottom: 8px;" data-od-field="detail.1">Key Insight</p>
+            <p class="text-sm" style="line-height: 1.6;" data-od-field="detail.2">Email is still the top vector, but smishing and vishing are the fastest-growing this year &mdash; the same 5 tells and the same first-60-seconds drill apply to every channel.</p>
           </div>
           <div class="panel-sunken shrink-0">
-            <p class="text-sm text-gray">Total Attempts Tracked: <strong>1,652</strong> &bull; Channels Covered: <strong>4</strong></p>
+            <p class="text-sm text-gray" data-od-field="detail.3">Total Attempts Tracked: <strong>1,652</strong> &bull; Channels Covered: <strong>4</strong></p>
           </div>
         </div>
       </div>
@@ -849,7 +849,7 @@
 </div>
 
 <!-- ======================== SLIDE 7: METRICS DASHBOARD ======================== -->
-<div class="slide" id="slide-6">
+<div class="slide" id="slide-6" data-layout-id="slide-7" data-screen-label="07 Slide 7">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">M</div><span>METRICS.LOG</span></div>
@@ -857,40 +857,40 @@
     </div>
     <div class="win-body">
       <div class="shrink-0">
-        <p class="text-lg text-blue mb-1" style="font-weight: bold;">Reporting Metrics Dashboard</p>
+        <p class="text-lg text-blue mb-1" style="font-weight: bold;" data-od-field="body">Reporting Metrics Dashboard</p>
         <hr class="retro">
       </div>
 
       <div class="grid-4 gap-4 shrink-0 mt-2">
         <div class="group-box text-center">
-          <span class="group-box-title">Reported</span>
-          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);">1,340</p>
-          <p class="text-sm text-green" style="font-weight: bold;">&#9650; +22%</p>
-          <p class="text-xs text-gray mt-1">emails this quarter</p>
+          <span class="group-box-title" data-od-field="headline">Reported</span>
+          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);" data-od-field="detail.1">1,340</p>
+          <p class="text-sm text-green" style="font-weight: bold;" data-od-field="detail.2">&#9650; +22%</p>
+          <p class="text-xs text-gray mt-1" data-od-field="detail.3">emails this quarter</p>
         </div>
         <div class="group-box text-center">
           <span class="group-box-title">Median Report Time</span>
-          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);">4m 12s</p>
-          <p class="text-sm text-green" style="font-weight: bold;">&#9650; faster</p>
-          <p class="text-xs text-gray mt-1">was 11m last year</p>
+          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);" data-od-field="detail.4">4m 12s</p>
+          <p class="text-sm text-green" style="font-weight: bold;" data-od-field="detail.5">&#9650; faster</p>
+          <p class="text-xs text-gray mt-1" data-od-field="detail.6">was 11m last year</p>
         </div>
         <div class="group-box text-center">
           <span class="group-box-title">Training Done</span>
-          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);">96%</p>
-          <p class="text-sm text-green" style="font-weight: bold;">&#9650; +4pts</p>
-          <p class="text-xs text-gray mt-1">all employees</p>
+          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);" data-od-field="detail.7">96%</p>
+          <p class="text-sm text-green" style="font-weight: bold;" data-od-field="detail.8">&#9650; +4pts</p>
+          <p class="text-xs text-gray mt-1" data-od-field="detail.9">all employees</p>
         </div>
         <div class="group-box text-center">
           <span class="group-box-title">Attacks Blocked</span>
-          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);">312</p>
-          <p class="text-sm text-green" style="font-weight: bold;">&#9650; contained</p>
-          <p class="text-xs text-gray mt-1">before any damage</p>
+          <p class="text-xl" style="font-size: 30px; margin: 10px 0; color: var(--blue-navy);" data-od-field="detail.10">312</p>
+          <p class="text-sm text-green" style="font-weight: bold;" data-od-field="detail.11">&#9650; contained</p>
+          <p class="text-xs text-gray mt-1" data-od-field="detail.12">before any damage</p>
         </div>
       </div>
 
       <div class="grid-2 gap-5 flex-1 mt-4" style="min-height: 0;">
         <div class="panel-raised" style="min-height: 0;">
-          <p class="text-sm" style="font-weight: bold; margin-bottom: 10px;">Reports Trend (6 months)</p>
+          <p class="text-sm" style="font-weight: bold; margin-bottom: 10px;" data-od-field="detail.13">Reports Trend (6 months)</p>
           <div class="chart-container-sm"><canvas id="lineChart"></canvas></div>
         </div>
         <div class="flex flex-col gap-4" style="min-height: 0;">
@@ -915,7 +915,7 @@
 </div>
 
 <!-- ======================== SLIDE 8: ORG STRUCTURE ======================== -->
-<div class="slide" id="slide-7">
+<div class="slide" id="slide-7" data-layout-id="slide-8" data-screen-label="08 Slide 8">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">E</div><span>EXPLORER.EXE</span></div>
@@ -923,13 +923,13 @@
     </div>
     <div class="win-body">
       <div class="shrink-0">
-        <p class="text-lg text-blue mb-1" style="font-weight: bold;">The First 60 Seconds Playbook</p>
+        <p class="text-lg text-blue mb-1" style="font-weight: bold;" data-od-field="body">The First 60 Seconds Playbook</p>
         <hr class="retro">
       </div>
 
       <div class="grid-2 gap-5 flex-1 mt-2" style="min-height: 0;">
         <div class="panel-sunken flex flex-col" style="background: var(--white); min-height: 0;">
-          <p class="text-sm text-gray mb-2 shrink-0">C:\SECURITY\PLAYBOOK</p>
+          <p class="text-sm text-gray mb-2 shrink-0" data-od-field="detail.1">C:\SECURITY\PLAYBOOK</p>
           <div class="flex-1 flex flex-col justify-around" style="overflow: auto;">
             <div>
               <div class="tree-item"><span class="tree-icon">-</span>&#128193; <strong>0-15s: Stop</strong></div>
@@ -962,20 +962,20 @@
 
         <div class="flex flex-col gap-4" style="min-height: 0;">
           <div class="group-box flex-1 flex flex-col" style="min-height: 0;">
-            <span class="group-box-title">Response Playbook</span>
+            <span class="group-box-title" data-od-field="headline">Response Playbook</span>
             <div class="flex-1" style="overflow: auto;">
               <table class="retro-table">
-                <tr><th>Step</th><th>Time Budget</th><th>Owner</th></tr>
-                <tr><td>Stop</td><td>0-15s</td><td>You</td></tr>
-                <tr><td>Verify</td><td>15-35s</td><td>You</td></tr>
-                <tr><td>Report</td><td>35-60s</td><td>You + Security</td></tr>
-                <tr><td>Triage</td><td>&lt;15 min</td><td>Security team</td></tr>
+                <tr><th data-od-field="detail.2">Step</th><th data-od-field="detail.3">Time Budget</th><th data-od-field="detail.4">Owner</th></tr>
+                <tr><td data-od-field="detail.5">Stop</td><td data-od-field="detail.6">0-15s</td><td data-od-field="detail.7">You</td></tr>
+                <tr><td data-od-field="detail.8">Verify</td><td data-od-field="detail.9">15-35s</td><td data-od-field="detail.10">You</td></tr>
+                <tr><td data-od-field="detail.11">Report</td><td data-od-field="detail.12">35-60s</td><td data-od-field="detail.13">You + Security</td></tr>
+                <tr><td data-od-field="detail.14">Triage</td><td data-od-field="detail.15">&lt;15 min</td><td data-od-field="detail.16">Security team</td></tr>
               </table>
             </div>
           </div>
           <div class="panel-raised flex-1 flex flex-col justify-center">
-            <p class="text-sm" style="font-weight: bold; margin-bottom: 10px;">How Reporting Works</p>
-            <p class="text-sm" style="line-height: 1.6; margin-bottom: 10px;">The Report Phish button lives in every mailbox toolbar. One click routes the email to Security, quarantines matching copies company-wide, and confirms receipt in your inbox.</p>
+            <p class="text-sm" style="font-weight: bold; margin-bottom: 10px;" data-od-field="detail.17">How Reporting Works</p>
+            <p class="text-sm" style="line-height: 1.6; margin-bottom: 10px;" data-od-field="detail.18">The Report Phish button lives in every mailbox toolbar. One click routes the email to Security, quarantines matching copies company-wide, and confirms receipt in your inbox.</p>
             <div class="flex gap-2">
               <span class="text-xs panel-sunken p-1">Outlook Add-in</span>
               <span class="text-xs panel-sunken p-1">Report Button</span>
@@ -993,7 +993,7 @@
 </div>
 
 <!-- ======================== SLIDE 9: TIMELINE ======================== -->
-<div class="slide" id="slide-8">
+<div class="slide" id="slide-8" data-layout-id="slide-9" data-screen-label="09 Slide 9">
   <div class="win-window">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">T</div><span>TIMELINE.PRJ</span></div>
@@ -1001,7 +1001,7 @@
     </div>
     <div class="win-body">
       <div class="shrink-0">
-        <p class="text-lg text-blue mb-1" style="font-weight: bold;">Live Drill: 3 Sample Emails</p>
+        <p class="text-lg text-blue mb-1" style="font-weight: bold;" data-od-field="body">Live Drill: 3 Sample Emails</p>
         <hr class="retro">
       </div>
 
@@ -1011,9 +1011,9 @@
           <div class="p-2">
             <div class="retro-check mb-1"><div class="check-box">x</div><strong> "IT Password Expiring"</strong></div>
             <ul class="retro-list">
-              <li>Sender: it-help@secure-verify-mail.com</li>
-              <li>Link text hides a lookalike domain</li>
-              <li>Verdict: phishing &mdash; report it</li>
+              <li data-od-field="detail.1">Sender: it-help@secure-verify-mail.com</li>
+              <li data-od-field="detail.2">Link text hides a lookalike domain</li>
+              <li data-od-field="detail.3">Verdict: phishing &mdash; report it</li>
             </ul>
           </div>
         </div>
@@ -1022,9 +1022,9 @@
           <div class="p-2">
             <div class="retro-check mb-1"><div class="check-box">x</div><strong> "Invoice #4471 Overdue"</strong></div>
             <ul class="retro-list">
-              <li>Fake vendor, real logo, wrong domain</li>
-              <li>PDF attachment requests macros enabled</li>
-              <li>Verdict: phishing &mdash; report it</li>
+              <li data-od-field="detail.4">Fake vendor, real logo, wrong domain</li>
+              <li data-od-field="detail.5">PDF attachment requests macros enabled</li>
+              <li data-od-field="detail.6">Verdict: phishing &mdash; report it</li>
             </ul>
           </div>
         </div>
@@ -1033,9 +1033,9 @@
           <div class="p-2">
             <div class="retro-check mb-1"><div class="check-box"></div><strong> "Team Standup Moved"</strong></div>
             <ul class="retro-list">
-              <li>From a real @company.com colleague</li>
-              <li>Link points to your real calendar tool</li>
-              <li>Verdict: legitimate &mdash; no action</li>
+              <li data-od-field="detail.7">From a real @company.com colleague</li>
+              <li data-od-field="detail.8">Link points to your real calendar tool</li>
+              <li data-od-field="detail.9">Verdict: legitimate &mdash; no action</li>
             </ul>
           </div>
         </div>
@@ -1044,37 +1044,37 @@
           <div class="p-2">
             <div class="retro-check mb-1"><div class="check-box"></div><strong> Your Turn</strong></div>
             <ul class="retro-list">
-              <li>3 for 3 = ready for the real inbox</li>
-              <li>2 for 3 = re-watch the 5 tells</li>
-              <li>Ask Security if ever unsure</li>
+              <li data-od-field="detail.10">3 for 3 = ready for the real inbox</li>
+              <li data-od-field="detail.11">2 for 3 = re-watch the 5 tells</li>
+              <li data-od-field="detail.12">Ask Security if ever unsure</li>
             </ul>
           </div>
         </div>
       </div>
 
       <div class="panel-raised mt-4 shrink-0">
-        <p class="text-sm" style="font-weight: bold; margin-bottom: 10px;">Check: Can you name the tell in each sample above without looking back?</p>
+        <p class="text-sm" style="font-weight: bold; margin-bottom: 10px;" data-od-field="detail.13">Check: Can you name the tell in each sample above without looking back?</p>
         <div class="flex gap-4 items-center">
           <div class="flex-1"><div class="progress-bar"><div class="progress-fill" style="width: 55%;"></div></div></div>
-          <div style="text-align: right;"><p class="text-md" style="font-weight: bold;">Quiz</p><p class="text-xs text-gray">2 of 3 samples reviewed</p></div>
+          <div style="text-align: right;"><p class="text-md" style="font-weight: bold;" data-od-field="detail.14">Quiz</p><p class="text-xs text-gray" data-od-field="detail.15">2 of 3 samples reviewed</p></div>
         </div>
       </div>
 
       <div class="grid-3 gap-4 flex-1 mt-4" style="align-content: start;">
         <div class="group-box text-center">
-          <span class="group-box-title">Passing Score</span>
-          <p class="text-lg text-yellow-retro" style="font-weight: bold; margin-top: 6px;">3 OF 3</p>
-          <p class="text-xs text-gray">no partial credit on phish</p>
+          <span class="group-box-title" data-od-field="headline">Passing Score</span>
+          <p class="text-lg text-yellow-retro" style="font-weight: bold; margin-top: 6px;" data-od-field="detail.16">3 OF 3</p>
+          <p class="text-xs text-gray" data-od-field="detail.17">no partial credit on phish</p>
         </div>
         <div class="group-box text-center">
           <span class="group-box-title">Your Next Real Email</span>
-          <p class="text-lg text-green" style="font-weight: bold; margin-top: 6px;">CHECK IT</p>
-          <p class="text-xs text-gray">apply the drill today</p>
+          <p class="text-lg text-green" style="font-weight: bold; margin-top: 6px;" data-od-field="detail.18">CHECK IT</p>
+          <p class="text-xs text-gray" data-od-field="detail.19">apply the drill today</p>
         </div>
         <div class="group-box text-center">
           <span class="group-box-title">Unsure?</span>
-          <p class="text-lg text-blue" style="font-weight: bold; margin-top: 6px;">REPORT IT</p>
-          <p class="text-xs text-gray">reporting is never wrong</p>
+          <p class="text-lg text-blue" style="font-weight: bold; margin-top: 6px;" data-od-field="detail.20">REPORT IT</p>
+          <p class="text-xs text-gray" data-od-field="detail.21">reporting is never wrong</p>
         </div>
       </div>
     </div>
@@ -1082,7 +1082,7 @@
 </div>
 
 <!-- ======================== SLIDE 10: CLOSING ======================== -->
-<div class="slide" id="slide-9">
+<div class="slide" id="slide-9" data-layout-id="slide-10" data-screen-label="10 STOP. VERIFY. REPORT.">
   <div class="win-window" style="max-width: 680px;">
     <div class="win-titlebar">
       <div class="win-title-left"><div class="win-icon">?</div><span>SHUTDOWN.EXE</span></div>
@@ -1090,8 +1090,8 @@
     </div>
     <div class="win-body flex flex-col items-center justify-center" style="padding: 40px;">
       <div style="font-size: 52px; margin-bottom: 20px;">&#x1F6E1;</div>
-      <h2 class="pixel-font text-blue text-center" style="font-size: 20px; margin-bottom: 20px; line-height: 1.8;">STOP. VERIFY. REPORT.</h2>
-      <p class="text-md text-center mb-3" style="line-height: 1.7;">
+      <h2 class="pixel-font text-blue text-center" style="font-size: 20px; margin-bottom: 20px; line-height: 1.8;" data-od-field="headline">STOP. VERIFY. REPORT.</h2>
+      <p class="text-md text-center mb-3" style="line-height: 1.7;" data-od-field="body">
         Your new default: pause on every unexpected email, verify before you click.<br>
         Practice the 60-second drill on your next real inbox today.
       </p>
@@ -1103,11 +1103,11 @@
       </div>
 
       <div class="flex gap-4 mb-3 items-center">
-        <div class="text-center"><p class="text-xs text-gray mb-1">Report</p><p class="text-sm" style="font-weight: bold;">Phish Alert Button</p></div>
+        <div class="text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.2">Report</p><p class="text-sm" style="font-weight: bold;" data-od-field="detail.3">Phish Alert Button</p></div>
         <div class="separator"></div>
-        <div class="text-center"><p class="text-xs text-gray mb-1">Email</p><p class="text-sm" style="font-weight: bold;">phish@company.com</p></div>
+        <div class="text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.4">Email</p><p class="text-sm" style="font-weight: bold;" data-od-field="detail.5">phish@company.com</p></div>
         <div class="separator"></div>
-        <div class="text-center"><p class="text-xs text-gray mb-1">Hotline</p><p class="text-sm" style="font-weight: bold;">ext. 4357 (HELP)</p></div>
+        <div class="text-center"><p class="text-xs text-gray mb-1" data-od-field="detail.6">Hotline</p><p class="text-sm" style="font-weight: bold;" data-od-field="detail.7">ext. 4357 (HELP)</p></div>
       </div>
 
       <div class="flex gap-2 mt-2">
@@ -1117,7 +1117,7 @@
       </div>
 
       <hr class="retro" style="width: 100%; margin-top: 28px;">
-      <p class="text-xs text-gray">Security Awareness Training &bull; All Employees &bull; Practice the drill today</p>
+      <p class="text-xs text-gray" data-od-field="detail.8">Security Awareness Training &bull; All Employees &bull; Practice the drill today</p>
     </div>
   </div>
 </div>

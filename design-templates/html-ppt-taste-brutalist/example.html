@@ -408,7 +408,7 @@
 <div class="deck">
 
   <!-- 01 · COVER -->
-  <section class="slide cover">
+  <section class="slide cover" data-layout-id="cover" data-screen-label="01 Incident Telemetry — Operation Halcyon">
     <div class="topbar">
       <div><b>OPN-04</b> · INCIDENT TELEMETRY</div>
       <div>SLIDE <b>01 / 11</b></div>
@@ -425,8 +425,8 @@
           <span class="stamp">SEV · CRITICAL</span>
           <span class="stamp">PKT · 04 / 11</span>
         </div>
-        <h1 class="title">Incident Telemetry &mdash; <span style="color: var(--hazard);">Operation Halcyon</span></h1>
-        <p class="lede">Field debrief for the runtime outage on 2026.05.13 — 03:18Z to 06:41Z. Eleven slides. No friendly icons. Read top to bottom.</p>
+        <h1 class="title" data-od-field="headline">Incident Telemetry &mdash; <span style="color: var(--hazard);">Operation Halcyon</span></h1>
+        <p class="lede" data-od-field="body">Field debrief for the runtime outage on 2026.05.13 — 03:18Z to 06:41Z. Eleven slides. No friendly icons. Read top to bottom.</p>
         <dl>
           <dt>Mission</dt><dd>OPN-04 / OPERATION HALCYON</dd>
           <dt>Operator</dt><dd>Q. Albrecht · Incident Commander</dd>
@@ -443,7 +443,7 @@
   </section>
 
   <!-- 02 · BRIEFING STRIP -->
-  <section class="slide briefing">
+  <section class="slide briefing" data-layout-id="briefing" data-screen-label="02 Three hours, twenty-three minutes, sixty-four percent of tier-3 traffi">
     <div class="topbar">
       <div><b>OPN-04</b> · BRIEFING</div>
       <div>SLIDE <b>02 / 11</b></div>
@@ -453,7 +453,7 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">02 / mission briefing</span>
-    <h2 class="title">Three hours, twenty-three minutes, sixty-four percent of <span class="red">tier-3</span> traffic.</h2>
+    <h2 class="title" data-od-field="headline">Three hours, twenty-three minutes, sixty-four percent of <span class="red">tier-3</span> traffic.</h2>
     <div class="strip">
       <div class="cell"><span class="k">window</span><span class="v">3h 23m<small>03:18Z → 06:41Z</small></span></div>
       <div class="cell"><span class="k">tier hit</span><span class="v" style="color: var(--hazard);">tier-3<small>research-agent</small></span></div>
@@ -464,7 +464,7 @@
       <div class="cell"><span class="k">postmortem</span><span class="v">CIRC-04<small>filed 2026.05.14</small></span></div>
       <div class="cell"><span class="k">action items</span><span class="v" style="color: var(--hazard);">07 open<small>03 critical · 04 medium</small></span></div>
     </div>
-    <p class="lede" style="margin-top: 28px;">A regional DNS provider returned stale records for 3h 23m. Halcyon's resolver pinned to one of three upstream providers; the failover threshold was set too high. Tier-3 (research) clients with aggressive retry policies amplified failure into customer-visible errors. Customers on tier-1 (transactional) saw degradation but no failure.</p>
+    <p class="lede" style="margin-top: 28px;" data-od-field="body">A regional DNS provider returned stale records for 3h 23m. Halcyon's resolver pinned to one of three upstream providers; the failover threshold was set too high. Tier-3 (research) clients with aggressive retry policies amplified failure into customer-visible errors. Customers on tier-1 (transactional) saw degradation but no failure.</p>
     <div class="botbar">
       <div class="seg"><span>SERIAL <b>OPN-04 / 0732</b></span></div>
       <div class="seg"><span>PAGE <b>02 / 11</b></span></div>
@@ -472,7 +472,7 @@
   </section>
 
   <!-- 03 · OBJECTIVES -->
-  <section class="slide objectives">
+  <section class="slide objectives" data-layout-id="objectives" data-screen-label="03 Five lines we will defend in writing this week.">
     <div class="topbar">
       <div><b>OPN-04</b> · OBJECTIVES</div>
       <div>SLIDE <b>03 / 11</b></div>
@@ -482,45 +482,45 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">03 / debrief objectives</span>
-    <h2 class="title">Five lines we will <span class="red">defend</span> in writing this week.</h2>
+    <h2 class="title" data-od-field="headline">Five lines we will <span class="red">defend</span> in writing this week.</h2>
     <div class="list">
       <div class="item">
         <div class="n">01</div>
         <div>
-          <h4><span class="arrow">>>></span>Resolver failover threshold drops from 600 ms to 180 ms.</h4>
-          <p>Currently we wait until the upstream provider misses six hundred milliseconds of probes before failing over to provider 02. The new threshold ratifies a single missed probe at 180 ms.</p>
+          <h4 data-od-field="detail.1"><span class="arrow">>>></span>Resolver failover threshold drops from 600 ms to 180 ms.</h4>
+          <p data-od-field="body">Currently we wait until the upstream provider misses six hundred milliseconds of probes before failing over to provider 02. The new threshold ratifies a single missed probe at 180 ms.</p>
         </div>
         <div class="tag">CRIT · 14d</div>
       </div>
       <div class="item">
         <div class="n">02</div>
         <div>
-          <h4><span class="arrow">>>></span>Three independent DNS providers, weighted equally.</h4>
-          <p>The pin to provider 04 was a vestige from the 2025 cost review. We move to a three-way Anycast resolver, weighted equally, with provider failure quarantined for 30 minutes after a missed probe.</p>
+          <h4 data-od-field="detail.3"><span class="arrow">>>></span>Three independent DNS providers, weighted equally.</h4>
+          <p data-od-field="detail.4">The pin to provider 04 was a vestige from the 2025 cost review. We move to a three-way Anycast resolver, weighted equally, with provider failure quarantined for 30 minutes after a missed probe.</p>
         </div>
         <div class="tag">CRIT · 21d</div>
       </div>
       <div class="item">
         <div class="n">03</div>
         <div>
-          <h4><span class="arrow">>>></span>Tier-3 clients get retry budgets, not retry loops.</h4>
-          <p>Research-agent clients amplified failure 4.6× by retrying inside the failure window. We expose a budget — N retries per 60s — and refuse beyond it with an explicit, customer-readable error.</p>
+          <h4 data-od-field="detail.5"><span class="arrow">>>></span>Tier-3 clients get retry budgets, not retry loops.</h4>
+          <p data-od-field="detail.6">Research-agent clients amplified failure 4.6× by retrying inside the failure window. We expose a budget — N retries per 60s — and refuse beyond it with an explicit, customer-readable error.</p>
         </div>
         <div class="tag">CRIT · 30d</div>
       </div>
       <div class="item">
         <div class="n">04</div>
         <div>
-          <h4><span class="arrow">>>></span>Refunds are automated, not gestured.</h4>
-          <p>The 4,840 € refund cycle was hand-cranked by two engineers between 04:30 and 09:00. We codify a refund pipeline keyed to tier × failure-class × duration, with an audit log and a postmortem hook.</p>
+          <h4 data-od-field="detail.7"><span class="arrow">>>></span>Refunds are automated, not gestured.</h4>
+          <p data-od-field="detail.8">The 4,840 € refund cycle was hand-cranked by two engineers between 04:30 and 09:00. We codify a refund pipeline keyed to tier × failure-class × duration, with an audit log and a postmortem hook.</p>
         </div>
         <div class="tag">MED · 45d</div>
       </div>
       <div class="item">
         <div class="n">05</div>
         <div>
-          <h4><span class="arrow">>>></span>Status page reads like a sentence, not a heatmap.</h4>
-          <p>During the window, the status page showed eight green pills and one yellow chevron. The customer's experience was "everything is on fire." We replace the dashboard with a one-paragraph human summary, updated every 10 minutes.</p>
+          <h4 data-od-field="detail.9"><span class="arrow">>>></span>Status page reads like a sentence, not a heatmap.</h4>
+          <p data-od-field="detail.10">During the window, the status page showed eight green pills and one yellow chevron. The customer's experience was "everything is on fire." We replace the dashboard with a one-paragraph human summary, updated every 10 minutes.</p>
         </div>
         <div class="tag">MED · 30d</div>
       </div>
@@ -532,7 +532,7 @@
   </section>
 
   <!-- 04 · TELEMETRY GRID -->
-  <section class="slide telemetry">
+  <section class="slide telemetry" data-layout-id="telemetry" data-screen-label="04 Numbers from the window.">
     <div class="topbar">
       <div><b>OPN-04</b> · TELEMETRY</div>
       <div>SLIDE <b>04 / 11</b></div>
@@ -542,7 +542,7 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">04 / telemetry · 24h window</span>
-    <h2 class="title">Numbers from the <span class="red">window</span>.</h2>
+    <h2 class="title" data-od-field="headline">Numbers from the <span class="red">window</span>.</h2>
     <div class="grid">
       <div class="tcell row-2 alert">
         <span class="k">tier-3 · failure rate</span>
@@ -566,7 +566,7 @@
   </section>
 
   <!-- 05 · RISK REGISTER -->
-  <section class="slide risk">
+  <section class="slide risk" data-layout-id="risk" data-screen-label="05 Open risks, scored against the runtime.">
     <div class="topbar">
       <div><b>OPN-04</b> · RISK REGISTER</div>
       <div>SLIDE <b>05 / 11</b></div>
@@ -576,7 +576,7 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">05 / open risks · halcyon runtime</span>
-    <h2 class="title">Open risks, scored against the <span class="red">runtime</span>.</h2>
+    <h2 class="title" data-od-field="headline">Open risks, scored against the <span class="red">runtime</span>.</h2>
     <div class="table">
       <div class="h">№</div><div class="h">risk</div><div class="h">vector</div><div class="h">sev</div><div class="h">prob</div><div class="h">owner / due</div>
 
@@ -594,7 +594,7 @@
   </section>
 
   <!-- 06 · TIMELINE -->
-  <section class="slide timeline">
+  <section class="slide timeline" data-layout-id="timeline" data-screen-label="06 Sequence of events.">
     <div class="topbar">
       <div><b>OPN-04</b> · SEQUENCE</div>
       <div>SLIDE <b>06 / 11</b></div>
@@ -604,9 +604,9 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">06 / event sequence · 03:18Z → 06:41Z</span>
-    <h2 class="title">Sequence of <span class="red">events</span>.</h2>
+    <h2 class="title" data-od-field="headline">Sequence of <span class="red">events</span>.</h2>
     <div class="seq">
-      <div class="ev"><span class="ts">03:18:04Z</span><div class="body">Upstream provider 04 begins returning stale A records for runtime.halcyon.io.</div><div class="actor">— PROVIDER-04</div></div>
+      <div class="ev"><span class="ts">03:18:04Z</span><div class="body" data-od-field="body">Upstream provider 04 begins returning stale A records for runtime.halcyon.io.</div><div class="actor">— PROVIDER-04</div></div>
       <div class="ev"><span class="ts">03:19:11Z</span><div class="body">Resolver retries against pinned provider 04. p99 climbs to 1,840 ms within sixty-seven seconds.</div><div class="actor">— RESOLVER</div></div>
       <div class="ev crit"><span class="ts">03:21:48Z</span><div class="body">Tier-3 (research-agent) clients begin retry storm. Failure rate breaches the 5% page threshold; oncall pages four engineers.</div><div class="actor">— PAGER · CRIT</div></div>
       <div class="ev"><span class="ts">03:24:02Z</span><div class="body">Q. Albrecht acks the page from Bordeaux. H. Naitō from Munich at 03:24:18Z. Two more engineers within nine minutes.</div><div class="actor">— Q.ALB · H.NAI</div></div>
@@ -622,7 +622,7 @@
   </section>
 
   <!-- 07 · DIAGRAM -->
-  <section class="slide diagram">
+  <section class="slide diagram" data-layout-id="diagram" data-screen-label="07 Resolver — before &amp; after.">
     <div class="topbar">
       <div><b>OPN-04</b> · WIRING</div>
       <div>SLIDE <b>07 / 11</b></div>
@@ -632,7 +632,7 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">07 / resolver · before / after</span>
-    <h2 class="title">Resolver — <span class="red">before</span> &amp; after.</h2>
+    <h2 class="title" data-od-field="headline">Resolver — <span class="red">before</span> &amp; after.</h2>
     <div class="schematic">
       <div class="box"><b>SDK</b>tier-1 client</div>
       <div class="arrow">━━▶</div>
@@ -652,7 +652,7 @@
       <div class="arrow">━━▶</div>
       <div class="box alert"><b>14,820 TASKS</b>dropped · 17.3%</div>
     </div>
-    <p class="lede" style="margin-top: 32px;">After: resolver is unpinned and weighted across providers 02 / 04 / 07. Failover threshold drops to 180 ms. Tier-3 retry budget caps amplification at ×1.4. The bottom row of this diagram never gets drawn again.</p>
+    <p class="lede" style="margin-top: 32px;" data-od-field="body">After: resolver is unpinned and weighted across providers 02 / 04 / 07. Failover threshold drops to 180 ms. Tier-3 retry budget caps amplification at ×1.4. The bottom row of this diagram never gets drawn again.</p>
     <div class="botbar">
       <div class="seg"><span>SERIAL <b>OPN-04 / 0737</b></span></div>
       <div class="seg"><span>PAGE <b>07 / 11</b></span></div>
@@ -660,7 +660,7 @@
   </section>
 
   <!-- 08 · SPECIMEN -->
-  <section class="slide specimen">
+  <section class="slide specimen" data-layout-id="specimen" data-screen-label="08 Slide 8">
     <div class="topbar">
       <div><b>OPN-04</b> · SPECIMEN</div>
       <div>SLIDE <b>08 / 11</b></div>
@@ -671,7 +671,7 @@
     </div>
     <span class="ascii-frame">08 / single specimen · cause</span>
     <div class="display">DNS<span class="red">.</span></div>
-    <p class="footnote">A three-letter root cause for an eleven-slide debrief — set in Archivo Black at clamp(140px, 22vw, 360px), tracking −0.06em, leading 0.82. The hazard period is the only part of this slide that is not phosphor white.</p>
+    <p class="footnote" data-od-field="body">A three-letter root cause for an eleven-slide debrief — set in Archivo Black at clamp(140px, 22vw, 360px), tracking −0.06em, leading 0.82. The hazard period is the only part of this slide that is not phosphor white.</p>
     <div class="botbar">
       <div class="seg"><span>SERIAL <b>OPN-04 / 0738</b></span></div>
       <div class="seg"><span>PAGE <b>08 / 11</b></span></div>
@@ -679,7 +679,7 @@
   </section>
 
   <!-- 09 · ALERT -->
-  <section class="slide alert-slide">
+  <section class="slide alert-slide" data-layout-id="alert-slide" data-screen-label="09 Ratify the resolver redesign at close of business 2026.05.16.">
     <div class="topbar">
       <div><b>OPN-04</b> · ALERT</div>
       <div>SLIDE <b>09 / 11</b></div>
@@ -692,9 +692,9 @@
     <div class="alertbox">
       <div class="glyph">!!<br>RTFY</div>
       <div>
-        <h3>Ratify the resolver redesign at <span style="color: var(--hazard);">close of business 2026.05.16</span>.</h3>
-        <p>If we delay the resolver redesign past Friday close, we re-enter the failure window with the same posture we left it in. The new policy is one ticket. The redesign is a fourteen-day commitment from Q.ALB &amp; H.NAI. <strong>This deck is the ratification artefact.</strong></p>
-        <p>Sign-off lines below. Anything not signed by 16.05.2026 17:00Z is escalated to the founders' weekly.</p>
+        <h3 data-od-field="headline">Ratify the resolver redesign at <span style="color: var(--hazard);">close of business 2026.05.16</span>.</h3>
+        <p data-od-field="body">If we delay the resolver redesign past Friday close, we re-enter the failure window with the same posture we left it in. The new policy is one ticket. The redesign is a fourteen-day commitment from Q.ALB &amp; H.NAI. <strong>This deck is the ratification artefact.</strong></p>
+        <p data-od-field="detail.2">Sign-off lines below. Anything not signed by 16.05.2026 17:00Z is escalated to the founders' weekly.</p>
       </div>
     </div>
     <div class="botbar">
@@ -704,7 +704,7 @@
   </section>
 
   <!-- 10 · AUDIT LOG -->
-  <section class="slide audit">
+  <section class="slide audit" data-layout-id="audit" data-screen-label="10 Audit log, verbatim.">
     <div class="topbar">
       <div><b>OPN-04</b> · AUDIT</div>
       <div>SLIDE <b>10 / 11</b></div>
@@ -714,7 +714,7 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">10 / audit log · CIRC-04 (excerpt)</span>
-    <h2 class="title">Audit log, <span class="red">verbatim</span>.</h2>
+    <h2 class="title" data-od-field="headline">Audit log, <span class="red">verbatim</span>.</h2>
     <div class="log">
       <div class="row"><span class="ts">2026.05.13 03:21Z</span><span class="actor">PAGER</span><span class="ev crit">tier-3 failure rate &gt; 5% · 4 engineers paged</span><span class="sig">sha · 9f3a…b218</span></div>
       <div class="row"><span class="ts">2026.05.13 03:24Z</span><span class="actor">Q.ALBRECHT</span><span class="ev">ack page · joined #incident-04</span><span class="sig">sha · 14ab…a022</span></div>
@@ -733,7 +733,7 @@
   </section>
 
   <!-- 11 · COLOPHON -->
-  <section class="slide colophon-slide">
+  <section class="slide colophon-slide" data-layout-id="colophon-slide" data-screen-label="11 Eleven slides, three names, one decision.">
     <div class="topbar">
       <div><b>OPN-04</b> · COLOPHON</div>
       <div>SLIDE <b>11 / 11</b></div>
@@ -743,7 +743,7 @@
       <div>Q.ALBRECHT</div>
     </div>
     <span class="ascii-frame">11 / colophon &amp; sign-off</span>
-    <h2 class="title">Eleven slides, <span class="red">three names</span>, one&nbsp;decision.</h2>
+    <h2 class="title" data-od-field="headline">Eleven slides, <span class="red">three names</span>, one&nbsp;decision.</h2>
     <div class="grid">
       <dl>
         <dt>Operator</dt><dd>Q. Albrecht · Incident Commander · Bordeaux, FR</dd>

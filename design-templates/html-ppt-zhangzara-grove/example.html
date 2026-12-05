@@ -848,7 +848,7 @@
            grove-num watermark "01" in bottom-right corner.
            Display title in Playfair 400 with italic coral emphasis word.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--cover">
+      <section class="slide dark slide--cover" data-layout-id="dark" data-screen-label="01 Closing the canopy gap: a funded path to 30% tree cover">
         <!-- Vertical sidebar label: rotated text on the left edge -->
         <div class="grove-sidebar" data-anim="fade-in" data-delay="0">
           Government &amp; Policy · Council Briefing
@@ -867,7 +867,7 @@
           "
         >
           <!-- Studio name kicker: mono uppercase, coral -->
-          <div class="kicker" data-anim="fade-in" data-delay="1">
+          <div class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
             Office of Sustainability · City of Riverton · 2026
           </div>
           <!-- Short coral rule revealing right -->
@@ -882,7 +882,7 @@
             class="h1"
             style="max-width: 55%; margin-top: var(--gap-md)"
             data-anim="fade-up"
-            data-delay="3"
+            data-delay="3" data-od-field="headline"
           >
             Closing the canopy gap: a <em>funded</em> path to 30% tree cover
           </h1>
@@ -891,7 +891,7 @@
             class="lead muted"
             style="max-width: 40%; margin-top: var(--gap-md)"
             data-anim="fade-up"
-            data-delay="4"
+            data-delay="4" data-od-field="body"
           >
             An urban tree-canopy ordinance and funding package for Council
             review. July 2026.
@@ -918,7 +918,7 @@
            Section 01 divider. Giant watermark number creates depth.
            Kicker shows "01 / CONTEXT" then rule then h1 title.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--chapter">
+      <section class="slide dark slide--chapter" data-layout-id="dark-2" data-screen-label="02 Riverton's canopy has fallen to 19% while heat-related ER visits are u">
         <!-- Watermark: massive near-invisible "01" in background -->
         <div class="grove-num">01</div>
         <!-- Section kicker: "01 / CONTEXT" in mono coral -->
@@ -932,7 +932,7 @@
           class="h1"
           style="max-width: 62%; margin-bottom: var(--gap-md)"
           data-anim="fade-up"
-          data-delay="2"
+          data-delay="2" data-od-field="headline"
         >
           Riverton's canopy has fallen to 19% while heat-related ER visits
           are up <em>41%</em> in five years.
@@ -942,7 +942,7 @@
           class="lead muted"
           style="max-width: 48%"
           data-anim="fade-up"
-          data-delay="3"
+          data-delay="3" data-od-field="body"
         >
           An honest look at where the city's tree canopy stands in 2026, and
           why the current voluntary-planting model can't close the gap.
@@ -954,7 +954,7 @@
            One sentence, max 62% width. Italic coral emphasis word.
            grove-sidebar provides category context.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--statement">
+      <section class="slide dark slide--statement" data-layout-id="dark-3" data-screen-label="03 Neighborhoods below 15% canopy run 8°F hotter and see twice the heat-r">
         <!-- Vertical sidebar label -->
         <div class="grove-sidebar">The Thesis</div>
         <!-- Chrome bar: section name left, page number right -->
@@ -967,7 +967,7 @@
 
         <div class="slide-body">
           <div class="statement-body">
-            <div class="kicker" data-anim="fade-in" data-delay="1">
+            <div class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
               The Public Need
             </div>
             <div class="rule" data-anim="reveal-right" data-delay="2"></div>
@@ -976,7 +976,7 @@
               class="h1"
               style="max-width: 62%"
               data-anim="fade-up"
-              data-delay="3"
+              data-delay="3" data-od-field="headline"
             >
               Neighborhoods below 15% canopy run 8°F hotter and see twice the
               heat-related ED visits. The deficit tracks income, not
@@ -996,7 +996,7 @@
            Warm parchment background — editorial, considered.
            grove-sidebar provides section context.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide light slide--split">
+      <section class="slide light slide--split" data-layout-id="light" data-screen-label="04 The canopy gap tracks income, not geography">
         <div class="grove-sidebar">The Evidence</div>
         <div class="slide-chrome">
           <span
@@ -1018,25 +1018,25 @@
         <div class="slide-body">
           <!-- Left: text content -->
           <div class="split-text" data-anim="fade-up" data-delay="1">
-            <div class="kicker">What The LiDAR Survey Found</div>
-            <h2 class="h2">
+            <div class="kicker" data-od-field="kicker">What The LiDAR Survey Found</div>
+            <h2 class="h2" data-od-field="headline">
               The canopy gap tracks income, not <em>geography</em>
             </h2>
-            <p class="lead" style="color: var(--c-fg-light-2)">
+            <p class="lead" style="color: var(--c-fg-light-2)" data-od-field="body">
               The 2025 citywide LiDAR canopy survey, cross-referenced against
               census tracts, shows the same pattern in every ward: the
               lowest-canopy blocks are also the lowest-income blocks.
             </p>
             <ul class="bullet-list" style="color: var(--c-fg-light)">
-              <li>
+              <li data-od-field="detail.2">
                 East Riverton and the Mill District average 12% canopy versus
                 34% in the northern hillside wards
               </li>
-              <li>
+              <li data-od-field="detail.3">
                 Surface temperatures in low-canopy tracts run 6–8°F hotter on
                 summer afternoons than the citywide average
               </li>
-              <li>
+              <li data-od-field="detail.4">
                 Zip codes below 15% canopy account for 61% of heat-related
                 emergency-department visits despite holding 38% of the
                 population
@@ -1062,7 +1062,7 @@
                 color: var(--c-fg-light-3);
                 font-family: var(--f-mono);
                 letter-spacing: 0.08em;
-              "
+              " data-od-field="detail.5"
             >
               2025 citywide canopy LiDAR overlay — Dept. of Sustainability GIS
               team
@@ -1081,7 +1081,7 @@
            Large serif numbers in terracotta coral — let them breathe.
            grove-sidebar provides section context.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--stats">
+      <section class="slide dark slide--stats" data-layout-id="dark-4" data-screen-label="05 Three numbers that define the case">
         <div class="grove-sidebar">By The Numbers</div>
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1092,7 +1092,7 @@
 
         <div class="slide-body">
           <!-- Section headline above stats -->
-          <h2 class="h2" data-anim="fade-up" data-delay="1">
+          <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
             Three numbers that define the <em>case</em>
           </h2>
 
@@ -1124,7 +1124,7 @@
             class="caption muted"
             style="font-family: var(--f-mono); letter-spacing: 0.08em"
             data-anim="fade-in"
-            data-delay="3"
+            data-delay="3" data-od-field="body"
           >
             Source: Dept. of Sustainability 2025 canopy survey · Riverton
             Public Health Dept. · county stormwater cost-benefit study
@@ -1142,7 +1142,7 @@
            grove-sidebar on left edge.
            Light parchment — feels like a printed document.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide light slide--list">
+      <section class="slide light slide--list" data-layout-id="light-2" data-screen-label="06 One package, five provisions">
         <div class="grove-sidebar">Our Approach</div>
         <div class="slide-chrome">
           <span
@@ -1164,11 +1164,11 @@
         <div class="slide-body">
           <!-- Left: heading and intro -->
           <div class="list-head" data-anim="fade-up" data-delay="1">
-            <div class="kicker">The Proposed Ordinance</div>
-            <h2 class="h2">
+            <div class="kicker" data-od-field="kicker">The Proposed Ordinance</div>
+            <h2 class="h2" data-od-field="headline">
               One package, <em>five</em> provisions
             </h2>
-            <p class="body" style="color: var(--c-fg-light-2)">
+            <p class="body" style="color: var(--c-fg-light-2)" data-od-field="body">
               Each provision targets a specific failure of the current
               voluntary program — together they replace hope with a funded
               plan.
@@ -1182,23 +1182,23 @@
             data-anim="fade-up"
             data-delay="2"
           >
-            <li>
+            <li data-od-field="detail.2">
               Canopy overlay zoning — mandatory minimum canopy ratios for new
               development in the eight lowest-canopy wards
             </li>
-            <li>
+            <li data-od-field="detail.3">
               Dedicated funding — a $0.35 monthly stormwater-fee surcharge
               feeding a ring-fenced Urban Forest Fund
             </li>
-            <li>
+            <li data-od-field="detail.4">
               Priority planting — 6,000 trees per year targeted first to the
               eight wards below 15% canopy
             </li>
-            <li>
+            <li data-od-field="detail.5">
               Maintenance endowment — three years of contracted watering and
               pruning per tree, ending the "plant and abandon" pattern
             </li>
-            <li>
+            <li data-od-field="detail.6">
               Public canopy dashboard — ward-level tracking published
               annually, reviewed by Council each budget cycle
             </li>
@@ -1216,12 +1216,12 @@
            Chromeless. Large coral opening quote mark.
            Attribution below: coral name, muted role/year.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--quote">
+      <section class="slide dark slide--quote" data-layout-id="dark-5" data-screen-label="07 Slide 7">
         <!-- Large decorative opening quote mark in terracotta coral -->
         <div class="quote-mark" data-anim="fade-in" data-delay="0">"</div>
 
         <!-- Quote body: italic Playfair, spacious line-height -->
-        <p class="quote-text" data-anim="fade-up" data-delay="1">
+        <p class="quote-text" data-anim="fade-up" data-delay="1" data-od-field="body">
           We treat heat like weather. It isn't. It's infrastructure — and
           right now, half this city doesn't have it.
         </p>
@@ -1238,7 +1238,7 @@
            Light parchment — document-like, considered.
            Left panel: old model (no coral). Right panel: new model (coral label).
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide light slide--compare">
+      <section class="slide light slide--compare" data-layout-id="light-3" data-screen-label="08 Grants and goodwill — canopy shrinks anyway">
         <div class="grove-sidebar">Before / After</div>
         <div class="slide-chrome">
           <span
@@ -1263,8 +1263,8 @@
             <div class="compare-label" style="color: var(--c-fg-light-2)">
               Status Quo · Voluntary Program
             </div>
-            <h3 class="h3">Grants and goodwill — canopy shrinks anyway</h3>
-            <p class="lead" style="color: var(--c-fg-light-2)">
+            <h3 class="h3" data-od-field="headline">Grants and goodwill — canopy shrinks anyway</h3>
+            <p class="lead" style="color: var(--c-fg-light-2)" data-od-field="body">
               Trees go where nonprofits already have relationships, not where
               heat risk is highest. No dedicated fund means planting stalls
               whenever the general fund tightens.
@@ -1273,19 +1273,19 @@
               class="bullet-list"
               style="font-size: var(--sz-body); color: var(--c-fg-light)"
             >
-              <li>No maintenance budget — 1-in-3 saplings die within 2 years</li>
-              <li>Funding competes yearly against every other line item</li>
-              <li>No enforcement on new-development canopy loss</li>
+              <li data-od-field="detail.2">No maintenance budget — 1-in-3 saplings die within 2 years</li>
+              <li data-od-field="detail.3">Funding competes yearly against every other line item</li>
+              <li data-od-field="detail.4">No enforcement on new-development canopy loss</li>
             </ul>
           </div>
 
           <!-- Right panel: the new way — coral label, italic emphasis -->
           <div class="compare-panel right" data-anim="fade-up" data-delay="2">
             <div class="compare-label after">Proposed Ordinance</div>
-            <h3 class="h3">
+            <h3 class="h3" data-od-field="detail.5">
               Funded, targeted, and <em>reviewed</em> every year
             </h3>
-            <p class="lead" style="color: var(--c-fg-light-2)">
+            <p class="lead" style="color: var(--c-fg-light-2)" data-od-field="detail.6">
               A ring-fenced fee funds planting and three years of maintenance
               per tree. A sunset clause and annual Council review cap the
               city's exposure if results fall short.
@@ -1294,9 +1294,9 @@
               class="bullet-list"
               style="font-size: var(--sz-body); color: var(--c-fg-light)"
             >
-              <li>Fee is capped at $0.35/month and reviewed every 3 years</li>
-              <li>Phased rollout — 2 wards in Year 1, citywide by Year 4</li>
-              <li>5-year sunset clause forces a re-authorization vote</li>
+              <li data-od-field="detail.7">Fee is capped at $0.35/month and reviewed every 3 years</li>
+              <li data-od-field="detail.8">Phased rollout — 2 wards in Year 1, citywide by Year 4</li>
+              <li data-od-field="detail.9">5-year sunset clause forces a re-authorization vote</li>
             </ul>
           </div>
         </div>
@@ -1310,7 +1310,7 @@
       <!-- ═══════ SLIDE 9 · CHAPTER dark ════════════════════════════════════
            Section 02 divider — same pattern as slide 2, watermark "02".
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--chapter">
+      <section class="slide dark slide--chapter" data-layout-id="dark-6" data-screen-label="09 What we're asking Council to approve">
         <!-- Watermark: massive near-invisible "02" -->
         <div class="grove-num">02</div>
         <div class="chapter-num" data-anim="fade-in" data-delay="0">
@@ -1321,7 +1321,7 @@
           class="h1"
           style="max-width: 58%; margin-bottom: var(--gap-md)"
           data-anim="fade-up"
-          data-delay="2"
+          data-delay="2" data-od-field="headline"
         >
           What we're asking Council to <em>approve</em>
         </h1>
@@ -1329,7 +1329,7 @@
           class="lead muted"
           style="max-width: 45%"
           data-anim="fade-up"
-          data-delay="3"
+          data-delay="3" data-od-field="body"
         >
           A funding ordinance, a zoning overlay, and a phased four-year
           rollout — with risk controlled at every step.
@@ -1340,7 +1340,7 @@
            Strong thesis on warm parchment — a change of emotional register.
            Light version of the statement slide. Same structure, different texture.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide light slide--statement">
+      <section class="slide light slide--statement" data-layout-id="light-4" data-screen-label="10 Stop planting reactively. Start budgeting for canopy like infrastructu">
         <div class="grove-sidebar">The Recommendation</div>
         <div class="slide-chrome">
           <span
@@ -1361,7 +1361,7 @@
 
         <div class="slide-body">
           <div class="statement-body">
-            <div class="kicker" data-anim="fade-in" data-delay="1">
+            <div class="kicker" data-anim="fade-in" data-delay="1" data-od-field="kicker">
               The Path Forward
             </div>
             <div class="rule" data-anim="reveal-right" data-delay="2"></div>
@@ -1370,7 +1370,7 @@
               class="h1"
               style="max-width: 65%; color: var(--c-fg-light)"
               data-anim="fade-up"
-              data-delay="3"
+              data-delay="3" data-od-field="headline"
             >
               Stop planting reactively. Start budgeting for canopy like
               <em>infrastructure</em>.
@@ -1383,7 +1383,7 @@
                 margin-top: var(--gap-md);
               "
               data-anim="fade-up"
-              data-delay="4"
+              data-delay="4" data-od-field="body"
             >
               We're asking Council to adopt Ordinance 26-114, establishing the
               Urban Forest Fund and the canopy overlay zoning district for a
@@ -1403,7 +1403,7 @@
            Muted bars for most values, accent coral bar for the highlight.
            All colors from CSS vars — no raw hex values.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--chart">
+      <section class="slide dark slide--chart" data-layout-id="dark-7" data-screen-label="11 Funding by source">
         <div class="grove-sidebar">The Data</div>
         <div class="slide-chrome">
           <span class="label muted" data-anim="fade-in" data-delay="0"
@@ -1415,7 +1415,7 @@
         <div class="slide-body">
           <!-- Chart header: headline left, unit annotation right -->
           <div class="chart-header">
-            <h2 class="h2" data-anim="fade-up" data-delay="1">
+            <h2 class="h2" data-anim="fade-up" data-delay="1" data-od-field="headline">
               Funding by <em>source</em>
             </h2>
             <span class="caption muted" data-anim="fade-in" data-delay="1"
@@ -1458,7 +1458,7 @@
           </div>
 
           <!-- Source attribution -->
-          <p class="chart-source" data-anim="fade-in" data-delay="3">
+          <p class="chart-source" data-anim="fade-in" data-delay="3" data-od-field="body">
             Source: Ordinance 26-114 fiscal note · Office of Budget & Finance ·
             2026
           </p>
@@ -1475,12 +1475,12 @@
            The deck ends as it began: with generosity of space.
            Watermark "12" in the background grounds the composition.
            ══════════════════════════════════════════════════════════════════ -->
-      <section class="slide dark slide--end">
+      <section class="slide dark slide--end" data-layout-id="dark-8" data-screen-label="12 The ordinance takes effect the day it's signed.">
         <!-- Watermark number in the background -->
         <div class="grove-num">12</div>
 
         <!-- Organization kicker -->
-        <div class="kicker" data-anim="fade-in" data-delay="0">
+        <div class="kicker" data-anim="fade-in" data-delay="0" data-od-field="kicker">
           Office of Sustainability
         </div>
 
@@ -1492,7 +1492,7 @@
           class="h1"
           style="max-width: 55%"
           data-anim="fade-up"
-          data-delay="2"
+          data-delay="2" data-od-field="headline"
         >
           The ordinance takes effect the day it's <em>signed</em>.
         </h1>
@@ -1502,7 +1502,7 @@
           class="lead muted"
           style="max-width: 45%"
           data-anim="fade-up"
-          data-delay="3"
+          data-delay="3" data-od-field="body"
         >
           Requesting a first vote at the July 14 session ·
           sustainability@riverton.gov
@@ -1513,7 +1513,7 @@
           class="label muted"
           style="margin-top: var(--gap-lg)"
           data-anim="fade-in"
-          data-delay="4"
+          data-delay="4" data-od-field="detail.2"
         >
           Ordinance 26-114 · Council Briefing · July 2026
         </p>

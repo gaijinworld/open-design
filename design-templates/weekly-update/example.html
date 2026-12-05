@@ -132,11 +132,11 @@
 <div class="deck" id="deck">
 
   <!-- 1. Cover -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-1" data-screen-label="01 One number, one decision.">
     <span class="crumb">Data, KPI &amp; Finance · standup</span>
     <div class="slide-inner cover">
       <div class="badge"><span class="dot"></span>Week 28 · Jul 6 → 10</div>
-      <h1>One number, <em>one decision</em>.</h1>
+      <h1 data-od-field="headline">One number, <em>one decision</em>.</h1>
       <div class="meta">
         <span>Author · Ops &amp; Growth analytics</span>
         <span>Audience · Ops + Growth leadership</span>
@@ -147,9 +147,9 @@
   </section>
 
   <!-- 2. Headline number -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-2" data-screen-label="02 41%Signup → first-render conversion, −6pp WoW The stars are up. The un">
     <span class="crumb">Headline answer</span>
-    <div class="slide-inner headline">
+    <div class="slide-inner headline" data-od-field="headline">
       <div class="headline-num">41%<small>Signup → first-render conversion, −6pp WoW</small></div>
       <div class="headline-text">
         <h2>The stars are up. The unit economics aren't.</h2>
@@ -160,10 +160,10 @@
   </section>
 
   <!-- 3. Metric proof -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-3" data-screen-label="03 The proof, line by line.">
     <span class="crumb">Metric proof</span>
     <div class="slide-inner">
-      <h2 class="section-title">The proof, <em>line by line</em>.</h2>
+      <h2 class="section-title" data-od-field="headline">The proof, <em>line by line</em>.</h2>
       <div class="item-list">
         <div class="item"><span class="item-num">01</span><span class="item-title">Weekly active builders — 14,220 sessions, +4% WoW</span><span class="item-meta">Core · Activation</span></div>
         <div class="item"><span class="item-num">02</span><span class="item-title">Signup → first-render conversion — 41%, −6pp WoW</span><span class="item-meta">Funnel · Down</span></div>
@@ -175,10 +175,10 @@
   </section>
 
   <!-- 4. Driver tree -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-4" data-screen-label="04 Why conversion slipped.">
     <span class="crumb">Driver tree</span>
     <div class="slide-inner">
-      <h2 class="section-title">Why conversion <em>slipped</em>.</h2>
+      <h2 class="section-title" data-od-field="headline">Why conversion <em>slipped</em>.</h2>
       <div class="item-list">
         <div class="item"><span class="item-num">01</span><span class="item-title">Default agent timeout raised p95 render latency 8.1s → 14.4s</span><div class="av-row"><span class="av">OD</span></div></div>
         <div class="item"><span class="item-num">02</span><span class="item-title">61% of the drop concentrates in Safari desktop, React-based templates</span><div class="av-row"><span class="av av-2">MR</span><span class="av">SL</span></div></div>
@@ -190,13 +190,13 @@
   </section>
 
   <!-- 5. The anomaly -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-5" data-screen-label="05 One thing broke the pattern.">
     <span class="crumb">The anomaly</span>
     <div class="slide-inner">
-      <h2 class="section-title">One thing broke the <em>pattern</em>.</h2>
+      <h2 class="section-title" data-od-field="headline">One thing broke the <em>pattern</em>.</h2>
       <div class="blocked-block">
-        <h3>Safari desktop first-render latency nearly doubled.</h3>
-        <p>Every other channel held steady or improved this week. Safari desktop alone jumped from 8.1s to 14.4s p95, and it's driving almost two-thirds of the conversion drop. That forces a call: roll back the <code style="font-family: var(--mono);">od-reframe</code> confirm step, or ship a Safari-specific render path before Friday's release cut.</p>
+        <h3 data-od-field="detail.1">Safari desktop first-render latency nearly doubled.</h3>
+        <p data-od-field="body">Every other channel held steady or improved this week. Safari desktop alone jumped from 8.1s to 14.4s p95, and it's driving almost two-thirds of the conversion drop. That forces a call: roll back the <code style="font-family: var(--mono);">od-reframe</code> confirm step, or ship a Safari-specific render path before Friday's release cut.</p>
         <span class="blocked-ask">Decision needed: roll back or patch by Thu 18:00</span>
       </div>
     </div>
@@ -204,14 +204,14 @@
   </section>
 
   <!-- 6. Forecast -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-6" data-screen-label="06 If we don't fix it by Friday.">
     <span class="crumb">Forecast</span>
     <div class="slide-inner">
-      <h2 class="section-title">If we don't fix it by <em>Friday</em>.</h2>
+      <h2 class="section-title" data-od-field="headline">If we don't fix it by <em>Friday</em>.</h2>
       <div class="chart-grid">
         <div class="chart">
-          <h4>First-render conversion · 4-week trailing</h4>
-          <div class="sub">Higher is better</div>
+          <h4 data-od-field="detail.1">First-render conversion · 4-week trailing</h4>
+          <div class="sub" data-od-field="body">Higher is better</div>
           <svg viewBox="0 0 600 220" preserveAspectRatio="none">
             <defs><linearGradient id="lg1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#ffcc4d" stop-opacity="0.4"/><stop offset="100%" stop-color="#ffcc4d" stop-opacity="0"/></linearGradient></defs>
             <polygon fill="url(#lg1)" points="20,210 20,60 110,72 200,90 290,108 380,124 470,148 560,164 580,164 580,210" />
@@ -223,7 +223,7 @@
           <div class="delta">▼ −6pp this week, tracking to 33% by month end if unresolved</div>
         </div>
         <div class="chart">
-          <h4>p95 render latency · Safari desktop</h4>
+          <h4 data-od-field="detail.2">p95 render latency · Safari desktop</h4>
           <div class="sub">Lower is better</div>
           <svg viewBox="0 0 600 220" preserveAspectRatio="none">
             <defs><linearGradient id="lg2" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#b388ff" stop-opacity="0.4"/><stop offset="100%" stop-color="#b388ff" stop-opacity="0"/></linearGradient></defs>
@@ -241,30 +241,30 @@
   </section>
 
   <!-- 7. Recommended move -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-7" data-screen-label="07 The one decision, and who owns it.">
     <span class="crumb">Recommended move</span>
     <div class="slide-inner">
-      <h2 class="section-title">The one decision, <em>and who owns it</em>.</h2>
+      <h2 class="section-title" data-od-field="headline">The one decision, <em>and who owns it</em>.</h2>
       <div class="asks">
         <div class="ask">
           <div class="who"><span class="av av-2">EN</span>Engineering</div>
-          <h3>Ship the Safari-specific fallback render path by Thursday EOD.</h3>
-          <p>Bypasses the timeout path causing the 14.4s p95 without touching the other 39% of the drop.</p>
+          <h3 data-od-field="detail.1">Ship the Safari-specific fallback render path by Thursday EOD.</h3>
+          <p data-od-field="body">Bypasses the timeout path causing the 14.4s p95 without touching the other 39% of the drop.</p>
         </div>
         <div class="ask">
           <div class="who"><span class="av av-3">PM</span>Product</div>
-          <h3>Pull the extra confirm step from od-reframe pending re-test.</h3>
-          <p>It was added for clarity, not speed — re-run the A/B once the Safari fix lands.</p>
+          <h3 data-od-field="detail.3">Pull the extra confirm step from od-reframe pending re-test.</h3>
+          <p data-od-field="detail.4">It was added for clarity, not speed — re-run the A/B once the Safari fix lands.</p>
         </div>
         <div class="ask">
           <div class="who"><span class="av">GR</span>Growth</div>
-          <h3>Hold paid acquisition spend flat until conversion clears 45%.</h3>
-          <p>No point buying more traffic into a funnel step that's currently losing 6pp of it.</p>
+          <h3 data-od-field="detail.5">Hold paid acquisition spend flat until conversion clears 45%.</h3>
+          <p data-od-field="detail.6">No point buying more traffic into a funnel step that's currently losing 6pp of it.</p>
         </div>
         <div class="ask">
           <div class="who"><span class="av av-2">DA</span>Data</div>
-          <h3>Split Safari desktop out of the funnel dashboard going forward.</h3>
-          <p>This anomaly stayed hidden inside a blended average for two weeks — that can't repeat.</p>
+          <h3 data-od-field="detail.7">Split Safari desktop out of the funnel dashboard going forward.</h3>
+          <p data-od-field="detail.8">This anomaly stayed hidden inside a blended average for two weeks — that can't repeat.</p>
         </div>
       </div>
     </div>
@@ -272,11 +272,11 @@
   </section>
 
   <!-- 8. Decision -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-8" data-screen-label="08 Ship the fallback, not more spend.">
     <span class="crumb">Decision</span>
     <div class="slide-inner closer">
-      <h2>Ship the <em>fallback</em>, not more spend.</h2>
-      <p>The data says one thing: fix the render path before we spend another dollar acquiring users into a slower funnel. Engineering owns Thursday's patch, Growth holds spend flat until conversion recovers, and Data splits Safari out so this doesn't hide again.</p>
+      <h2 data-od-field="headline">Ship the <em>fallback</em>, not more spend.</h2>
+      <p data-od-field="body">The data says one thing: fix the render path before we spend another dollar acquiring users into a slower funnel. Engineering owns Thursday's patch, Growth holds spend flat until conversion recovers, and Data splits Safari out so this doesn't hide again.</p>
       <div class="signature">
         <span class="av">OD</span>
         <div><strong>Analytics &amp; Ops</strong><span>Weekly metrics standup · ping #growth-metrics</span></div>

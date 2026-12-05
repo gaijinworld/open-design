@@ -886,19 +886,19 @@
       <section
         class="slide dark slide--cover"
         data-slide="1"
-        style="position: relative"
+        style="position: relative" data-layout-id="dark" data-screen-label="01 MarginRecovery"
       >
         <div class="cover-headline">
-          <span class="kicker">Meridian Grocery Co. · Margin Recovery</span>
-          <h1 class="display" style="color: var(--c-fg)">Margin<br />Recovery</h1>
+          <span class="kicker" data-od-field="kicker">Meridian Grocery Co. · Margin Recovery</span>
+          <h1 class="display" style="color: var(--c-fg)" data-od-field="headline">Margin<br />Recovery</h1>
         </div>
         <div class="cover-copy">
-          <p class="lead" style="color: var(--c-fg-2); max-width: 90%">
+          <p class="lead" style="color: var(--c-fg-2); max-width: 90%" data-od-field="body">
             A six-week diagnostic of Meridian's 84-store grocery network finds
             250 bps of EBITDA margin recoverable in two quarters — no store
             closures required.
           </p>
-          <p class="caption" style="color: var(--c-fg-3)">
+          <p class="caption" style="color: var(--c-fg-3)" data-od-field="detail.2">
             Confidential · Prepared for the Steering Committee · Q3 2026
           </p>
         </div>
@@ -919,32 +919,32 @@
       <!-- ═══ SLIDE 02 · STATEMENT ══════════════════════════════════════════ -->
       <!-- Wide asymmetric grid: bold claim left, context + bullets right.
            The left column width (1.1fr) gives the headline room to land. -->
-      <section class="slide dark slide--statement" data-slide="2">
+      <section class="slide dark slide--statement" data-slide="2" data-layout-id="dark-2" data-screen-label="02 250 bps of margin is sitting in three fixable drivers.">
         <header class="slide-chrome">
           <span class="label muted">The Governing Thought</span>
           <span class="label muted">02</span>
         </header>
         <div class="slide-body">
           <div class="stmt-headline">
-            <span class="kicker">Why Now</span>
-            <h2 class="h1" style="color: var(--c-fg)">
+            <span class="kicker" data-od-field="kicker">Why Now</span>
+            <h2 class="h1" style="color: var(--c-fg)" data-od-field="headline">
               250 bps of margin is sitting in three fixable drivers.
             </h2>
           </div>
           <div class="stmt-copy">
-            <p class="lead muted">
+            <p class="lead muted" data-od-field="body">
               Meridian's EBITDA margin sits at 4.1%, 250 bps below the 6.6%
               peer median for regional grocers of similar scale. Six weeks of
               store visits, P&amp;L teardown, and vendor file review found the
               gap concentrated in three places.
             </p>
             <ul class="bullet-list">
-              <li>
+              <li data-od-field="detail.2">
                 Shrink runs 2.1% of COGS against a 1.3% peer benchmark, worst
                 in perishables
               </li>
-              <li>Overtime hours run 18% over plan, driven by manual store-by-store scheduling</li>
-              <li>
+              <li data-od-field="detail.3">Overtime hours run 18% over plan, driven by manual store-by-store scheduling</li>
+              <li data-od-field="detail.4">
                 Vendor rebates are captured at 71%, 21 points below the
                 contracted rate
               </li>
@@ -960,18 +960,18 @@
       <!-- ═══ SLIDE 03 · SPLIT ══════════════════════════════════════════════ -->
       <!-- Three-column layout: headline left, image center, detail bullets right.
            The center column is the visual object — the product in its environment. -->
-      <section class="slide dark slide--split" data-slide="3">
+      <section class="slide dark slide--split" data-slide="3" data-layout-id="dark-3" data-screen-label="03 Three drivers explain nearly all of the 250 bps gap.">
         <header class="slide-chrome">
           <span class="label muted">The Diagnosis</span>
           <span class="label muted">03</span>
         </header>
         <div class="slide-body">
           <div class="split-left">
-            <span class="kicker">The Driver Tree</span>
-            <h2 class="h2" style="color: var(--c-fg)">
+            <span class="kicker" data-od-field="kicker">The Driver Tree</span>
+            <h2 class="h2" style="color: var(--c-fg)" data-od-field="headline">
               Three drivers explain nearly all of the 250 bps gap.
             </h2>
-            <p class="lead muted">
+            <p class="lead muted" data-od-field="body">
               The driver tree traces the gap from total EBITDA margin down to
               store-level root causes — the same tree the steering committee
               will use to track recovery.
@@ -983,9 +983,9 @@
           </div>
           <div class="split-right">
             <ul class="bullet-list">
-              <li>Perishables — produce, meat, and bakery — account for 64% of total shrink dollars</li>
-              <li>Scheduling variance concentrates in the 22 highest-turnover stores</li>
-              <li>Vendor rebate deductions sit unbilled in AP for an average of 47 days</li>
+              <li data-od-field="detail.2">Perishables — produce, meat, and bakery — account for 64% of total shrink dollars</li>
+              <li data-od-field="detail.3">Scheduling variance concentrates in the 22 highest-turnover stores</li>
+              <li data-od-field="detail.4">Vendor rebate deductions sit unbilled in AP for an average of 47 days</li>
             </ul>
           </div>
         </div>
@@ -998,7 +998,7 @@
       <!-- ═══ SLIDE 04 · STATS ══════════════════════════════════════════════ -->
       <!-- Three large numbers separated by vertical dividers.
            The <em> tag inside .mat-stat-val renders in warm orange. -->
-      <section class="slide dark slide--stats" data-slide="4">
+      <section class="slide dark slide--stats" data-slide="4" data-layout-id="dark-4" data-screen-label="04 The math behind the 250 bps.">
         <header class="slide-chrome">
           <span class="label muted">The Diagnosis, Quantified</span>
           <span class="label muted">04</span>
@@ -1007,7 +1007,7 @@
           <!-- Headline above the three stats -->
           <h2
             class="h2"
-            style="color: var(--c-fg); margin-bottom: var(--gap-lg)"
+            style="color: var(--c-fg); margin-bottom: var(--gap-lg)" data-od-field="headline"
           >
             The math behind the 250 bps.
           </h2>
@@ -1045,9 +1045,9 @@
       <!-- Chromeless. Full-slide pull quote with warm orange mark.
            Bricolage Grotesque at 3.4vw — weighted, not delicate.
            Attribution stacked below in mono label format. -->
-      <section class="slide dark slide--quote" data-slide="5">
+      <section class="slide dark slide--quote" data-slide="5" data-layout-id="dark-5" data-screen-label="05 Slide 5">
         <div class="quote-mark">"</div>
-        <div class="quote-text">
+        <div class="quote-text" data-od-field="headline">
           We knew shrink was bad. We didn't know 64% of it was walking out
           the back door of the produce section.
         </div>
@@ -1062,7 +1062,7 @@
            Wide left margin holds the headline zone.
            Right 60% holds the bullet list.
            This is the one slide in the deck where light background is used. -->
-      <section class="slide light slide--list" data-slide="6">
+      <section class="slide light slide--list" data-slide="6" data-layout-id="light" data-screen-label="06 Five moves, ranked by impact and speed.">
         <header class="slide-chrome">
           <span class="label" style="color: var(--c-fg-light-3)"
             >The Options, Ranked</span
@@ -1071,31 +1071,31 @@
         </header>
         <div class="slide-body">
           <div class="list-head">
-            <span class="kicker">Five Moves</span>
-            <h2 class="h2" style="color: var(--c-fg-light)">
+            <span class="kicker" data-od-field="kicker">Five Moves</span>
+            <h2 class="h2" style="color: var(--c-fg-light)" data-od-field="headline">
               Five moves, ranked by impact and speed.
             </h2>
-            <p class="lead" style="color: var(--c-fg-light-2)">
+            <p class="lead" style="color: var(--c-fg-light-2)" data-od-field="body">
               Every option on the table was scored on margin impact and time
               to cash; these five clear the bar.
             </p>
           </div>
           <div class="list-items">
             <ul class="bullet-list">
-              <li>Perishables shrink program — new markdown cadence and waste tracking in the 20 highest-shrink stores. 60 bps, live in 8 weeks.</li>
-              <li>
+              <li data-od-field="detail.2">Perishables shrink program — new markdown cadence and waste tracking in the 20 highest-shrink stores. 60 bps, live in 8 weeks.</li>
+              <li data-od-field="detail.3">
                 Centralized scheduling engine — replaces manual store
                 scheduling with a demand-based tool. 70 bps, live in 12 weeks.
               </li>
-              <li>
+              <li data-od-field="detail.4">
                 Vendor rebate recovery — audit and rebill 18 months of
                 unbilled deductions. 45 bps, cash in 6 weeks.
               </li>
-              <li>
+              <li data-od-field="detail.5">
                 Assortment rationalization — cut the bottom 8% of SKUs by
                 velocity. 40 bps, live in 16 weeks.
               </li>
-              <li>
+              <li data-od-field="detail.6">
                 Top-12 vendor renegotiation — align terms to actual volume
                 tiers. 35 bps, live in 20 weeks.
               </li>
@@ -1116,7 +1116,7 @@
       <!-- Three-column grid: left panel | 1px divider line | right panel.
            Before label is muted mono. After label gets warm orange accent.
            Each panel has a heading, lead context, and 3 bullets. -->
-      <section class="slide dark slide--compare" data-slide="7">
+      <section class="slide dark slide--compare" data-slide="7" data-layout-id="dark-6" data-screen-label="07 Stop the bleeding.">
         <header class="slide-chrome">
           <span class="label muted">The Roadmap</span>
           <span class="label muted">07</span>
@@ -1124,32 +1124,32 @@
         <div class="slide-body">
           <div class="compare-panel left">
             <div class="compare-label">Horizon 1 · Weeks 1–8</div>
-            <h3 class="h3" style="color: var(--c-fg)">
+            <h3 class="h3" style="color: var(--c-fg)" data-od-field="headline">
               Stop the bleeding.
             </h3>
-            <p class="lead muted">
+            <p class="lead muted" data-od-field="body">
               Cash-generative moves that need no new systems.
             </p>
             <ul class="bullet-list" style="--sz-lead: 1.05vw">
-              <li>Rebill 18 months of unbilled vendor deductions</li>
-              <li>Launch markdown cadence in the 20 highest-shrink stores</li>
-              <li>Freeze discretionary overtime approvals above plan</li>
+              <li data-od-field="detail.2">Rebill 18 months of unbilled vendor deductions</li>
+              <li data-od-field="detail.3">Launch markdown cadence in the 20 highest-shrink stores</li>
+              <li data-od-field="detail.4">Freeze discretionary overtime approvals above plan</li>
             </ul>
           </div>
           <!-- The 1px vertical divider — a CSS column, not a border -->
           <div class="compare-divider-line"></div>
           <div class="compare-panel right">
             <div class="compare-label after">Horizon 2 · Weeks 9–20</div>
-            <h3 class="h3" style="color: var(--c-fg)">
+            <h3 class="h3" style="color: var(--c-fg)" data-od-field="detail.5">
               Rebuild the system.
             </h3>
-            <p class="lead muted">
+            <p class="lead muted" data-od-field="detail.6">
               Structural fixes that hold the gains after week 8.
             </p>
             <ul class="bullet-list" style="--sz-lead: 1.05vw">
-              <li>Roll out the centralized scheduling engine to all 84 stores</li>
-              <li>Rationalize the bottom 8% of SKUs by velocity</li>
-              <li>
+              <li data-od-field="detail.7">Roll out the centralized scheduling engine to all 84 stores</li>
+              <li data-od-field="detail.8">Rationalize the bottom 8% of SKUs by velocity</li>
+              <li data-od-field="detail.9">
                 Renegotiate the top-12 vendor contracts to volume tiers
               </li>
             </ul>
@@ -1165,14 +1165,14 @@
       <!-- Vertical bar chart. One bar is highlighted in warm orange (.accent).
            Bar heights set inline as percentages of the 30vh bar-track.
            Source attribution at the bottom in DM Mono. -->
-      <section class="slide dark slide--chart" data-slide="8">
+      <section class="slide dark slide--chart" data-slide="8" data-layout-id="dark-7" data-screen-label="08 250 bps of margin, five workstreams.">
         <header class="slide-chrome">
           <span class="label muted">The Roadmap, Quantified</span>
           <span class="label muted">08</span>
         </header>
         <div class="slide-body">
           <div class="chart-header">
-            <h2 class="h2" style="color: var(--c-fg)">
+            <h2 class="h2" style="color: var(--c-fg)" data-od-field="headline">
               250 bps of margin, five workstreams.
             </h2>
             <span class="label muted">Units: bps of EBITDA margin recovered</span>
@@ -1231,14 +1231,14 @@
       <section
         class="slide dark slide--end"
         data-slide="9"
-        style="position: relative"
+        style="position: relative" data-layout-id="dark-8" data-screen-label="09 Approve the two-quarter recovery plan."
       >
         <div class="end-main">
-          <span class="kicker">The Steering Ask</span>
-          <h2 class="h1" style="color: var(--c-fg)">
+          <span class="kicker" data-od-field="kicker">The Steering Ask</span>
+          <h2 class="h1" style="color: var(--c-fg)" data-od-field="headline">
             Approve the two-quarter recovery plan.
           </h2>
-          <p class="lead muted" style="max-width: 85%">
+          <p class="lead muted" style="max-width: 85%" data-od-field="body">
             Sign off on Horizon 1 funding and the 20-store pilot list —
             implementation starts the Monday after this review.
           </p>

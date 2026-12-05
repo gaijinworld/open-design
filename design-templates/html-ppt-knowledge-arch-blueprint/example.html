@@ -229,13 +229,13 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
 <div class="deck">
 
   <!-- 1. COVER -->
-  <section class="slide is-active">
+  <section class="slide is-active" data-layout-id="slide-1" data-screen-label="01 Turn an incident retro intoa learning deck, like a Platform VP">
     <div class="kb-grid-bg"></div>
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:40px;margin-bottom:44px">
       <div>
         <div class="kb-kicker">Product Management · Incident Retro Deck</div>
-        <h1 class="kb-h1" style="font-size:52px">Turn an incident retro into<br>a <span class="rust">learning deck</span>, like a Platform VP</h1>
-        <p class="kb-sub">The daemon-restart data bug: what broke, why, the fix on the table, and the one decision engineering, SRE, and leadership need to co-sign this week.</p>
+        <h1 class="kb-h1" style="font-size:52px" data-od-field="headline">Turn an incident retro into<br>a <span class="rust">learning deck</span>, like a Platform VP</h1>
+        <p class="kb-sub" data-od-field="body">The daemon-restart data bug: what broke, why, the fix on the table, and the one decision engineering, SRE, and leadership need to co-sign this week.</p>
       </div>
       <div class="kb-insight"><span class="kk">DECISION NEEDED</span>Ship the data-root guardrail before the next namespace migration — not another point patch.</div>
     </div>
@@ -250,31 +250,31 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
   </section>
 
   <!-- 2. SECTION DIVIDER -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-2" data-screen-label="02 Ship the guardrail —before the next restart">
     <div class="kb-grid-bg"></div>
     <div style="margin:auto 0">
       <div class="kb-kicker">Chapter One · Decision Needed</div>
-      <h1 class="kb-h1" style="font-size:88px">Ship the guardrail —<br><span class="rust">before</span> the next restart</h1>
-      <p class="kb-sub" style="font-size:24px;margin-top:20px">On June 14, a routine daemon restart under a stale namespace let 41 projects' SQLite files resolve against a cwd-relative fallback instead of the daemon's actual data root.<br>The only question left this sprint is <b>which fix we ship</b> — a patch, or a guardrail.</p>
+      <h1 class="kb-h1" style="font-size:88px" data-od-field="headline">Ship the guardrail —<br><span class="rust">before</span> the next restart</h1>
+      <p class="kb-sub" style="font-size:24px;margin-top:20px" data-od-field="body">On June 14, a routine daemon restart under a stale namespace let 41 projects' SQLite files resolve against a cwd-relative fallback instead of the daemon's actual data root.<br>The only question left this sprint is <b>which fix we ship</b> — a patch, or a guardrail.</p>
     </div>
     <div class="kb-footer"><span>Section · Chapter 1</span><span>02 / 08</span></div>
   </section>
 
   <!-- 3. CONTENT 2-col -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-3" data-screen-label="03 12 minutes of &quot;my projects vanished&quot; × 41 teams">
     <div class="kb-grid-bg"></div>
     <div class="kb-kicker">User Pain · Options</div>
-    <h1 class="kb-h1" style="font-size:44px">12 minutes of "my projects vanished" × 41 teams</h1>
+    <h1 class="kb-h1" style="font-size:44px" data-od-field="headline">12 minutes of "my projects vanished" × 41 teams</h1>
     <div class="kb-grid-2">
       <div class="kb-card">
         <div class="kb-kicker" style="color:#888">Option A</div>
-        <h4>Patch the call sites</h4>
-        <p>Fix the 9 known <span class="kb-mono">openDatabase(projectRoot)</span> calls to pass the resolved data root explicitly. Ships in two days — but the next engineer who adds a call site can reintroduce the same escape.</p>
+        <h4 data-od-field="detail.1">Patch the call sites</h4>
+        <p data-od-field="body">Fix the 9 known <span class="kb-mono">openDatabase(projectRoot)</span> calls to pass the resolved data root explicitly. Ships in two days — but the next engineer who adds a call site can reintroduce the same escape.</p>
       </div>
       <div class="kb-card" style="background:var(--kb-rust-soft);border-color:var(--kb-rust)">
         <div class="kb-kicker">Option B · Recommended</div>
-        <h4>Remove the fallback entirely</h4>
-        <p>Delete the cwd-relative default from <span class="kb-mono">openDatabase</span> itself, so a missing data root fails loudly at startup instead of silently writing elsewhere. One migration, closes the whole bug class.</p>
+        <h4 data-od-field="detail.3">Remove the fallback entirely</h4>
+        <p data-od-field="detail.4">Delete the cwd-relative default from <span class="kb-mono">openDatabase</span> itself, so a missing data root fails loudly at startup instead of silently writing elsewhere. One migration, closes the whole bug class.</p>
       </div>
     </div>
     <div class="kb-legend">
@@ -286,12 +286,12 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
   </section>
 
   <!-- 4. CODE -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-4" data-screen-label="04 Why &quot;patch the sites&quot; loses to &quot;kill the fallback&quot;">
     <div class="kb-grid-bg"></div>
     <div class="kb-kicker">Tradeoffs · The Fix</div>
-    <h1 class="kb-h1" style="font-size:44px">Why "patch the sites" loses to "kill the fallback"</h1>
-    <p class="kb-sub">A per-site patch depends on every future engineer remembering the rule. Removing the fallback makes the rule impossible to violate — the daemon simply refuses to start with an unresolved data root.</p>
-    <pre class="kb-codebox"><span class="cm"># apps/daemon/src/db.ts — before vs after</span>
+    <h1 class="kb-h1" style="font-size:44px" data-od-field="headline">Why "patch the sites" loses to "kill the fallback"</h1>
+    <p class="kb-sub" data-od-field="body">A per-site patch depends on every future engineer remembering the rule. Removing the fallback makes the rule impossible to violate — the daemon simply refuses to start with an unresolved data root.</p>
+    <pre class="kb-codebox" data-od-field="detail.2"><span class="cm"># apps/daemon/src/db.ts — before vs after</span>
 <span class="kw">function</span> openDatabase(projectRoot<span class="hl">?</span>) {
   <span class="kw">const</span> root = projectRoot ?? <span class="st">cwd-relative default</span> <span class="cm">// silent escape</span>
   <span class="kw">return</span> sqlite.open(root)
@@ -306,10 +306,10 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
   </section>
 
   <!-- 5. DIAGRAM - SVG feedback loop -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-5" data-screen-label="05 One resolved root, three enforced checks">
     <div class="kb-grid-bg"></div>
     <div class="kb-kicker">Recommendation · System Diagram</div>
-    <h1 class="kb-h1" style="font-size:40px">One resolved root, three enforced checks</h1>
+    <h1 class="kb-h1" style="font-size:40px" data-od-field="headline">One resolved root, three enforced checks</h1>
     <svg viewBox="0 0 1200 520" style="width:100%;max-width:1200px;margin-top:20px" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -358,28 +358,28 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
   </section>
 
   <!-- 6. STATS -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-6" data-screen-label="06 What we track after ship">
     <div class="kb-grid-bg"></div>
     <div class="kb-kicker">Measure</div>
-    <h1 class="kb-h1" style="font-size:44px">What we track <span class="rust">after ship</span></h1>
+    <h1 class="kb-h1" style="font-size:44px" data-od-field="headline">What we track <span class="rust">after ship</span></h1>
     <div style="display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px;margin-top:28px;align-items:center">
-      <div style="text-align:center"><div class="kb-big-num">0</div><p style="font-size:14px;color:#666;margin-top:6px;letter-spacing:.1em;text-transform:uppercase">Recurrences targeted across next 2 restart drills</p></div>
-      <div class="kb-card"><h4 style="color:var(--kb-rust)">-92%</h4><p>MTTR for data-path incidents once the CI guardrail lands (14m → 70s)</p></div>
-      <div class="kb-card"><h4 style="color:var(--kb-rust)">9 → 0</h4><p>Legacy fallback call sites remaining after the migration</p></div>
+      <div style="text-align:center"><div class="kb-big-num">0</div><p style="font-size:14px;color:#666;margin-top:6px;letter-spacing:.1em;text-transform:uppercase" data-od-field="body">Recurrences targeted across next 2 restart drills</p></div>
+      <div class="kb-card"><h4 style="color:var(--kb-rust)" data-od-field="detail.2">-92%</h4><p data-od-field="detail.3">MTTR for data-path incidents once the CI guardrail lands (14m → 70s)</p></div>
+      <div class="kb-card"><h4 style="color:var(--kb-rust)" data-od-field="detail.4">9 → 0</h4><p data-od-field="detail.5">Legacy fallback call sites remaining after the migration</p></div>
     </div>
     <div class="kb-grid-2" style="margin-top:18px">
-      <div class="kb-card"><h4>3 signals we watch</h4><p>Restart-drill pass rate, CI guardrail catches on PRs, and support tickets tagged "missing project."</p></div>
-      <div class="kb-card"><h4>Sign-off owners</h4><p>Platform infra and SRE co-sign the guardrail PR; engineering leadership signs off on the quarterly restart-drill cadence.</p></div>
+      <div class="kb-card"><h4 data-od-field="detail.6">3 signals we watch</h4><p data-od-field="detail.7">Restart-drill pass rate, CI guardrail catches on PRs, and support tickets tagged "missing project."</p></div>
+      <div class="kb-card"><h4 data-od-field="detail.8">Sign-off owners</h4><p data-od-field="detail.9">Platform infra and SRE co-sign the guardrail PR; engineering leadership signs off on the quarterly restart-drill cadence.</p></div>
     </div>
     <div class="kb-footer"><span>Content · Measure</span><span>06 / 08</span></div>
   </section>
 
   <!-- 7. CTA -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-7" data-screen-label="07 Approve the guardrail PR this week">
     <div class="kb-grid-bg"></div>
     <div class="kb-kicker">Next Step · The Ask</div>
-    <h1 class="kb-h1" style="font-size:52px">Approve the <span class="rust">guardrail PR</span> this week</h1>
-    <p class="kb-sub">One irreversible step: merge the fallback removal plus the CI check before the next namespace migration ships.</p>
+    <h1 class="kb-h1" style="font-size:52px" data-od-field="headline">Approve the <span class="rust">guardrail PR</span> this week</h1>
+    <p class="kb-sub" data-od-field="body">One irreversible step: merge the fallback removal plus the CI check before the next namespace migration ships.</p>
     <div class="kb-pipeline">
       <div class="kb-step"><div class="kb-step-num">TODAY</div><div class="kb-step-title">Merge the guardrail PR</div><div class="kb-step-body">Removes the cwd-relative fallback from openDatabase</div></div>
       <div class="kb-step"><div class="kb-step-num">THIS WEEK</div><div class="kb-step-title">Run the restart drill</div><div class="kb-step-body">Two concurrent namespaces, verify no silent fallback writes</div></div>
@@ -390,12 +390,12 @@ h4,.h4{font-size:22px;line-height:1.3;font-weight:600;margin:0 0 8px}
   </section>
 
   <!-- 8. THANKS -->
-  <section class="slide">
+  <section class="slide" data-layout-id="slide-8" data-screen-label="08 sign · off">
     <div class="kb-grid-bg"></div>
     <div style="margin:auto 0;text-align:center">
       <div class="kb-kicker">Engineering · SRE · Leadership</div>
-      <h1 class="kb-h1" style="font-size:120px;margin-top:24px">sign <span class="rust">·</span> off</h1>
-      <p class="kb-sub" style="margin:0 auto;font-size:22px">Cross-functional agreement closes this retro: Platform, SRE, and Leadership all back <b>the guardrail</b>, not just the patch.</p>
+      <h1 class="kb-h1" style="font-size:120px;margin-top:24px" data-od-field="headline">sign <span class="rust">·</span> off</h1>
+      <p class="kb-sub" style="margin:0 auto;font-size:22px" data-od-field="body">Cross-functional agreement closes this retro: Platform, SRE, and Leadership all back <b>the guardrail</b>, not just the patch.</p>
     </div>
     <div class="kb-footer"><span>End of deck</span><span>08 / 08</span></div>
   </section>

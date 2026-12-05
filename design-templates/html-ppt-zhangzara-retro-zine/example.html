@@ -769,9 +769,9 @@
   <div class="slides-container" id="slidesContainer">
 
     <!-- SLIDE 1: HERO TITLE -->
-    <div class="slide slide-hero active" data-index="0">
+    <div class="slide slide-hero active" data-index="0" data-layout-id="slide-hero" data-screen-label="01 Slide 1">
       <div class="hero-label">A Neighborhood Zine</div>
-      <div class="hero-title">CORNER<br>BLOCK</div>
+      <div class="hero-title" data-od-field="headline">CORNER<br>BLOCK</div>
       <svg class="hero-illustration" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
         <ellipse cx="110" cy="120" rx="60" ry="45" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="3"/>
         <circle cx="110" cy="120" r="18" fill="#C8B99A" stroke="#1A1A1A" stroke-width="2"/>
@@ -792,11 +792,11 @@
     </div>
 
     <!-- SLIDE 2: SPLIT EDITORIAL -->
-    <div class="slide slide-split" data-index="1">
+    <div class="slide slide-split" data-index="1" data-layout-id="slide-split" data-screen-label="02 Slide 2">
       <div class="split-left">
         <div class="split-label">The Question We Kept Asking</div>
-        <div class="split-heading">What Do We<br>Lose When<br>It Closes?</div>
-        <div class="split-body">
+        <div class="split-heading" data-od-field="headline">What Do We<br>Lose When<br>It Closes?</div>
+        <div class="split-body" data-od-field="body">
           Walk Elm Street on a Sunday and you'll pass three dark windows where shops used
           to be. We started asking shopkeepers a simple question &mdash; what happens to a
           block when its corner store goes quiet &mdash; and spent six months finding out.
@@ -809,18 +809,18 @@
     </div>
 
     <!-- SLIDE 3: STATEMENT -->
-    <div class="slide slide-statement" data-index="2">
+    <div class="slide slide-statement" data-index="2" data-layout-id="slide-statement" data-screen-label="03 Slide 3">
       <div class="statement-line-top"></div>
-      <div class="statement-quote">
+      <div class="statement-quote" data-od-field="headline">
         "Every regular knew where I kept<br>the good peaches. Now they<br>don't have anywhere<br>to ask."
       </div>
       <div class="statement-line-bottom"></div>
-      <div class="statement-author">&mdash; Sam Kim, Kim's Grocery, 34 years on Elm St</div>
+      <div class="statement-author" data-od-field="meta">&mdash; Sam Kim, Kim's Grocery, 34 years on Elm St</div>
     </div>
 
     <!-- SLIDE 4: INFO GRID -->
-    <div class="slide slide-grid" data-index="3">
-      <div class="grid-header">At a Glance</div>
+    <div class="slide slide-grid" data-index="3" data-layout-id="slide-grid" data-screen-label="04 Slide 4">
+      <div class="grid-header" data-od-field="headline">At a Glance</div>
       <div class="grid-boxes">
         <div class="grid-box">
           <div class="grid-box-label">Since</div>
@@ -842,7 +842,7 @@
     </div>
 
     <!-- SLIDE 5: FULL VISUAL -->
-    <div class="slide slide-visual" data-index="4">
+    <div class="slide slide-visual" data-index="4" data-layout-id="slide-visual" data-screen-label="05 ClosedFor Good">
       <div class="visual-bg">
         <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
           <circle cx="200" cy="200" r="160" stroke="#1A1A1A" stroke-width="2" fill="none" opacity="0.15"/>
@@ -857,16 +857,16 @@
         </svg>
       </div>
       <div class="visual-overlay stamp">
-        <h2>Closed<br>For Good</h2>
-        <p>The day the shutters didn't open</p>
+        <h2 data-od-field="headline">Closed<br>For Good</h2>
+        <p data-od-field="body">The day the shutters didn't open</p>
       </div>
       <div class="visual-caption">December 3, 2025 &mdash; the last day of Kim's Grocery</div>
     </div>
 
     <!-- SLIDE 6: EDITORIAL -->
-    <div class="slide slide-editorial" data-index="5">
+    <div class="slide slide-editorial" data-index="5" data-layout-id="slide-editorial" data-screen-label="06 The LastDelivery">
       <div class="ed-header">
-        <h2>The Last<br>Delivery</h2>
+        <h2 data-od-field="headline">The Last<br>Delivery</h2>
         <div class="ed-issue">WINTER 2026</div>
       </div>
       <div class="ed-columns">
@@ -896,8 +896,8 @@
     </div>
 
     <!-- SLIDE 7: NUMBERED FEATURES -->
-    <div class="slide slide-numbers" data-index="6">
-      <div class="num-header">What We Learned</div>
+    <div class="slide slide-numbers" data-index="6" data-layout-id="slide-numbers" data-screen-label="07 Slide 7">
+      <div class="num-header" data-od-field="headline">What We Learned</div>
       <div class="num-grid">
         <div class="num-item">
           <div class="num-digit">01</div>
@@ -918,7 +918,7 @@
     </div>
 
     <!-- SLIDE 8: COLLAGE -->
-    <div class="slide slide-collage" data-index="7">
+    <div class="slide slide-collage" data-index="7" data-layout-id="slide-collage" data-screen-label="08 Sam Kim">
       <div class="collage-header">Voices From The Block</div>
       <div class="collage-container">
         <div class="tape" style="top: 12%; left: 30%; transform: rotate(-25deg);"></div>
@@ -927,29 +927,29 @@
         <div class="tape" style="bottom: 18%; right: 28%; transform: rotate(-40deg);"></div>
 
         <div class="collage-piece piece-1">
-          <h3>Sam Kim</h3>
-          <p>"I still keep the store keys in my pocket. Habit's harder to close than a shop."</p>
+          <h3 data-od-field="headline">Sam Kim</h3>
+          <p data-od-field="body">"I still keep the store keys in my pocket. Habit's harder to close than a shop."</p>
         </div>
         <div class="collage-piece piece-2">
-          <h3>Rosa Alvarez</h3>
-          <p>Shoe repair, 22 years. "People bring me their grandfather's boots. That trust took decades."</p>
+          <h3 data-od-field="detail.2">Rosa Alvarez</h3>
+          <p data-od-field="detail.3">Shoe repair, 22 years. "People bring me their grandfather's boots. That trust took decades."</p>
         </div>
         <div class="collage-piece piece-3">
-          <h3>The Chen Family</h3>
-          <p>Elm St Laundromat. "Three generations folded shirts here. My daughter won't get the chance."</p>
+          <h3 data-od-field="detail.4">The Chen Family</h3>
+          <p data-od-field="detail.5">Elm St Laundromat. "Three generations folded shirts here. My daughter won't get the chance."</p>
         </div>
         <div class="collage-piece piece-4">
-          <h3>Big Wally</h3>
-          <p>Barbershop, corner of 4th. "This chair heard more secrets than the church down the block."</p>
+          <h3 data-od-field="detail.6">Big Wally</h3>
+          <p data-od-field="detail.7">Barbershop, corner of 4th. "This chair heard more secrets than the church down the block."</p>
         </div>
       </div>
     </div>
 
     <!-- SLIDE 9: RSVP -->
-    <div class="slide slide-rsvp" data-index="8">
+    <div class="slide slide-rsvp" data-index="8" data-layout-id="slide-rsvp" data-screen-label="09 Slide 9">
       <div class="rsvp-card">
-        <div class="rsvp-title">Tell Your<br>Corner's Story</div>
-        <div class="rsvp-subtitle">We're collecting the next issue &mdash; block by block.</div>
+        <div class="rsvp-title" data-od-field="headline">Tell Your<br>Corner's Story</div>
+        <div class="rsvp-subtitle" data-od-field="body">We're collecting the next issue &mdash; block by block.</div>
         <div class="rsvp-fields">
           <div class="rsvp-field">
             <label>Name</label>
@@ -973,11 +973,11 @@
     </div>
 
     <!-- SLIDE 10: CLOSING -->
-    <div class="slide slide-closing" data-index="9">
+    <div class="slide slide-closing" data-index="9" data-layout-id="slide-closing" data-screen-label="10 Slide 10">
       <div class="closing-label">Corner Block Zine</div>
-      <div class="closing-title">Go Say<br>Hello Today</div>
+      <div class="closing-title" data-od-field="headline">Go Say<br>Hello Today</div>
       <div class="closing-divider"></div>
-      <div class="closing-hand">issue04@cornerblockzine.org &mdash; printed &amp; handmade</div>
+      <div class="closing-hand" data-od-field="meta">issue04@cornerblockzine.org &mdash; printed &amp; handmade</div>
       <div class="closing-social">
         <a href="#">Instagram</a>
         <a href="#">Submit A Story</a>
